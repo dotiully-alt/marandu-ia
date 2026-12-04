@@ -1,6 +1,78 @@
 [
  {
   "medio": "ABC Color",
+  "titulo": "Francia cree que Rusia no se sentará a negociar \"de buena fe\" si no se la presiona más",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/04/francia-cree-que-rusia-no-se-sentara-a-negociar-de-buena-fe-si-no-se-la-presiona-mas/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Irán afirma que otros tres buques chocan con minas en Ormuz",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/04/iran-afirma-que-otros-tres-buques-chocan-con-minas-en-ormuz/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "¿Está el mundo listo para implantar tecnologías poscuánticas? y otras claves de seguridad",
+  "texto": "",
+  "link": "https://www.abc.com.py/ciencia/2026/12/04/esta-el-mundo-listo-para-implantar-tecnologias-poscuanticas-y-otras-claves-de-seguridad/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Basque Culinary Center premia a una 'startup' surcoreana por su yogur sin cadena de frío",
+  "texto": "",
+  "link": "https://www.abc.com.py/estilo-de-vida/2026/12/04/basque-culinary-center-premia-a-una-startup-surcoreana-por-su-yogur-sin-cadena-de-frio/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Técnico del Girona afirma que Jassel Pérez sigue siendo jugador del club catalán",
+  "texto": "",
+  "link": "https://www.abc.com.py/deportes/basquetbol/2026/12/04/tecnico-del-girona-afirma-que-jassel-perez-sigue-siendo-jugador-del-club-catalan/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Ucrania ataca una fábrica de explosivos y un puerto en Rusia",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/04/ucrania-ataca-una-fabrica-de-explosivos-y-un-puerto-en-rusia/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "El nuevo Gobierno sueco apunta al crecimiento económico y el apoyo a Kiev como prioridades",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/04/el-nuevo-gobierno-sueco-apunta-al-crecimiento-economico-y-el-apoyo-a-kiev-como-prioridades/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Asunción: plantean a Soledad Núñez crear corredores inclusivos y veredas accesibles",
+  "texto": "",
+  "link": "https://www.abc.com.py/nacionales/2026/12/04/asuncion-plantean-a-soledad-nunez-crear-corredores-inclusivos-y-veredas-accesibles/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Al menos 25 muertos y 46 hospitalizados por intoxicación con alcohol ilegal en la India",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/04/al-menos-25-muertos-y-46-hospitalizados-por-intoxicacion-con-alcohol-ilegal-en-la-india/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Peregrinación a Caacupé 2026: cómo cuidar la piel del sol y el calor",
+  "texto": "",
+  "link": "https://www.abc.com.py/nacionales/2026/12/04/peregrinacion-a-caacupe-2026-como-cuidar-la-piel-del-sol-y-el-calor/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Superar deuda de US$ 400 millones sin comprometer inversiones futuras",
+  "texto": "",
+  "link": "https://www.abc.com.py/economia/2026/12/04/superar-deuda-de-us-400-millones-sin-comprometer-inversiones-futuras/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Letonia advierte a Rusia que \"cerrará\" el mar Báltico si ataca a un país de la UE u OTAN",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/04/letonia-advierte-a-rusia-que-cerrara-el-mar-baltico-si-ataca-a-un-pais-de-la-ue-u-otan/"
+ },
+ {
+  "medio": "ABC Color",
   "titulo": "Los sobres del poder: “Hay audios que mencionan a Santiago Peña y otras autoridades”, dice Duarte Cacavelos",
   "texto": "",
   "link": "https://www.abc.com.py/politica/2026/12/04/los-sobres-del-poder-hay-audios-que-mencionan-a-santiago-pena-y-otras-autoridades-dice-duarte-cacavelos/"
@@ -10,12 +82,6 @@
   "titulo": "Historia de las peregrinaciones a Caacupé: la leyenda de la Virgen y la transformación de su santuario",
   "texto": "",
   "link": "https://www.abc.com.py/nacionales/2026/12/04/historia-de-las-peregrinaciones-a-caacupe-la-leyenda-de-la-virgen-y-la-transformacion-de-su-santuario/"
- },
- {
-  "medio": "ABC Color",
-  "titulo": "Asunción: plantean a Soledad Núñez crear corredores inclusivos y veredas accesibles",
-  "texto": "",
-  "link": "https://www.abc.com.py/nacionales/2026/12/04/asuncion-plantean-a-soledad-nunez-crear-corredores-inclusivos-y-veredas-accesibles/"
  },
  {
   "medio": "ABC Color",
@@ -174,70 +240,40 @@
   "link": "https://www.abc.com.py/internacionales/2026/12/04/largas-esperas-en-el-aeropuerto-espanol-de-barcelona-por-una-huelga-de-vigilantes/"
  },
  {
-  "medio": "ABC Color",
-  "titulo": "Italia vive una nueva jornada de huelga en todos los sectores por el coste de la vida",
-  "texto": "",
-  "link": "https://www.abc.com.py/internacionales/2026/12/04/italia-vive-una-nueva-jornada-de-huelga-en-todos-los-sectores-por-el-coste-de-la-vida/"
+  "medio": "La Nación",
+  "titulo": "Indert impulsa la titulación de tierras y certificados digitales de ocupación en Canindeyú",
+  "texto": "El organismo presentó el sistema QR en el departamento y prevé entregar 400 títulos en Araújo Cué durante los próximos meses. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/pais/2026/12/04/indert-impulsa-la-titulacion-de-tierras-y-certificados-digitales-de-ocupacion-en-canindeyu/"
  },
  {
-  "medio": "ABC Color",
-  "titulo": "Usuarios de redes chinas denuncian la presencia de una bandera taiwanesa en el GTA VI",
-  "texto": "",
-  "link": "https://www.abc.com.py/internacionales/2026/12/04/usuarios-de-redes-chinas-denuncian-la-presencia-de-una-bandera-taiwanesa-en-el-gta-vi/"
+  "medio": "La Nación",
+  "titulo": "Black Friday de Ciudad del Este generó hasta USD 345 millones en gasto turístico del país",
+  "texto": "La UNE y Senatur estimaron el impacto económico del evento y destacaron el peso de los compradores brasileños en Ciudad del Este. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/negocios/2026/12/04/black-friday-de-ciudad-del-este-genero-hasta-usd-345-millones-en-gasto-turistico-del-pais/"
  },
  {
-  "medio": "ABC Color",
-  "titulo": "Un tribunal de Japón reconoce un matrimonio homosexual extranjero en decisión histórica",
-  "texto": "",
-  "link": "https://www.abc.com.py/internacionales/2026/12/04/un-tribunal-de-japon-reconoce-un-matrimonio-homosexual-extranjero-en-decision-historica/"
+  "medio": "La Nación",
+  "titulo": "Incautan 160 bolsas de cemento presuntamente ingresadas de contrabando desde Brasil",
+  "texto": "Una comitiva fiscal realizó allanamientos simultáneos en Saltos del Guairá y decomisó la mercadería que no tendría documentación legal. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/pais/2026/12/04/incautan-160-bolsas-de-cemento-presuntamente-ingresadas-de-contrabando-desde-brasil/"
  },
  {
-  "medio": "ABC Color",
-  "titulo": "Tren fantasma, el viaje infernal de 270 deportados españoles hacia los campos nazis",
-  "texto": "",
-  "link": "https://www.abc.com.py/internacionales/2026/12/04/tren-fantasma-el-viaje-infernal-de-270-deportados-espanoles-hacia-los-campos-nazis/"
+  "medio": "La Nación",
+  "titulo": "Papá Noel cayó en un control policial en Cambyretá: tenía orden de captura por hurto agravado",
+  "texto": "El hombre tenía una orden de captura por un supuesto hecho de hurto agravado y fue detenido durante un control policial en Arroyo Porã. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/pais/2026/12/04/papa-noel-cayo-en-un-control-policial-en-cambyreta-tenia-orden-de-captura-por-hurto-agravado/"
  },
  {
-  "medio": "ABC Color",
-  "titulo": "Consejo UE acuerda posición negociadora sobre nuevas normas contra el tráfico de armas",
-  "texto": "",
-  "link": "https://www.abc.com.py/internacionales/2026/12/04/consejo-ue-acuerda-posicion-negociadora-sobre-nuevas-normas-contra-el-trafico-de-armas/"
+  "medio": "La Nación",
+  "titulo": "Gobierno busca adelantar pagos laborales a afectados por crisis de Ueno Bank antes de fin de año",
+  "texto": "El asesor jurídico de la Presidencia, Eduardo González, refirió que el gobierno del mandatario Pedro Alliana, apunta a adelantar parte de las liquidaciones laborales a los trabajadores de las empresas vinculadas a Ueno Bank que quedaron sin actividad tras la resolución de la entidad bancaria, antes de las fiestas de fin de año.",
+  "link": "http://www.lanacion.com.py/politica/2026/12/04/gobierno-busca-adelantar-pagos-laborales-a-afectados-por-crisis-de-ueno-bank-antes-de-fin-de-ano/"
  },
  {
-  "medio": "ABC Color",
-  "titulo": "La líder democristiana Ebba Busch será la nueva ministra de Exteriores sueca",
-  "texto": "",
-  "link": "https://www.abc.com.py/internacionales/2026/12/04/la-lider-democristiana-ebba-busch-sera-la-nueva-ministra-de-exteriores-sueca/"
- },
- {
-  "medio": "ABC Color",
-  "titulo": "Alliana asiste a la Cumbre del Mercosur en medio de tensiones y reclamos a la UE",
-  "texto": "",
-  "link": "https://www.abc.com.py/politica/2026/12/04/alliana-asiste-a-la-cumbre-del-mercosur-en-medio-de-tensiones-y-reclamos-a-la-ue/"
- },
- {
-  "medio": "ABC Color",
-  "titulo": "Demandan a la rapera Cardi B y le piden 10 millones por cancelar un concierto",
-  "texto": "",
-  "link": "https://www.abc.com.py/internacionales/2026/12/04/demandan-a-la-rapera-cardi-b-y-le-piden-10-millones-por-cancelar-un-concierto/"
- },
- {
-  "medio": "ABC Color",
-  "titulo": "Subastan un documento de 1642 sobre la venta de 33 cuadros de Rubens a la Corona española",
-  "texto": "",
-  "link": "https://www.abc.com.py/internacionales/2026/12/04/subastan-un-documento-de-1642-sobre-la-venta-de-33-cuadros-de-rubens-a-la-corona-espanola/"
- },
- {
-  "medio": "ABC Color",
-  "titulo": "La china Alibaba abre a científicos de todo el mundo su sistema de IA para investigación",
-  "texto": "",
-  "link": "https://www.abc.com.py/ciencia/2026/12/04/la-china-alibaba-abre-a-cientificos-de-todo-el-mundo-su-sistema-de-ia-para-investigacion/"
- },
- {
-  "medio": "ABC Color",
-  "titulo": "Cesc Fábregas entra en el Salón de la Fama de la Premier",
-  "texto": "",
-  "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/04/cesc-fabregas-entra-en-el-salon-de-la-fama-de-la-premier/"
+  "medio": "La Nación",
+  "titulo": "Siete lagos y un desarrollo urbanístico de 87 hectáreas en Nueva Asunción, es la apuesta de Interlagos",
+  "texto": "Con más de 5.000 metros de costa, barrios residenciales y un paseo comercial frente al lago, el emprendimiento busca integrar naturaleza, vivienda y servicios. Las obras comenzarán en febrero de 2027 y la primera etapa apunta a recibir a sus residentes en unos tres años.",
+  "link": "http://www.lanacion.com.py/negocios/2026/12/04/siete-lagos-y-un-desarrollo-urbanistico-de-87-hectareas-en-nueva-asuncion-es-la-apuesta-de-interlagos/"
  },
  {
   "medio": "La Nación",
@@ -256,12 +292,6 @@
   "titulo": "Alliana anuncia reducción de G. 500 en naftas de Petropar durante el fin de semana largo",
   "texto": "“Este viernes, sábado y domingo, aprovechá 500 guaraníes de descuento por litro en todas las naftas, en las estaciones adheridas”, anunció el presidente de la República, Pedro Alliana, a través de redes sociales, entrada la noche del jueves.",
   "link": "http://www.lanacion.com.py/negocios/2026/12/04/alliana-anuncia-reduccion-de-g-500-en-naftas-de-petropar-durante-el-fin-de-semana-largo/"
- },
- {
-  "medio": "La Nación",
-  "titulo": "Gobierno busca adelantar pagos laborales a afectados por crisis de Ueno Bank antes de fin de año",
-  "texto": "El asesor jurídico de la Presidencia, Eduardo González, refirió que el gobierno del mandatario Pedro Alliana, apunta a adelantar parte de las liquidaciones laborales a los trabajadores de las empresas vinculadas a Ueno Bank que quedaron sin actividad tras la resolución de la entidad bancaria, antes de las fiestas de fin de año.",
-  "link": "http://www.lanacion.com.py/politica/2026/12/04/gobierno-busca-adelantar-pagos-laborales-a-afectados-por-crisis-de-ueno-bank-antes-de-fin-de-ano/"
  },
  {
   "medio": "La Nación",
@@ -448,36 +478,6 @@
   "titulo": "Gremio se salvó, Inter y Botafogo descienden",
   "texto": "Mathías Villasanti y Fabián Balbuena participaron en una jornada definitoria infartante.",
   "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/04/gremio-se-salvo-inter-y-botafogo-descienden/"
- },
- {
-  "medio": "La Nación",
-  "titulo": "Tite lloró en el banco de Botafogo",
-  "texto": "Exseleccionador de Brasil había asumido con el objetivo de salvar al equipo, pero apenas logró dos victorias en diez partidos.",
-  "link": "http://www.lanacion.com.py/futboledicion-impresa/2026/12/04/tite-lloro-en-el-banco-de-botafogo/"
- },
- {
-  "medio": "La Nación",
-  "titulo": "Reciben como héroes a campeones mundiales",
-  "texto": "Ruidosa fiesta en el aeropuerto de Luque para dar bienvenida a los “pequeños gigantes”.",
-  "link": "http://www.lanacion.com.py/otros_deportes_edicion_impresa/2026/12/04/reciben-como-heroes-a-campeones-mundiales/"
- },
- {
-  "medio": "La Nación",
-  "titulo": "Saltos del Guairá busca recuperar su costanera",
-  "texto": "La Junta Municipal local estableció nuevas reglas de uso para volver a ser un espacio familiar.",
-  "link": "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/04/saltos-del-guaira-busca-recuperar-su-costanera/"
- },
- {
-  "medio": "La Nación",
-  "titulo": "Persecución y tiroteo en Fram",
-  "texto": "Dos personas fueron aprehendidas y heridas y otros dos lograron escapar.",
-  "link": "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/04/persecucion-y-tiroteo-en-fram/"
- },
- {
-  "medio": "La Nación",
-  "titulo": "Bella Vista prepara nueve noches de feria navideña con gastronomía",
-  "texto": "También habrá una exposición de artesanías y espectáculos variados para toda la familia.",
-  "link": "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/04/bella-vista-prepara-nueve-noches-de-feria-navidena-con-gastronomia/"
  },
  {
   "medio": "Valor Agro",
