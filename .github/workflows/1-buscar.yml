@@ -1,0 +1,28 @@
+name: 1 · Buscar noticias (Gemini)
+
+on:
+  schedule:
+    - cron: "30 9 * * *"    # 06:30 Paraguay
+    - cron: "30 21 * * *"   # 18:30 Paraguay
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: curl -sL -o assets/Montserrat.ttf "https://github.com/google/fonts/raw/main/ofl/montserrat/Montserrat%5Bwght%5D.ttf"
+      - env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        run: python generar.py --buscar
+      - run: |
+          git config user.name "marandu-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add buzon datos
+          git commit -m "Noticias $(date -u +%F_%H%M)" || echo "nada nuevo"
+          git pull --rebase && git push

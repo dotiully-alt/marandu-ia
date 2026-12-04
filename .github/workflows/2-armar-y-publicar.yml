@@ -1,0 +1,41 @@
+name: 2 · Armar y publicar
+
+on:
+  push:
+    paths: ["buzon/redaccion_*.json"]   # cuando Claude entrega la redacción
+  schedule:
+    - cron: "15 10 * * *"   # 07:15 Paraguay — respaldo si Claude no respondió
+    - cron: "15 22 * * *"   # 19:15 Paraguay
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  armar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: curl -sL -o assets/Montserrat.ttf "https://github.com/google/fonts/raw/main/ofl/montserrat/Montserrat%5Bwght%5D.ttf"
+      - id: gen
+        env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        run: python generar.py
+      - if: steps.gen.outputs.publicar == 'si'
+        run: |
+          git config user.name "marandu-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add salida datos buzon
+          git commit -m "Carrusel $(date -u +%F_%H%M)"
+          git pull --rebase && git push
+      - if: steps.gen.outputs.publicar == 'si' && vars.PUBLICAR == 'si'
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: sleep 20 && python publicar.py
