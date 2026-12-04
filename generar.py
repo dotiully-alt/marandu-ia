@@ -59,13 +59,18 @@ def gemini(modelo, partes, json_out=False, imagen=False, buscar=False):
     cuerpo = {"contents": [{"parts": partes}], "generationConfig": cfg}
     if buscar:
         cuerpo["tools"] = [{"google_search": {}}]
-    for intento in range(3):
-        r = requests.post(url, headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]},
-                          json=cuerpo, timeout=180)
-        if r.status_code == 200:
-            return r.json()["candidates"][0]["content"]["parts"]
-        print(f"[gemini {r.status_code}] {r.text[:300]}")
-        time.sleep(10 * (intento + 1))
+    modelos = [modelo] + ([] if imagen else [m for m in C.MODELOS_RESPALDO if m != modelo])
+    for m in modelos:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
+        for intento in range(4):
+            r = requests.post(url, headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]},
+                              json=cuerpo, timeout=180)
+            if r.status_code == 200:
+                return r.json()["candidates"][0]["content"]["parts"]
+            print(f"[gemini {m} {r.status_code}] {r.text[:200]}")
+            if r.status_code not in (429, 500, 503):
+                break
+            time.sleep(20 * (intento + 1))
     raise RuntimeError("Gemini no respondió")
 
 
