@@ -18,8 +18,8 @@ HORAS_ATRAS = 14          # solo noticias de las últimas N horas
 CANTIDAD_NOTICIAS = 6     # láminas de noticias por carrusel (máx. 8 + portada + cierre = 10)
 
 # Modelos de Gemini (API de Google AI Studio)
-MODELO_TEXTO = "gemini-2.5-flash"
-MODELO_IMAGEN = "gemini-2.5-flash-image"   # portada generada; poné None para desactivar
+MODELO_TEXTO = "gemini-3.5-flash"
+MODELO_IMAGEN = "gemini-3.1-flash-image"   # portada generada; poné None para desactivar
 
 # Temas sensibles: si la IA marca una noticia como "delicada", no se publica sola
 FILTRAR_DELICADAS = True
