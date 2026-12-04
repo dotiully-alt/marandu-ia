@@ -63,8 +63,13 @@ def gemini(modelo, partes, json_out=False, imagen=False, buscar=False):
     for m in modelos:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
         for intento in range(4):
-            r = requests.post(url, headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]},
-                              json=cuerpo, timeout=180)
+            try:
+                r = requests.post(url, headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]},
+                                  json=cuerpo, timeout=240)
+            except requests.RequestException as e:
+                print(f"[gemini {m}] sin respuesta: {e}")
+                time.sleep(15)
+                continue
             if r.status_code == 200:
                 return r.json()["candidates"][0]["content"]["parts"]
             print(f"[gemini {m} {r.status_code}] {r.text[:200]}")
@@ -116,7 +121,7 @@ NOTAS:
 
 
 def redactar(notas):
-    lista = "\n".join(f"- [{x['medio']}] {x['titulo']} — {x['texto']} ({x['link']})" for x in notas[:120])
+    lista = "\n".join(f"- [{x['medio']}] {x['titulo']} — {x['texto']} ({x['link']})" for x in notas[:60])
     partes = gemini(C.MODELO_TEXTO, [{"text": PROMPT.format(nombre=C.NOMBRE, n=C.CANTIDAD_NOTICIAS + 2, notas=lista)}], json_out=True)
     data = json.loads(partes[0]["text"])
     if C.FILTRAR_DELICADAS:
