@@ -1,0 +1,97 @@
+{
+  "noticias": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Petropar reduce G. 500 en naftas durante el feriado",
+      "resumen": "El Gobierno anunció una rebaja temporal de 500 guaraníes por litro en todas las naftas comercializadas en las estaciones adheridas a Petropar desde el viernes hasta el domingo.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/04/alliana-anuncia-reduccion-de-g-500-en-naftas-de-petropar-durante-el-fin-de-semana-largo/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Black Friday comercial generó USD 345 millones",
+      "resumen": "El evento comercial realizado en Ciudad del Este generó un gasto turístico estimado de hasta 345 millones de dólares, impulsado principalmente por compradores provenientes de Brasil.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/04/black-friday-de-ciudad-del-este-genero-hasta-usd-345-millones-en-gasto-turistico-del-pais/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Impulsan titulación digital de tierras en Canindeyú",
+      "resumen": "El Indert presentó un sistema de códigos QR para certificados de ocupación y prevé entregar 400 títulos en la localidad de Araújo Cué durante los próximos meses.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/04/indert-impulsa-la-titulacion-de-tierras-y-certificados-digitales-de-ocupacion-en-canindeyu/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Mercosur busca acuerdo para exportaciones a la UE",
+      "resumen": "Los países miembros del bloque sudamericano continúan sin definir el reparto de las cuotas de exportación que se negociarán ante la Unión Europea en la próxima cumbre.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/04/cumbre-del-mercosur-socios-buscaran-definir-el-reparto-de-cuotas-de-exportacion-a-la-ue/",
+        "http://www.lanacion.com.py/politica/2026/12/04/mercosur-sigue-sin-acuerdo-sobre-el-reparto-de-cuotas-de-exportacion-hacia-la-union-europea/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Mari Boya probará un auto de F1 en Abu Dabi",
+      "resumen": "El piloto español fue seleccionado por la escudería Aston Martin para conducir uno de sus monoplazas durante las sesiones de postemporada de la Fórmula 1 en Abu Dabi.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/automovilismo/2026/12/04/el-espanol-mari-boya-pilotara-un-aston-martin-de-f1-en-la-postemporada-en-abu-dabi/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Luque suma una nueva reserva natural protegida",
+      "resumen": "Se habilitó el espacio natural Aguapey en la cuenca del lago Ypacaraí, un área destinada al turismo al aire libre, conservación de especies y educación ambiental.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/foco/2026/12/04/aguapey-abre-sus-puertas-al-turismo-de-naturaleza/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Polémica por audios y rebaja en combustibles",
+  "prompt_imagen": "An editorial vector illustration depicting a digital newspaper layout with graphics of fuel pump meters, agricultural maps with QR codes, and economic growth charts, minimal style, vibrant colors, clean design, no text, no real people, no logos",
+  "caption": "Te resumimos las 8 noticias claves del día en Paraguay y el mundo. 🇵🇾\n\n⚖️ Caso sobres del poder: Señalan audios que salpican a autoridades.\n⛽ Naftas más baratas: Petropar descuenta G. 500 por el fin de semana.\n🛍️ Récord en el Este: El Black Friday dejó unos USD 345 millones.\n🌾 Titulación rural: El Indert suma códigos QR en Canindeyú.\n🌐 Mercosur en debate: Sigue la negociación por cuotas con la UE.\n🏎️ Postemporada de F1: Mari Boya conducirá con Aston Martin.\n🌿 Naturaleza en Luque: Abren la nueva reserva ecológica Aguapey.\n📊 Economía global: La OCDE estima un crecimiento de 3,2% para 2026.\n\nSeguinos en @marandu.ia para mantenerte informado todos los días. 📲\n\n#Paraguay #NoticiasParaguay #Petropar #Mercosur #CiudadDelEste #Canindeyu #EconomiaPY #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Investigan audios en el caso sobres del poder",
+      "resumen": "Abogados afirman que grabaciones mencionan a altas autoridades en una supuesta trama de corrupción. En tanto, el Ejecutivo prevé adelantar pagos laborales a afectados tras el cierre de Ueno.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/politica/2026/12/04/los-sobres-del-poder-hay-audios-que-mencionan-a-santiago-pena-y-otras-autoridades-dice-duarte-cacavelos/",
+        "http://www.lanacion.com.py/politica/2026/12/04/gobierno-busca-adelantar-pagos-laborales-a-afectados-por-crisis-de-ueno-bank-antes-de-fin-de-ano/"
+      ],
+      "delicada": true
+    }
+  ]
+}
