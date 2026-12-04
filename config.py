@@ -19,6 +19,7 @@ CANTIDAD_NOTICIAS = 6     # láminas de noticias por carrusel (máx. 8 + portada
 
 # Modelos de Gemini (API de Google AI Studio)
 MODELO_TEXTO = "gemini-3.5-flash"
+MODELOS_RESPALDO = ["gemini-3.5-flash-lite", "gemini-3.6-flash"]  # si el principal está saturado
 MODELO_IMAGEN = "gemini-3.1-flash-image"   # portada generada; poné None para desactivar
 
 # Temas sensibles: si la IA marca una noticia como "delicada", no se publica sola
