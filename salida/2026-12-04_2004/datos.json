@@ -1,0 +1,109 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Alliana viajará a Bolivia para reactivar Urupabol",
+      "resumen": "El Gobierno anunció una agenda exterior en Bolivia con el objetivo de impulsar nuevamente el bloque regional Urupabol y tratar proyectos de integración.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/politica/2026/12/04/alliana-viajara-a-bolivia-para-reactivar-el-mecanismo-urupabol/",
+        "http://www.lanacion.com.py/politica/2026/12/04/alliana-y-paz-pereira-abordan-sobre-la-conectividad-regional/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Impulsan cultivo de verano para producir tomate",
+      "resumen": "El Ministerio de Agricultura comenzó la entrega de semillas para la siembra estival, buscando cubrir hasta un 40 % del consumo local para marzo.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/04/mag-cultivo-de-verano-apunta-a-mejorar-el-abastecimiento-de-tomate/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Inician preparativos para vacunación animal 2027",
+      "resumen": "El Senacsa y Fundassa arrancaron los cursos de formación para el personal técnico que participará en los periodos de vacunación ganadera del 2027.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/04/senacsa-y-fundassa-inician-preparativos-para-los-ciclos-de-vacunacion-de-2027/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "El bitcóin cae por debajo de los 50.000 dólares",
+      "resumen": "La principal criptomoneda del mercado registró un retroceso de precio perdiendo la marca de los 50.000 dólares por primera vez desde febrero de 2024.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/04/el-bitcoin-pierde-los-50000-dolares-por-primer-vez-desde-febrero-de-2024/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Christine Lagarde presidirá el Foro Económico",
+      "resumen": "La titular del Banco Central Europeo fue seleccionada para asumir la presidencia del Foro Económico Mundial, entidad organizadora del evento de Davos.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/mundo/2026/12/04/christine-lagarde-es-elegida-presidenta-del-foro-economico-mundial/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Motociclismo nacional compite en Goiânia",
+      "resumen": "Representantes paraguayos de moto velocidad disputan una fecha internacional destacada dentro del circuito de Goiânia en Brasil.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/motor/2026/12/04/moto-velocidad-brasil-goiania-historica-fecha-para-el-motociclismo-paraguayo/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Alliana viajará a Bolivia para reactivar Urupabol",
+  "prompt_imagen": "An editorial vector illustration showing a modern school facade under a clear sky, clean architectural lines, minimalist flat style, professional news illustration, warm color scheme, no people, no text, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Alliana viajará a Bolivia para reactivar Urupabol\n🌾 Impulsan cultivo de verano para producir tomate\n🌾 Inician preparativos para vacunación animal 2027\n💰 El bitcóin cae por debajo de los 50.000 dólares\n🌎 Christine Lagarde presidirá el Foro Económico\n⚽ Motociclismo nacional compite en Goiânia\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Educacion #Economia #CampoParaguayo #Internacionales #Deportes #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Derlis Maidana es nombrado ministro de Educación",
+      "resumen": "El Ejecutivo firmó el decreto oficial que designa al senador Derlis Maidana para asumir la titularidad del Ministerio de Educación y Ciencias.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/politica/2026/12/04/alliana-firma-decreto-que-designa-a-derlis-maidana-ministro-de-educacion/",
+        "http://www.lanacion.com.py/politica/2026/12/04/alliana-oficializa-designacion-de-derlis-maidana-como-ministro-de-educacion/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Paraguay registra 47 casos de viruela del mono",
+      "resumen": "Las autoridades de salud confirmaron que la cifra de personas diagnosticadas con viruela del mono en el territorio nacional ascendió a 47 casos.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/04/se-elevan-a-47-los-casos-de-viruela-del-mono-en-paraguay/"
+      ],
+      "delicada": true
+    }
+  ]
+}
