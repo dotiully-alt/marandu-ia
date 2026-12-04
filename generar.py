@@ -276,6 +276,24 @@ DEMO = {
 }
 
 
+EMOJI = {"PAÍS": "🇵🇾", "ECONOMÍA": "💰", "CAMPO": "🌾", "DEPORTES": "⚽", "MUNDO": "🌎", "OTROS": "📌"}
+
+
+def ajustar_textos(data):
+    """Portada y caption salen SOLO de las noticias que se publican (nunca de las apartadas)."""
+    ns = data["noticias"]
+    hubo_apartadas = bool(data.get("apartadas")) or len(data.get("caption", "").splitlines()) > len(ns) + 6
+    if hubo_apartadas or not data.get("titular_portada"):
+        data["titular_portada"] = ns[0]["titulo"]
+    tags = [w for w in data.get("caption", "").split() if w.startswith("#")][:8] or \
+        ["#Paraguay", "#NoticiasParaguay", "#marandu"]
+    lineas = [f"{EMOJI.get(x.get('categoria', ''), '📌')} {x['titulo']}" for x in ns]
+    data["caption"] = ("Lo más importante de hoy en Paraguay 🇵🇾\n\n" + "\n".join(lineas) +
+                       f"\n\nSeguí a {C.CUENTA} para recibir el resumen cada mañana y tarde." +
+                       "\nResúmenes hechos con IA a partir de medios paraguayos.\n\n" + " ".join(tags))
+    return data
+
+
 def paso_buscar():
     """Paso 1 (GitHub + Gemini): deja las noticias del turno en el buzón."""
     rss, usadas = recolectar()
@@ -307,6 +325,7 @@ def paso_armar(demo=False):
         if C.FILTRAR_DELICADAS:
             data["noticias"] = [x for x in data["noticias"] if not x.get("delicada")]
         data["noticias"] = data["noticias"][:C.CANTIDAD_NOTICIAS]
+        data = ajustar_textos(data)
         foto = imagen_portada(data.get("prompt_imagen", ""))
     SALIDA.mkdir(parents=True, exist_ok=True)
     ns = data["noticias"]
