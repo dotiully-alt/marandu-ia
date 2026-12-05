@@ -1,0 +1,107 @@
+{
+  "noticias": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Seúl reanuda negociaciones de acuerdo con el Mercosur",
+      "resumen": "Corea del Sur anunció el reinicio de las conversaciones comerciales con el bloque sudamericano tras un periodo de estancamiento en las tratativas.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/05/seul-anuncia-la-reanudacion-de-negociaciones-para-acuerdo-con-mercosur-tras-estancamiento/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "La feria agropecuaria Innovar prepara su edición 2027",
+      "resumen": "La exposición agrícola proyecta sumar unos 300 expositores e incorporar un nuevo pabellón climatizado de 1.200 metros cuadrados para celebrar sus diez años.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/05/innovar-2027-camina-hacia-sus-10-anos-con-nuevas-oportunidades/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Cierre del torneo: se definen cupos internacionales",
+      "resumen": "En la última jornada, Libertad y Nacional pelean por el vicecampeonato, mientras que Ameliano y 2 de Mayo disputan el último boleto a la Copa Sudamericana.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/futboledicion-impresa/2026/12/05/dos-objetivos-en-el-cierre/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Prevén fin de semana cálido con lluvias y tormentas",
+      "resumen": "La Dirección de Meteorología anuncia tiempo caluroso e inestable con precipitaciones dispersas para Gran Asunción y gran parte del territorio nacional.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/clima/2026/12/05/sabado-calido-con-lluvias-dispersas-y-tormentas-en-gran-asuncion-y-gran-parte-del-pais/",
+        "http://www.lanacion.com.py/pais/2026/12/05/meteorologia-anuncia-un-fin-de-semana-calido-humedo-y-con-lluvias-dispersas/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Seúl reanuda negociaciones de acuerdo con el Mercosur",
+  "prompt_imagen": "An editorial digital illustration depicting Paraguayan and Brazilian flags over the Itaipu hydroelectric dam under a clear sky, clean vector art style, vibrant lighting, soft gradient background, no text, no real human faces, no logos.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n💰 Seúl reanuda negociaciones de acuerdo con el Mercosur\n🌾 La feria agropecuaria Innovar prepara su edición 2027\n⚽ Cierre del torneo: se definen cupos internacionales\n🇵🇾 Prevén fin de semana cálido con lluvias y tormentas\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #Itaipu #NoticiasParaguay #ClimaPy #Mercosur #DeportesPy #Actualidad #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Paraguay y Brasil se reunirán por tarifa de Itaipú",
+      "resumen": "Los equipos negociadores de ambos países mantendrán un encuentro el 16 de diciembre en Brasilia para tratar la tarifa energética y la revisión del Anexo C del tratado.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/05/alliana-y-lula-acuerdan-una-reunion-por-tarifa-y-anexo-c/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Militares evacúan a familias inundadas en la Chacarita",
+      "resumen": "Efectivos de las Fuerzas Armadas trasladaron a los pobladores del barrio Ricardo Brugada de Asunción cuyas viviendas fueron afectadas por la crecida y las recientes precipitaciones.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/05/militares-evacuaron-a-familias-de-zonas-inundadas-en-asuncion/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Exejecutivos de Ueno Bank cruzan graves acusaciones",
+      "resumen": "Abogados de los exdirectivos se acusan mutuamente de manejar información privilegiada antes del cierre de la entidad y de retirar dinero de manera anticipada.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/05/exejecutivos-de-ueno-bank-se-tiran-dardos-y-cruzan-graves-denuncias/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Avioneta lanza volantes sobre La Habana pidiendo votos",
+      "resumen": "Una aeronave no identificada arrojó panfletos pidiendo elecciones transparentes en Cuba. El gobierno local denunció una provocación y EE. UU. negó implicación.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/mundo/2026/12/05/avioneta-irrumpe-en-el-cielo-de-la-habana-con-volantes-que-reclaman-elecciones-transparentes/"
+      ],
+      "delicada": true
+    }
+  ]
+}
