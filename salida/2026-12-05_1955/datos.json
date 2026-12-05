@@ -1,0 +1,108 @@
+{
+  "noticias": [
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Joshua Duerksen logra el quinto puesto en Yas Marina",
+      "resumen": "El piloto paraguayo escaló posiciones en la carrera sprint de Fórmula 2 tras una sanción a otro competidor, logrando sumar puntos decisivos en la jornada.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/motor/2026/12/05/joshua-duerksen-es-5-en-la-carrera-sprint-de-yas-marina-y-suma-4-puntos-mas/",
+        "https://www.abc.com.py/deportes/motor/2026/12/05/noel-leon-es-penalizado-y-joshua-duerksen-sube-un-puesto-sumando-un-punto-mas/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Paraguay mantiene bajo riesgo país frente a la región",
+      "resumen": "El indicador EMBI cerró noviembre en 138 puntos básicos. El mercado local conserva niveles de riesgo bajo comparado con la mayoría de las economías latinoamericanas.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/05/paraguay-se-mantiene-entre-los-paises-con-menor-riesgo-pais-de-america-latina/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Ferias agrícolas proyectan ingresos récord para fin de año",
+      "resumen": "El Ministerio de Agricultura estima alcanzar G. 136.265 millones al cierre del año a través de ferias directas que benefician a más de 32.000 familias rurales.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/05/ferias-de-la-agricultura-familiar-apuntan-a-cerrar-el-ano-con-g-136000-millones-en-ingresos/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Carnaval de Encarnación proyecta gran impacto económico",
+      "resumen": "Las festividades que inician el 16 de enero buscan generar una inyección económica de G. 150.000 millones para sectores hotelero, gastronómico y comercial de Itapúa.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/05/encarnacion-se-prepara-para-el-carnaval-con-expectativas-de-impulsar-el-turismo-y-el-comercio/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Programa Jóvenes Conectados capacita a 30.000 personas",
+      "resumen": "La iniciativa impulsada por el MEC y el sector privado cerró el año con más de 195.000 cursos completados en más de 1.200 colegios de todo el país.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/05/jovenes-conectados-alcanzo-a-30000-participantes-y-supero-los-195000-cursos-completados/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Joshua Duerksen logra el quinto puesto en Yas Marina",
+  "prompt_imagen": "An abstract editorial illustration showing a magnifying glass over official financial documents and balance scales, symbolizing government audit and economic balance, vector artwork style, navy blue and burgundy color tones, minimalist clean background.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n⚽ Joshua Duerksen logra el quinto puesto en Yas Marina\n💰 Paraguay mantiene bajo riesgo país frente a la región\n🌾 Ferias agrícolas proyectan ingresos récord para fin de año\n💰 Carnaval de Encarnación proyecta gran impacto económico\n🇵🇾 Programa Jóvenes Conectados capacita a 30.000 personas\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Contraloria #JoshuaDuerksen #EconomiaPy #CampoPy #Encarnacion #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Contraloría investiga bienes de excolaboradores de Peña",
+      "resumen": "La Contraloría inició un examen sobre los bienes e ingresos de exintegrantes del gabinete de Santiago Peña. La medida se da tras la disolución de Ueno Bank y causas derivadas.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica/2026/12/05/contraloria-indaga-los-bienes-ingresos-y-gastos-de-exaltos-colaboradores-de-pena/",
+        "http://www.lanacion.com.py/politica/2026/12/05/fiscalia-extrae-datos-del-celular-de-extrabajadora-de-mburuvicha-roga/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "EE. UU. aplica pena de muerte por fusilamiento a militar",
+      "resumen": "Se concretó la ejecución de Nidal Hasan, autor de una matanza en 2009 dentro de una base en Texas. Es la primera aplicación de esta modalidad en el ejército estadounidense en décadas.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/05/eeuu-ejecuta-por-fusilamiento-a-un-militar-por-primera-vez-desde-la-segunda-guerra-mundial/",
+        "https://www.abc.com.py/internacionales/2026/12/05/eeuu-fusila-a-nidal-hasan-autor-de-una-matanza-en-2009-en-una-base-militar-en-texas/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Incautan casi 700 kilos de marihuana en Alto Paraná",
+      "resumen": "Agentes antinarcóticos requisaron una carga de droga prensada durante un operativo realizado en la localidad de Itakyry, departamento de Alto Paraná.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/este/2026/12/05/narcotrafico-incautan-casi-700-kilos-de-marihuana-prensada-en-itakyry/"
+      ],
+      "delicada": true
+    }
+  ]
+}
