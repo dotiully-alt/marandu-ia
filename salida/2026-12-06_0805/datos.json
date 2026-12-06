@@ -1,0 +1,112 @@
+{
+  "noticias": [
+    {
+      "categoria": "CAMPO",
+      "titulo": "Menos exportación de carne pero con precios altos",
+      "resumen": "El sector cárnico registró menor volumen exportado pero compensó con mejores cotizaciones. En tanto, el MAG habilitó ferias de fin de año en la Costanera.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/negocios/abc-campo/2026/12/06/carne-bovina-se-exporto-menos-pero-a-mejor-precio/",
+        "http://www.lanacion.com.py/mundo_edicion_impresa/2026/12/06/iniciaron-las-ferias-de-fin-de-ano/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Hallan nueva especie de abeja nativa en el Chaco",
+      "resumen": "Investigadores identificaron por primera vez en Paraguay la abeja tapesu’a, una especie nativa sin aguijón hallada con nidos en el Chaco.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/gran-diario-domingo/2026/12/06/descubren-una-abeja-nativa-sin-aguijon-en-el-chaco-paraguayo/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Kate Douglass bate récord mundial de 50m libre",
+      "resumen": "La estadounidense Kate Douglass rompió por tercera vez en dos días el récord del mundo de los 50 metros libre.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/polideportivo/2026/12/06/kate-douglass-bate-por-tercera-vez-el-record-del-mundo-de-los-50-libre-en-dos-dias/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Meta elimina 750.000 cuentas de menores en Australia",
+      "resumen": "La tecnológica Meta informó la clausura de otras 750.000 cuentas de usuarios menores de 16 años en territorio australiano.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/06/meta-informa-del-cierre-de-otras-750000-cuentas-de-menores-de-16-anos-en-australia/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Alerta meteorológica por lluvias y tormentas",
+      "resumen": "Meteorología prevé lluvias con tormentas eléctricas moderadas a fuertes, ráfagas de viento y eventual caída de granizo en varias regiones.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/clima/2026/12/06/domingo-con-lluvias-y-posibles-tormentas-estas-son-las-zonas-afectadas/",
+        "http://www.lanacion.com.py/pais/2026/12/06/anuncian-un-domingo-nublado-con-probabilidad-de-lluvias-dispersas-y-ocasionales-tormentas-electricas/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Programa de leche escolar mueve G. 228.000 millones",
+      "resumen": "La provisión de lácteos para escuelas genera un movimiento de 228.000 millones de guaraníes y consume 38 millones de litros de leche nacional.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/06/lacteos-para-las-escuelas-mueve-g-228000-millones/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Menos exportación de carne pero con precios altos",
+  "prompt_imagen": "A conceptual graphic illustration of Paraguayan governance and financial institutions, represented by modern architectural buildings and balance scales surrounded by abstract geometric shapes, warm sunset colors, minimalist style, vector art.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🌾 Menos exportación de carne pero con precios altos\n🇵🇾 Hallan nueva especie de abeja nativa en el Chaco\n⚽ Kate Douglass bate récord mundial de 50m libre\n🌎 Meta elimina 750.000 cuentas de menores en Australia\n🇵🇾 Alerta meteorológica por lluvias y tormentas\n💰 Programa de leche escolar mueve G. 228.000 millones\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #BCP #Alliana #Chaco #Deportes #EconomiaPY #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Alliana cumple un mes de gestión y prevé plan vial",
+      "resumen": "A un mes de asumir la presidencia tras la caída de Peña, Pedro Alliana presentó un plan para reparar rutas del país y del área metropolitana.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/politica/2026/12/06/alliana-cumple-un-mes-en-el-poder-sus-principales-decisiones-tras-la-caida-de-pena-y-ueno-bank/",
+        "http://www.lanacion.com.py/politica/2026/12/06/pedro-alliana-anuncia-un-plan-para-la-recuperacion-de-las-rutas-del-pais/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "BCP y exempleados avanzan en acciones por Ueno Bank",
+      "resumen": "El BCP requiere la devolución de anticipos cobrados por cuentas embargadas, mientras exfuncionarios del grupo Ueno obtuvieron un embargo contra Miguel Vázquez.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/06/bcp-contacta-a-depositantes-de-ueno-bank-para-recuperar-anticipos-cobrados-indebidamente/",
+        "http://www.lanacion.com.py/politica/2026/12/06/extrabajadores-del-conglomerado-ueno-bank-logran-un-embargo-contra-miguel-vazquez/"
+      ],
+      "delicada": true
+    }
+  ]
+}
