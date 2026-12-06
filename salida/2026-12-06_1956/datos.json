@@ -1,0 +1,108 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Habilitan nuevo viaducto en la zona de Pedrozo",
+      "resumen": "El Ministerio de Obras Públicas abrió el tránsito en el nuevo paso superior sobre la ruta PY02 en Pedrozo, buscando mayor seguridad vial para miles de pobladores de la zona.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/06/habilitan-paso-superior-en-zona-de-pedrozo-y-elevan-seguridad-en-temporada-de-alta-circulacion/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Operativo Caacupé: más de 4.900 atenciones de salud",
+      "resumen": "El Ministerio de Salud brindó asistencia a casi cinco mil peregrinos en sus puestos habilitados. Por su parte, el Minna recomendó evitar acudir con niños pequeños a la festividad.",
+      "medios": [
+        "La Nación",
+        "ABC Color"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/06/caacupe-2026-salud-asistio-a-mas-de-4900-peregrinantes-en-puestos-habilitados/",
+        "https://www.abc.com.py/nacionales/2026/12/06/caacupe-2026-minna-recomienda-evitar-llevar-a-ninos-pequenos-a-la-festividad-mariana/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Sector porcino prevé crecer hasta un 25% para 2027",
+      "resumen": "Productores del rubro porcino proyectan un incremento en sus niveles de producción y apuntan a consolidar sus envíos hacia el mercado chileno durante los próximos años.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/06/sector-porcino-proyecta-crecer-hasta-25-en-2027-y-apunta-a-chile/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "MEC busca saldar deudas para distribuir útiles",
+      "resumen": "Derlis Maidana, designado al frente del Ministerio de Educación, inició conversaciones para abonar los saldos pendientes con proveedores y garantizar el reparto de útiles escolares.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica/2026/12/06/mec-buscara-saldar-deuda-con-proveedores-de-kits-escolares-para-iniciar-nueva-distribucion/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Buque de la SEN vuelve a operar tras 13 años",
+      "resumen": "La embarcación SEN I retomó operaciones fluviales para brindar ayuda humanitaria a la comunidad indígena Kelyenmagategma en la región del Chaco paraguayo.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/06/sen-vuelve-a-poner-en-marcha-buque-i-de-asistencia-despues-de-13-anos/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Gabriel Ávalos cierra un destacado año goleador",
+      "resumen": "El delantero nacional Gabriel Ávalos coronó su temporada siendo el máximo anotador en dos certámenes distintos a lo largo de este año.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/futbol/olimpia/2026/12/06/el-gran-ano-de-gabriel-avalos-goleador-de-dos-torneos-diferentes-en-la-temporada/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Habilitan nuevo viaducto en la zona de Pedrozo",
+  "prompt_imagen": "Minimalist modern flat editorial illustration depicting a bridge over a highway in Paraguay with subtle graphic symbolism of economic growth and a riverboat, vector art style, clean composition, bright corporate palette, no text, no real people, no logos.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Habilitan nuevo viaducto en la zona de Pedrozo\n🇵🇾 Operativo Caacupé: más de 4.900 atenciones de salud\n🌾 Sector porcino prevé crecer hasta un 25% para 2027\n🇵🇾 MEC busca saldar deudas para distribuir útiles\n🇵🇾 Buque de la SEN vuelve a operar tras 13 años\n⚽ Gabriel Ávalos cierra un destacado año goleador\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Pedrozo #Caacupé2026 #EconomíaPy #MEC #DeportesPy #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Pagan más de G. 107.000 millones en fondos mutuos",
+      "resumen": "Ueno Casa de Bolsa efectivizó el rescate de fondos mutuos por G. 107.029 millones y USD 8,2 millones, mientras el BCP busca restablecer la credibilidad en el sistema financiero.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/06/rescate-de-fondos-mutuos-alcanzaron-desembolsos-por-g-107000-millones-y-usd-82-millones/",
+        "http://www.lanacion.com.py/negocios/2026/12/06/fernando-rivarola-el-bcp-recuperara-la-credibilidad-con-hechos-contundentes-y-autonomia/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Eisenkot conforma gobierno en Israel sin Netanyahu",
+      "resumen": "Gadi Eisenkot anunció la creación de una coalición gubernamental que abre la posibilidad de concretar un nuevo ejecutivo en Israel sin la presencia de Benjamin Netanyahu.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/06/eisenkot-comunica-que-ha-formado-gobierno-y-abre-la-via-a-una-investidura-sin-netanyahu/"
+      ],
+      "delicada": true
+    }
+  ]
+}
