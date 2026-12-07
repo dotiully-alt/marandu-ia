@@ -1,0 +1,109 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Operativo Caacupé moviliza a miles de fieles",
+      "resumen": "Diversas instituciones coordinan atención médica, distribución de alimentos y controles de seguridad para la multitud de peregrinos que llegan a la Basílica. Se prevén altas temperaturas y tormentas hacia el martes.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/07/caacupe-2026-en-vivo-peregrinacion-clima-transito-y-horarios-de-misas-en-la-basilica/",
+        "http://www.lanacion.com.py/pais/2026/12/07/ips-despliega-siete-puestos-y-refuerza-con-20-ambulancias-la-cobertura-sanitaria-en-caacupe/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Habilitan nuevo paso superior en Pedrozo",
+      "resumen": "La infraestructura vial busca facilitar el desplazamiento seguro de las familias locales entre Pedrozo y Jhugua Jhu, evitando la interferencia directa con el tránsito pesado de la ruta principal.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/07/habilitan-paso-superior-en-la-zona-de-pedrozo/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Senacsa y Fundassa inician capacitaciones",
+      "resumen": "Comenzaron los entrenamientos y capacitaciones dirigidos a los coordinadores técnicos para ajustar la preparación institucional con miras al trabajo de campo del sector ganadero.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/07/senacsa-y-fundassa-inician-preparativos/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Palmeiras se corona campeón con paraguayos",
+      "resumen": "El conjunto brasileño venció 2-1 a Gremio y sumó su tercer título de la temporada en un encuentro que contó con la presencia de cinco futbolistas paraguayos en cancha.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/futboledicion-impresa/2026/12/07/otro-titulo-para-palmeiras/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Reanudan la búsqueda del vuelo MH370",
+      "resumen": "El Gobierno de Malasia confirmó que retomará los trabajos de rastreo del avión desaparecido en 2014, buscando dar respuesta a uno de los mayores misterios de la aviación comercial internacional.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/07/malasia-confirma-reanudacion-de-busqueda-de-vuelo-desaparecido-mh370/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Operativo Caacupé moviliza a miles de fieles",
+  "prompt_imagen": "Minimalist flat vector illustration of the Basilica of Caacupé under a sunset sky with blue, red and white elements, digital editorial art style, clean design, no text, no real people, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Operativo Caacupé moviliza a miles de fieles\n🇵🇾 Habilitan nuevo paso superior en Pedrozo\n🌾 Senacsa y Fundassa inician capacitaciones\n⚽ Palmeiras se corona campeón con paraguayos\n🌎 Reanudan la búsqueda del vuelo MH370\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Caacupé #EconomiaPy #UenoBank #Itaipu #DeportesPy #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Caso Ueno: reportan impagos y presentan denuncia",
+      "resumen": "Grupo Vázquez registra impagos en bonos, mientras la empresa Nubicom Argentina presentó una denuncia penal ante la Fiscalía contra directivos de Ueno Bank por el cobro fallido de un cheque por USD 2,9 millones.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/07/caso-ueno-grupo-vazquez-registra-impagos-de-bonos-y-advierten-sobre-riesgo-de-pagos-preferenciales/",
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/07/nubicom-argentina-denuncio-en-la-fiscalia-a-directivos-de-ueno-bank/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Falta detalle sobre depósitos de Itaipú",
+      "resumen": "Un informe revela que la entidad binacional mantiene 778 millones de dólares en el sistema financiero paraguayo, aunque en su balance de junio no se especificaron las entidades bancarias donde están custodiados.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/07/itaipu-tiene-us-778-millones-en-paraguay-pero-su-balance-de-junio-no-decia-en-que-bancos/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Salud registra 32 muertes respiratorias",
+      "resumen": "Las autoridades sanitarias informaron que en las últimas cuatro semanas se contabilizaron 32 fallecimientos por afecciones respiratorias, acumulando 300 víctimas mortales en lo que va del año 2026.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/07/cuadros-respiratorios-32-muertes-en-4-semanas/"
+      ],
+      "delicada": true
+    }
+  ]
+}
