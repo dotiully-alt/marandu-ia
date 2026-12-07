@@ -1,0 +1,494 @@
+[
+ {
+  "medio": "ABC Color",
+  "titulo": "Zanara, la colorida guacamaya que será la mascota del Mundial Femenino 2027",
+  "texto": "",
+  "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/07/zanara-la-colorida-guacamaya-que-sera-la-mascota-del-mundial-femenino-2027/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "EE.UU. acusa a Rusia y China en la ONU de ocultar incumplimientos de las sanciones a Irán",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/07/eeuu-acusa-a-rusia-y-china-en-la-onu-de-ocultar-incumplimientos-de-las-sanciones-a-iran/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Video: liberaron a brasileño secuestrado esta mañana en San Alberto",
+  "texto": "",
+  "link": "https://www.abc.com.py/policiales/2026/12/07/liberaron-a-brasileno-secuestrado-esta-manana-en-san-alberto/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "España-Senegal y Francia-Italia, semifinales del Mundial sub-17 de fútbol",
+  "texto": "",
+  "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/07/espana-senegal-y-francia-italia-semifinales-del-mundial-sub-17-de-futbol/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "España, Inglaterra y Brasil comparten el bombo de favoritas en el sorteo del Mundial 2027",
+  "texto": "",
+  "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/07/espana-inglaterra-y-brasil-comparten-el-bombo-de-favoritas-en-el-sorteo-del-mundial-2027/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Canadá está dispuesto a negociar un acuerdo comercial con Brasil al margen del Mercosur",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/07/canada-esta-dispuesto-a-negociar-un-acuerdo-comercial-con-brasil-al-margen-del-mercosur/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Bogotá recorta a la mitad los fondos para infraestructura escolar y refuerza a la policía",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/07/bogota-recorta-a-la-mitad-los-fondos-para-infraestructura-escolar-y-refuerza-a-la-policia/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Monseñor Valenzuela exige reparar el daño al pueblo en caso Ueno Bank",
+  "texto": "",
+  "link": "https://www.abc.com.py/nacionales/2026/12/07/monsenor-valenzuela-exige-reparar-el-dano-al-pueblo-en-caso-ueno-bank/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "¡Alerta por tormentas! Estos son los 4 departamentos afectados",
+  "texto": "",
+  "link": "https://www.abc.com.py/clima/2026/12/07/alerta-por-tormentas-estos-son-los-4-departamentos-afectados/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Acusan de homicidio al sospechoso de matar a corredora salvadoreña en Nueva York",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/07/acusan-de-homicidio-al-sospechoso-de-matar-a-corredora-salvadorena-en-nueva-york/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Isaac Romero llega a cinco goles; Fofana y Vargas, a tres",
+  "texto": "",
+  "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/07/isaac-romero-llega-a-cinco-goles-fofana-y-vargas-a-tres/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Martes, 8 de diciembre de 2026",
+  "texto": "",
+  "link": "https://www.abc.com.py/deportes/polideportivo/2026/12/07/martes-8-de-diciembre-de-2026/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "La bolsa de São Paulo cae el 0,83 %, tras el anuncio de Lula de subir impuestos a la banca",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/07/la-bolsa-de-sao-paulo-cae-el-083-tras-el-anuncio-de-lula-de-subir-impuestos-a-la-banca/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Salud: estos son los motivos de consultas más frecuentes en Caacupé",
+  "texto": "",
+  "link": "https://www.abc.com.py/nacionales/2026/12/07/presion-alta-ampollas-y-dolores-musculares-entre-las-consultas-mas-frecuentes-en-caacupe/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Wall Street cierra en rojo y el Nasdaq baja el 1,49 % lastrado por Nvidia y Tesla",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/07/wall-street-cierra-en-rojo-y-el-nasdaq-baja-el-149-lastrado-por-nvidia-y-tesla/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "El chavismo se movilizará \"por la paz\" tras el ataque a la caravana de Machado",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/07/el-chavismo-se-movilizara-por-la-paz-tras-el-ataque-a-la-caravana-de-machado/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Inicia el juicio de EE.UU. contra soldado que se lucró apostando sobre captura de Maduro",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/07/inicia-el-juicio-de-eeuu-contra-soldado-que-se-lucro-apostando-sobre-captura-de-maduro/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Alonso Valdez se proclama hexacampeón peruano de saltos ecuestres y busca su cupo olímpico",
+  "texto": "",
+  "link": "https://www.abc.com.py/deportes/polideportivo/2026/12/07/alonso-valdez-se-proclama-hexacampeon-peruano-de-saltos-ecuestres-y-busca-su-cupo-olimpico/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Remesas por WhatsApp, un emprendimiento latino en EEUU que aprovecha subida de los envíos",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/07/remesas-por-whatsapp-un-emprendimiento-latino-en-eeuu-que-aprovecha-subida-de-los-envios/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Mensaje de la ornamentación de la imagen y del altar: esperanza, consuelo y devoción",
+  "texto": "",
+  "link": "https://www.abc.com.py/nacionales/2026/12/07/mensaje-de-la-ornamentacion-de-la-imagen-y-del-altar-esperanza-consuelo-y-devocion/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Mirá la postal navideña de Felipe VI y su familia",
+  "texto": "",
+  "link": "https://www.abc.com.py/gente/2026/12/07/mira-la-postal-navidena-de-felipe-vi-y-su-familia/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Pedro Pascal, dolido con el cambio político en España: \"Va contra la libertad de la gente\"",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/07/pedro-pascal-dolido-con-el-cambio-politico-en-espana-va-contra-la-libertad-de-la-gente/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Andy García recuerda su exilio de Cuba, al recibir de Donald Trump el Premio Kennedy",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/07/andy-garcia-recuerda-su-exilio-de-cuba-al-recibir-de-donald-trump-el-premio-kennedy/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Olimpia prepara la Supercopa y mira al argentino Tomás Bottari para el 2027",
+  "texto": "",
+  "link": "https://www.abc.com.py/deportes/futbol/olimpia/2026/12/07/olimpia-prepara-la-supercopa-y-mira-al-argentino-tomas-bottari-para-el-2027/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Más de mil familias son evacuadas en Asunción por la crecida del río Paraguay",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/07/mas-de-mil-familias-son-evacuadas-en-asuncion-por-la-crecida-del-rio-paraguay/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Piden remover al contralor y al subcontralor por parcialismo",
+  "texto": "",
+  "link": "https://www.abc.com.py/politica/2026/12/07/piden-remover-al-contralor-y-al-subcontralor-por-parcialismo/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Bolivia espera recibir 14,6 millones de dólares por transporte de gas argentino a Brasil",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/07/bolivia-espera-recibir-146-millones-de-dolares-por-transporte-de-gas-argentino-a-brasil/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Piden ayuda para asistir a familias desplazadas por la crecida del río en Asunción",
+  "texto": "",
+  "link": "https://www.abc.com.py/nacionales/2026/12/07/piden-ayuda-para-asistir-a-familias-desplazadas-por-la-crecida-del-rio-en-asuncion/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Caacupé: Kurusu Peregrino ya es solo de paso peatonal hasta mañana",
+  "texto": "",
+  "link": "https://www.abc.com.py/nacionales/2026/12/07/caacupe-kurusu-peregrino-ya-es-solo-de-paso-peatonal-hasta-manana/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "La Scala de Milán se divide ante un Otelo cruel (y blanco) en el laberinto del delirio",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/07/la-scala-de-milan-se-divide-ante-un-otelo-cruel-y-blanco-en-el-laberinto-del-delirio/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "El barril de petróleo brent baja el 0,38 % y se cambia a 89,55 dólares",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/07/el-barril-de-petroleo-brent-baja-el-038-y-se-cambia-a-8955-dolares/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Acusan a un menor de diecisiete años del asesinato de un cocinero chino en Nueva York",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/07/acusan-a-un-menor-de-diecisiete-anos-del-asesinato-de-un-cocinero-chino-en-nueva-york/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Personajes atípicos en Caacupé: entre la devoción, el arte callejero y el sustento económico",
+  "texto": "",
+  "link": "https://www.abc.com.py/nacionales/2026/12/07/personajes-atipicos-en-caacupe-entre-la-devocion-el-arte-callejero-y-el-sustento-economico/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Ayolas se suma a la campaña “Más luces, menos ruido”",
+  "texto": "",
+  "link": "https://www.abc.com.py/nacionales/2026/12/07/ayolas-se-suma-a-la-campana-mas-luces-menos-ruido/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Según fiscala, secuestradores de brasileño eran del PCC",
+  "texto": "",
+  "link": "https://www.abc.com.py/este/2026/12/07/segun-fiscala-secuestradores-de-brasileno-eran-del-pcc/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Intenso movimiento en la Estación de Buses: peregrinos parten rumbo a Caacupé",
+  "texto": "",
+  "link": "https://www.abc.com.py/nacionales/2026/12/07/intenso-movimiento-en-la-estacion-de-buses-peregrinos-parten-rumbo-a-caacupe/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Guitarricadelafuente, sobre su debut en los Globos de Oro: \"Solo hay una primera vez\"",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/07/guitarricadelafuente-sobre-su-debut-en-los-globos-de-oro-solo-hay-una-primera-vez/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Leones del Escogido se refuerzan con los lanzadores estadounidenses Foster y Art Warren",
+  "texto": "",
+  "link": "https://www.abc.com.py/deportes/polideportivo/2026/12/07/leones-del-escogido-se-refuerzan-con-los-lanzadores-estadounidenses-foster-y-art-warren/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Catalina Cruz, primera latina en liderar la mayoría demócrata de la Asamblea de Nueva York",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/07/catalina-cruz-primera-latina-en-liderar-la-mayoria-democrata-de-la-asamblea-de-nueva-york/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Asalto a local de cobranzas: un detenido, un arma y un vehículo incautados en Encarnación",
+  "texto": "",
+  "link": "https://www.abc.com.py/policiales/2026/12/07/asalto-a-local-de-cobranzas-un-detenido-un-arma-y-un-vehiculo-incautados-en-encarnacion/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Alliana destacó operativo conjunto tras la liberación del productor Rodrigo da Silva",
+  "texto": "Mediante sus redes sociales oficiales, el presidente de la República, Pedro Alliana, destacó el operativo conjunto realizado por el Ministerio del Interior, la Policía Nacional y la Fiscalía, tras concretarse este sábado en horas de la tarde la liberación del productor brasileño Rodrigo da Silva.",
+  "link": "http://www.lanacion.com.py/politica/2026/12/07/alliana-destaco-operativo-conjunto-tras-la-liberacion-del-productor-rodrigo-da-silva/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Encarnación: Sebastián Remesowski logró reducir un 6 % la deuda heredada de Luis Yd",
+  "texto": "Luego de un mes de haber asumido el cargo de intendente de Encarnación, el colorado Sebastián Remesowski, logró reducir un 6 % de la deuda heredada de la administración del dirigente opositor Luis Yd. La nueva administración recibió las arcas municipales con un pasivo de G. 58.252.852.935.",
+  "link": "http://www.lanacion.com.py/politica/2026/12/07/encarnacion-sebastian-remesowski-logro-reducir-un-6-la-deuda-heredada-de-luis-yd/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Baruja pide a Cartes pujar por su reelección para que la ANR tenga “chances de retener el poder″",
+  "texto": "“Todos en el Partido Colorado estamos en la misma línea de trabajar por la normalización de la República del Paraguay”, dijo el secretario político de la nucleación tradicional y ministro de Obras Públicas y Comunicaciones (MOPC) Juan Carlos Baruja, al sostener que aún no es momento para concentrar la atención en la discusión de candidaturas con miras a los comicios generales del 2028.",
+  "link": "http://www.lanacion.com.py/politica/2026/12/07/baruja-pide-a-cartes-pujar-por-su-reeleccion-para-que-la-anr-tenga-chances-de-retener-el-poder/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "El rock despide a Kevin Godley, fundador de 10cc y director de icónicos videoclips",
+  "texto": "El músico británico tenía 81 años y dejó una huella en el rock de los 70 y en la historia del videoclip junto a Lol Creme. Foto: Getty Images/AFP",
+  "link": "http://www.lanacion.com.py/espectaculo/2026/12/07/el-rock-despide-a-kevin-godley-fundador-de-10cc-y-director-de-iconicos-videoclips/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Paraguay lleva “El loco de Cervantes” al Festival Abriendo el Telón de Corrientes",
+  "texto": "La puesta del Grupo Teatral La Mirada, con Héctor Silva, llegará a Corrientes del 11 al 13 de diciembre, junto a elencos de Argentina y otros países. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/espectaculo/2026/12/07/paraguay-lleva-el-loco-de-cervantes-al-festival-abriendo-el-telon-de-corrientes/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Cristina Paoli, Hernán Miranda y Hugo Cataldo renuevan la cartelera de arte",
+  "texto": "El artista Hugo Cataldo Barudi habilitó recientemente su exposición denominada “Sueños minerales”, en Fuga Villa Morra. Foto: fuga.morra",
+  "link": "http://www.lanacion.com.py/espectaculo/2026/12/07/cristina-paoli-hernan-miranda-y-hugo-cataldo-renuevan-la-cartelera-de-arte/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "La OSCA clausurará el ciclo Sinfonía divertida en la parroquia Trinidad",
+  "texto": "La presentación será el 9 de diciembre, a las 20:00, en la parroquia Santísima Trinidad, con acceso libre y un repertorio sinfónico. Foto: OSCA",
+  "link": "http://www.lanacion.com.py/espectaculo/2026/12/07/la-osca-clausurara-el-ciclo-sinfonia-divertida-en-la-parroquia-trinidad/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "San Ignacio Guazú rescata su legado futbolístico con el Festival del Manga Ñembosarái",
+  "texto": "El festival será el 28 de diciembre e incluirá propuestas culturales, deportivas y artísticas sobre el ancestral juego guaraní. Foto: SNC",
+  "link": "http://www.lanacion.com.py/espectaculo/2026/12/07/san-ignacio-guazu-rescata-su-legado-futbolistico-con-el-festival-del-manga-nembosarai/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Balneário Camboriú recibirá el 2027 con Shakira y un show pirotécnico de USD 1,1 millones",
+  "texto": "La cantante actuará el 31 de diciembre en Balneário Camboriú, con acceso gratuito en la playa y fuegos artificiales de alto costo.",
+  "link": "http://www.lanacion.com.py/espectaculo/2026/12/07/balneario-camboriu-recibira-el-2027-con-shakira-y-un-show-pirotecnico-de-usd-11-millones/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "“Amanecer en la cosecha” lidera la taquilla y supera los USD 500 millones a nivel mundial",
+  "texto": "La película lideró en Paraguay y sumó tres fines de semana en la cima de EE. UU., con más de USD 502 millones en todo el mundo hoy. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/espectaculo/2026/12/07/amanecer-en-la-cosecha-lidera-la-taquilla-y-supera-los-usd-500-millones-a-nivel-mundial/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "MDS planteará excluir de la ley de pensión universal a adultos mayores que tributan",
+  "texto": "El ministro de Desarrollo Social, Tadeo Rojas, manifestó que se encuentran trabajando en la modificación de la ley de Pensión Universal para Adultos Mayores, cuya aplicación e inclusión de más beneficiados inició en el mes de noviembre del 2024.",
+  "link": "http://www.lanacion.com.py/politica/2026/12/07/mds-planteara-excluir-de-la-ley-de-pension-universal-a-adultos-mayores-que-tributan/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Industria de servicios proyecta generar hasta 50.000 empleos en cinco años",
+  "texto": "La industria paraguaya de servicios y tercerización busca ampliar su presencia en los mercados internacionales y elevar su capacidad de generación de empleo hasta alcanzar los 50.000 puestos de trabajo en un plazo de cinco a diez años, según la Cámara Paraguaya de Servicios y Tercerización (Capaser).",
+  "link": "http://www.lanacion.com.py/negocios/2026/12/07/industria-de-servicios-proyecta-generar-hasta-50000-empleos-en-cinco-anos/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "¿Arrugas por tomar mate? Una inventora propone una solución para materos coquetos",
+  "texto": "Una emprendedora argentina ideó un complemento para la bombilla que busca evitar el gesto repetitivo de fruncir la boca al tomar mate. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/estilodevida/2026/12/07/arrugas-por-tomar-mate-una-inventora-propone-una-solucion-para-materos-coquetos/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Operativo Caacupé: Cruz Roja reporta 166 atenciones y pide evitar llevar niños y adultos mayores",
+  "texto": "La Cruz Roja Paraguaya registró 166 atenciones en el marco del Operativo Caacupé durante las 24 horas comprendidas entre el mediodía del domingo 6 y el mediodía de este lunes 7 de diciembre, informó el coordinador general del despliegue, Francisco Núñez, a La Nación/Nación Media.",
+  "link": "http://www.lanacion.com.py/pais/2026/12/07/operativo-caacupe-cruz-roja-reporta-166-atenciones-y-pide-evitar-llevar-ninos-y-adultos-mayores/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "John Leguizamo confiesa que “La Odisea” de Nolan lo dejó nervioso y abrumado",
+  "texto": "El actor colombiano-estadounidense habló sobre los desafíos de interpretar a Eumeo y la transformación física que exigió la película. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/espectaculo/2026/12/07/john-leguizamo-confiesa-que-la-odisea-de-nolan-lo-dejo-nervioso-y-abrumado/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Critics Choice Awards: “La Odisea” bate récord y “La bola negra” suma 11 nominaciones",
+  "texto": "La película española comparte el segundo puesto con “Dune: Part Three”, mientras “La Odisea” establece una marca histórica. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/espectaculo/2026/12/07/critics-choice-awards-la-odisea-bate-record-y-la-bola-negra-suma-11-nominaciones/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "“La bola negra” hace historia como primera película española premiada por el AFI",
+  "texto": "El American Film Institute seleccionó diez películas y diez series de 2026, con dos producciones distinguidas fuera de competencia. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/espectaculo/2026/12/07/la-bola-negra-hace-historia-como-primera-pelicula-espanola-premiada-por-el-afi/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "National Board of Review distingue a “Project Hail Mary” como mejor película de 2026",
+  "texto": "La producción de ciencia ficción obtuvo tres distinciones, mientras “Wild Horse Nine” también se destacó con tres galardones. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/espectaculo/2026/12/07/national-board-of-review-distingue-a-project-hail-mary-como-mejor-pelicula-de-2026/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "“Your Mother Your Mother Your Mother” encabeza las nominaciones a los Spirit Awards 2027",
+  "texto": "La película de Bassam Tariq obtuvo siete candidaturas, mientras Penélope Cruz fue nominada por su actuación en “The Invite”. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/espectaculo/2026/12/07/your-mother-your-mother-your-mother-encabeza-las-nominaciones-a-los-spirit-awards-2027/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "“Panic Carefully”: Julia Roberts enfrenta el terror en nuevo filme del creador de “Mr. Robot”",
+  "texto": "La actriz protagoniza el nuevo thriller de Sam Esmail, que aborda una ola de violencia y el respaldo popular a un misterioso atacante. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/espectaculo/2026/12/07/panic-carefully-julia-roberts-enfrenta-el-terror-en-nuevo-filme-del-creador-de-mr-robot/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Una historia de coraje: Camila se graduó de abogada pese a perder la vista a los 13 años",
+  "texto": "Tras perder la vista en la adolescencia, Camila Morínigo se graduó en Derecho y proyecta trabajar por la inclusión y los derechos. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/pais/2026/12/07/una-historia-de-coraje-camila-se-graduo-de-abogada-pese-a-perder-la-vista-a-los-13-anos/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Peregrinos podrán actualizar sus datos electorales en tres puntos de Cordillera",
+  "texto": "Funcionarios de la Justicia Electoral han brindado atención en la ciudad de en Caacupé, Ypacaraí y Eusebio Ayala, para facilitar a los peregrinantes la actualización de sus datos en el Registro Cívico Permanente (RCP) de cara a las próximas Elecciones Generales de 2028.",
+  "link": "http://www.lanacion.com.py/politica/2026/12/07/peregrinos-podran-actualizar-sus-datos-electorales-en-tres-puntos-de-cordillera/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Comunidad El Triunfo: Indert promete títulos de la tierra, a 30 años de la expropiación",
+  "texto": "La comunidad El Triunfo, ubicada en el Km 34 de la Ruta PY02, distrito de Minga Guazú vuelve a tener esperanza sobre la posibilidad de acceder a los títulos de propiedad que su población espera desde la expropiación de la tierra, hace 30 años, después de la promesa asumida por la administración del Indert. Es lo dijo a La Nación/Nación Media Teodoro Galeano, producto y dirigentes de la comunidad.",
+  "link": "http://www.lanacion.com.py/pais/2026/12/07/comunidad-el-triunfo-indert-promete-titulos-de-la-tierra-a-30-anos-de-la-expropiacion/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "MEC prevé iniciar las clases el 2 de marzo y establece 181 días de actividad escolar en 2027",
+  "texto": "El calendario tentativo establece 181 días de clases, vacaciones de invierno en julio y actividades preparatorias desde febrero. Foto: Archivo",
+  "link": "http://www.lanacion.com.py/pais/2026/12/07/mec-preve-iniciar-las-clases-el-2-de-marzo-y-establece-181-dias-de-actividad-escolar-en-2027/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Viruela símica suma 17 nuevos contagios y eleva a 47 los casos en lo que va del año",
+  "texto": "Vigilancia de la Salud reportó 17 nuevos contagios; Central y Asunción ya reúnen el 94 % de los casos confirmados en todo el país. Foto: Archivo",
+  "link": "http://www.lanacion.com.py/pais/2026/12/07/viruela-simica-suma-17-nuevos-contagios-y-eleva-a-47-los-casos-en-lo-que-va-del-ano/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Un total de 680 personas privadas de libertad culminó sus estudios en centros penitenciarios",
+  "texto": "La iniciativa del Ministerio de Justicia y el MEC permitió completar la formación básica y media de internos, con miras a su reinserción social. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/pais/2026/12/07/un-total-de-680-personas-privadas-de-libertad-culmino-sus-estudios-en-centros-penitenciarios/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Operativo Caacupé: MINNA brindó atención a 220 niños durante la festividad mariana",
+  "texto": "El MINNA desplegó espacios de cuidado e intervenciones en calle para resguardar a niños y adolescentes durante la festividad religiosa. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/pais/2026/12/07/operativo-caacupe-minna-brindo-atencion-a-220-ninos-durante-la-festividad-mariana/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Puesto de asistencia de Itaipú ya recibió a 200.000 peregrinos",
+  "texto": "El puesto funciona las 24 horas mediante cuatro turnos: mañana, tarde, noche y madrugada.",
+  "link": "http://www.lanacion.com.py/pais/2026/12/07/puesto-de-asistencia-de-itaipu-ya-recibio-a-200000-peregrinos/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Narváez: “Nuestra prioridad debe ser seguir trabajando para restablecer el orden”",
+  "texto": "La diputada Jazmín Narváez destacó la rápida reacción de las instituciones para hacer frente a la crisis generada por la caída de un banco y señaló que el desafío es recuperar la confianza de la ciudadanía.",
+  "link": "http://www.lanacion.com.py/politica/2026/12/07/narvaez-nuestra-prioridad-debe-ser-seguir-trabajando-para-restablecer-el-orden/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Periodista de DW insta a desarrollar un consumo crítico de noticias ante la IA",
+  "texto": "El periodista y corresponsal de Deutsche Welle (DW) en Berlín, Thomas Sparrow, visitó Paraguay esta semana, como parte de una gira por cuatro países, invitado por el Gobierno alemán a través de su embajada. En su estadía por Asunción, brindó un taller dirigido a periodistas, y conferencias abierto al público en general, donde abordó los desafíos que plantea la desinformación en la era de la [...]",
+  "link": "http://www.lanacion.com.py/politica/2026/12/07/periodista-de-dw-insta-a-desarrollar-un-consumo-critico-de-noticias-ante-la-ia/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Plan Central 3 supera el 15 % de avance en obras viales en distintos barrios de Luque",
+  "texto": "Los trabajos del Plan Central 3 superan el 15 % de avance y apuntan a mejorar la circulación y la conexión entre barrios de Luque. Foto: MOPC",
+  "link": "http://www.lanacion.com.py/negocios/2026/12/07/plan-central-3-supera-el-15-de-avance-en-obras-viales-en-distintos-barrios-de-luque/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Los miniautos eléctricos conquistan Europa: miden 2,4 metros y no superan los 45 km/h",
+  "texto": "El Citroën Ami crece en Europa; alquilarlo cuesta 60 euros al mes y se vende en Uruguay, pero no oficialmente en Paraguay. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/estilodevida/2026/12/07/los-miniautos-electricos-conquistan-europa-miden-24-metros-y-no-superan-los-45-kmh/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Vapor Cué busca convertir su legado histórico en un atractivo para el turismo y las inversiones",
+  "texto": "El ministro Marco Riquelme visitó el parque de Caraguatay y destacó su patrimonio naval, además de las oportunidades para reactivar el hotel. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/negocios/2026/12/07/vapor-cue-busca-convertir-su-legado-historico-en-un-atractivo-para-el-turismo-y-las-inversiones/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Caraguatay impulsa sus mipymes con innovación, producción e inversiones para crecer",
+  "texto": "El MIC recorrió cuatro emprendimientos del distrito que apuestan por nuevos mercados, valor agregado, generación de empleo y diversificación. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/negocios/2026/12/07/caraguatay-impulsa-sus-mipymes-con-innovacion-produccion-e-inversiones-para-crecer/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Tupãsy Rape: las 17 imágenes marianas que acompañan los ocho kilómetros rumbo a Itacuá",
+  "texto": "El camino une el Circuito Comercial de Encarnación con el santuario y reúne historia, devoción y 17 imágenes marianas de América Latina. Foto: Rocío Gómez/Nación Media",
+  "link": "http://www.lanacion.com.py/pais/2026/12/07/tupasy-rape-las-17-imagenes-marianas-que-acompanan-los-ocho-kilometros-rumbo-a-itacua/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Operativo Caacupé: Ejército brinda atención sanitaria e hidratación las 24 horas a los fieles",
+  "texto": "La unidad del Comando Logístico opera las 24 horas con atención primaria, entrega de medicamentos básicos e hidratación.",
+  "link": "http://www.lanacion.com.py/pais/2026/12/07/operativo-caacupe-ejercito-brinda-atencion-sanitaria-e-hidratacion-las-24-horas-a-los-fieles/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Fuego en el Shopping Lion afectó a 36 vehículos en pleno microcentro de Ciudad del Este",
+  "texto": "El incendio desatado en el estacionamiento del Shopping Lion del microcentro comercial de Ciudad del Este, ya controlado en proceso de enfriamiento dejó como resultado preliminar 9 automóviles y 27 motocicletas afectadas, de los cuales, 18 motocicletas fueron consumidas por el fuego, según manifestó a La Nación/Nación Media, el comisario Francisco Rolón, jefe de la Comisaría 1a.",
+  "link": "http://www.lanacion.com.py/pais/2026/12/07/fuego-en-el-shopping-lion-afecto-a-36-vehiculos-en-pleno-microcentro-de-ciudad-del-este/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Alliana destaca asistencia a familias afectadas por inundaciones en varios puntos del país",
+  "texto": "El presidente de la República, Pedro Alliana, informó que el Gobierno nacional continúa desplegando asistencia a las familias afectadas por las inundaciones en distintos puntos del país, mediante la entrega de alimentos y ayuda humanitaria. El mandatario destacó los operativos se realizan en coordinación con la Secretaría de Emergencia Nacional, las Fuerzas Armadas, la Ande y la Essap, con [...]",
+  "link": "http://www.lanacion.com.py/politica/2026/12/07/alliana-destaca-asistencia-a-familias-afectadas-por-inundaciones-en-varios-puntos-del-pais/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Mariano Roque Alonso inicia reparación de su principal acceso con apoyo del Gobierno",
+  "texto": "Con el apoyo del Gobierno Nacional, la Municipalidad de Mariano Roque Alonso, bajo la administración del Intendente Julián Vega, inició los trabajos de bacheo y reparación de la calle Boquerón, principal acceso al centro de la ciudad. Asimismo, el jefe comunal anunció que se vienen grandes cosas para el distrito.",
+  "link": "http://www.lanacion.com.py/politica/2026/12/07/mariano-roque-alonso-inicia-reparacion-de-su-principal-acceso-con-apoyo-del-gobierno/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "IPS fortalece su red de sangre con capacitación y coordinación entre hospitales en el país",
+  "texto": "El encuentro reunió a profesionales de hospitales para compartir experiencias y mejorar la atención transfusional en todo el país. Foto: IPS",
+  "link": "http://www.lanacion.com.py/pais/2026/12/07/ips-fortalece-su-red-de-sangre-con-capacitacion-y-coordinacion-entre-hospitales-en-el-pais/"
+ },
+ {
+  "medio": "Valor Agro",
+  "titulo": "Ferias de consumo: la demanda absorbe mayor oferta de hacienda y sostiene precios firmes",
+  "texto": "Las ferias de consumo ganan peso como alternativa de venta para los productores ganaderos, en un momento en que las plantas exportadoras tienen sus escalas de faena prácticamente completas, incluso hasta las primeras semanas de enero. Pese al aumento de la oferta de hacienda en los recintos feriales, la demanda acompaña y los precios se [&#8230;]",
+  "link": "https://www.valoragro.com.py/ganaderia/ferias-de-consumo-la-demanda-absorbe-mayor-oferta-de-hacienda-y-sostiene-precios-firmes/"
+ },
+ {
+  "medio": "Valor Agro",
+  "titulo": "Estratego desembarca en Paraguay para potenciar las decisiones estratégicas de los agronegocios",
+  "texto": "Con una mirada sobre las oportunidades de crecimiento que tiene Paraguay como productor y exportador de alimentos, Estratego, la empresa de consultoría estratégica de la familia Caputi, realizó su lanzamiento oficial en el país, con el objetivo de intensificar su actividad en 2027 y acompañar el desarrollo de las empresas agropecuarias. La presentación convocó a [&#8230;]",
+  "link": "https://www.valoragro.com.py/empresas/estratego-desembarca-en-paraguay-para-potenciar-las-decisiones-estrategicas-de-los-agronegocios/"
+ }
+]
