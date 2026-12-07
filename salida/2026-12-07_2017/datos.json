@@ -1,0 +1,98 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Crecida del río Paraguay obliga a evacuar en Asunción",
+      "resumen": "Más de mil familias debieron abandonar sus hogares en Asunción tras la subida del río Paraguay. Organizaciones y vecinos solicitan asistencia urgente para los damnificados.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/07/mas-de-mil-familias-son-evacuadas-en-asuncion-por-la-crecida-del-rio-paraguay/",
+        "https://www.abc.com.py/nacionales/2026/12/07/piden-ayuda-para-asistir-a-familias-desplazadas-por-la-crecida-del-rio-en-asuncion/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Operativo Caacupé: piden no llevar a niños ni ancianos",
+      "resumen": "La Cruz Roja registró más de 160 atenciones en la festividad de Caacupé y sugirió evitar acudir con personas vulnerables. El paso por Kurusu Peregrino se mantiene peatonal.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/07/caacupe-kurusu-peregrino-ya-es-solo-de-paso-peatonal-hasta-manana/",
+        "http://www.lanacion.com.py/pais/2026/12/07/operativo-caacupe-cruz-roja-reporta-166-atenciones-y-pide-evitar-llevar-ninos-y-adultos-mayores/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Plantean excluir de pensión a adultos mayores que tributan",
+      "resumen": "El Ministerio de Desarrollo Social prepara un ajuste a la ley de Pensión Universal para apartar del beneficio a aquellas personas mayores de edad que continúen pagando impuestos.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica/2026/12/07/mds-planteara-excluir-de-la-ley-de-pension-universal-a-adultos-mayores-que-tributan/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Sector de servicios proyecta crear 50.000 empleos",
+      "resumen": "La Cámara Paraguaya de Servicios y Tercerización estima la generación de hasta 50.000 puestos de trabajo en los próximos cinco a diez años mediante la expansión hacia mercados externos.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/07/industria-de-servicios-proyecta-generar-hasta-50000-empleos-en-cinco-anos/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Canadá busca acuerdo comercial directo con Brasil",
+      "resumen": "El gobierno canadiense expresó su interés en iniciar negociaciones para un tratado bilateral de comercio con Brasil, independientemente de los acuerdos del Mercosur.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/07/canada-esta-dispuesto-a-negociar-un-acuerdo-comercial-con-brasil-al-margen-del-mercosur/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Bolsa de São Paulo cae tras anuncio de tributos a bancos",
+      "resumen": "El principal indicador de la bolsa brasileña registró un descenso del 0,83 % luego de las declaraciones del gobierno sobre un alza en la carga impositiva a las entidades financieras.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/07/la-bolsa-de-sao-paulo-cae-el-083-tras-el-anuncio-de-lula-de-subir-impuestos-a-la-banca/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Crecida del río Paraguay obliga a evacuar en Asunción",
+  "prompt_imagen": "An editorial vector illustration showing a police ribbon opening into a vast agricultural field in Alto Parana under a dramatic sky, minimal graphic design, dark blue and gold color scheme, no real people, no text, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Crecida del río Paraguay obliga a evacuar en Asunción\n🇵🇾 Operativo Caacupé: piden no llevar a niños ni ancianos\n💰 Plantean excluir de pensión a adultos mayores que tributan\n💰 Sector de servicios proyecta crear 50.000 empleos\n🌎 Canadá busca acuerdo comercial directo con Brasil\n💰 Bolsa de São Paulo cae tras anuncio de tributos a bancos\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #SanAlberto #Asuncion #Caacupe #EconomiaPy #Olimpia #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Liberan a productor brasileño secuestrado en San Alberto",
+      "resumen": "El productor Rodrigo da Silva fue liberado tras un operativo en Alto Paraná. Autoridades investigan la implicancia de integrantes del grupo criminal PCC en el hecho.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/policiales/2026/12/07/liberaron-a-brasileno-secuestrado-esta-manana-en-san-alberto/",
+        "http://www.lanacion.com.py/politica/2026/12/07/alliana-destaco-operativo-conjunto-tras-la-liberacion-del-productor-rodrigo-da-silva/"
+      ],
+      "delicada": true
+    }
+  ]
+}
