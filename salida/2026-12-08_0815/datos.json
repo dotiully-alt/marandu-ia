@@ -1,0 +1,111 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Alerta por tormentas y ráfagas de hasta 90 km/h",
+      "resumen": "Tras un feriado caluroso, se prevé el ingreso de un frente de tormentas severas con vientos fuertes en gran parte del territorio nacional a partir del mediodía.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/clima/2026/12/08/pronostico-del-tiempo-en-que-zonas-habra-calor-humedo-y-en-donde-se-esperan-rafagas-de-hasta-90-kmh/",
+        "http://www.lanacion.com.py/destacado/2026/12/08/meteorologia-preve-un-feriado-caluroso-y-nuevo-ingreso-de-sistema-de-tormentas/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Sector servicios prevé crear 50.000 empleos",
+      "resumen": "Gremios del rubro presentaron un plan enfocado en formación, tecnología y competitividad internacional para impulsar la oferta laboral.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/08/la-industria-de-servicios-prevegenerar-hasta-50000-empleos/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Costos de exportación suben 30% por mediterraneidad",
+      "resumen": "La falta de litoral obliga a realizar fletes adicionales y transbordos de carga, encareciendo el envío al exterior de productos del campo e industria.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/08/la-mediterraneidad-cuanto-gastan-los-exportadores-para-llegar-al-mar/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Pedro Valiente gana la final de GP 600 en Brasil",
+      "resumen": "El piloto paraguayo se impuso en la última carrera del año en la categoría de motociclismo GP 600 disputada en suelo brasileño.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/otros_deportes_edicion_impresa/2026/12/08/pedro-valiente-se-impone-en-brasil/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Alerta por tormentas y ráfagas de hasta 90 km/h",
+  "prompt_imagen": "A minimalist editorial illustration showing a majestic Paraguayan basilica under a dramatic blue sky with subtle storm clouds overhead, combined with abstract graphic lines representing financial flow, vibrant colors, clean design, no text, no real people, no logos.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Alerta por tormentas y ráfagas de hasta 90 km/h\n💰 Sector servicios prevé crear 50.000 empleos\n🌾 Costos de exportación suben 30% por mediterraneidad\n⚽ Pedro Valiente gana la final de GP 600 en Brasil\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Caacupé #EconomiaPy #ClimaPy #MaranduIA #DeportesPy #Actualidad",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Iglesia critica al Estado en la misa de Caacupé",
+      "resumen": "Durante la festividad mariana, monseñor Valenzuela cuestionó la corrupción estatal. La celebración contó con la presencia del presidente Pedro Alliana y dejó cerca de 10.000 asistencias médicas.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/08/el-estado-le-ha-fallado-a-su-pueblo-el-duro-mensaje-de-monsenor-valenzuela-en-la-misa-central-de-caacupe/",
+        "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/08/caacupe-recibe-a-los-fieles-y-pide-frenar-la-corrupcion/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Ahorristas anuncian marcha por crisis financiera",
+      "resumen": "Clientes afectados denuncian que el Banco Central no cumplió con los desembolsos prometidos y marcharán al Congreso, mientras analistas evalúan el impacto del caso Ueno en el crédito para 2027.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/08/crisis-de-ueno-que-tan-fuerte-podria-ser-el-golpe-al-empleo-y-al-credito-en-2027/",
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/08/ahorristas-denuncian-incumplimiento-del-bcp-y-marcharan-hasta-el-congreso/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "SEN brinda asistencia en el Chaco y los Bañados",
+      "resumen": "La Secretaría de Emergencia Nacional entregó insumos a 600 familias de Puerto Pinasco y prosigue con los traslados de damnificados por la crecida del río en Asunción.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/08/sen-asiste-a-familias-en-el-chaco-y-sigue-evacuando-en-los-banados/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Presentan pruebas de corrupción contra Maduro",
+      "resumen": "Investigaciones señalan un esquema corporativo encabezado por el mandatario saliente que habría dejado pérdidas por 36.000 millones de dólares a Venezuela.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/mundo_edicion_impresa/2026/12/08/presentan-pruebas-contra-maduro/"
+      ],
+      "delicada": true
+    }
+  ]
+}
