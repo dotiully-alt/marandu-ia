@@ -1,0 +1,107 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Caacupé reunió a 3 millones de fieles",
+      "resumen": "Las festividades marianas en Caacupé cerraron con una asistencia estimada de 3 millones de personas. El evento generó un movimiento económico cercano a los 30 millones de dólares durante los días de festividad.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/policiales/2026/12/08/caacupe-2026-estos-son-los-numeros-que-arroja-la-policia-tras-gran-operativo/",
+        "http://www.lanacion.com.py/negocios/2026/12/08/alrededor-de-3-millones-de-fieles-asistieron-a-la-fiesta-mariana-de-caacupe-segun-intendente/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Serrati asume la dirección de la Appec",
+      "resumen": "La Asociación de Productores y Exportadores renovó sus autoridades para el período 2026-2028. Fernando Serrati liderará el gremio buscando fortalecer la competitividad e integración del sector.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/08/fernando-serrati-asume-la-presidencia-de-appec-y-apunta-a-la-integracion-y-competitividad/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Recicladoras reducirán inversión en 2027",
+      "resumen": "La Cámara de Industrias Sustentables anunció que ajustará sus inversiones para el próximo año. El sector atribuye la medida a la pérdida de ingresos provocada por la fluctuación del dólar en 2026.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/08/industria-recicladora-reducira-inversiones-por-menor-ingreso-a-causa-del-dolar/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Félix Pérez se corona campeón U22 en básquet",
+      "resumen": "El conjunto de Félix Pérez logró la victoria ante San José y conquistó el título del torneo masculino Sub 22 de baloncesto a nivel nacional.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/polideportivo/2026/12/08/felix-perez-derrota-a-san-jose-para-quedarse-con-el-titulo-u22-de-basket/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "La Fed evalúa nueva subida de tasas de interés",
+      "resumen": "La Reserva Federal de Estados Unidos comenzó su última reunión del año para definir la política monetaria. El mercado prevé un alza de 0,25 puntos en las tasas de interés para contener la inflación.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/mundo/2026/12/08/fed-comienza-su-ultima-reunion-de-politica-monetaria-del-ano-y-el-mercado-espera-subida-de-tasas/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "TSJE alista gestión para elecciones 2028",
+      "resumen": "El ministro César Rossel se alista para asumir la presidencia del TSJE en 2027, un período clave para encarar las internas partidarias y organizar los comicios generales de 2028.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica/2026/12/08/presidencia-tsje-rossel-apunta-a-garantizar-transparencia-de-cara-a-las-elecciones-de-2028/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Caacupé reunió a 3 millones de fieles",
+  "prompt_imagen": "Conceptual editorial illustration representing a massive pilgrimage path leading to a stylized church dome, flat vector art style with warm gold and deep blue tones, clean geometric lines, no text, no real people, no logos.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Caacupé reunió a 3 millones de fieles\n🌾 Serrati asume la dirección de la Appec\n💰 Recicladoras reducirán inversión en 2027\n⚽ Félix Pérez se corona campeón U22 en básquet\n🌎 La Fed evalúa nueva subida de tasas de interés\n🇵🇾 TSJE alista gestión para elecciones 2028\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Caacupé #EconomíaPy #TSJE #BásquetPy #Mundo #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Cuestionan controles cruzados en Ueno Bank",
+      "resumen": "Documentos públicos revelaron que directivos imputados de Ueno Bank ocuparon previamente cargos en la empresa auditora encargada de certificar la solvencia de la entidad financiera.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/08/exempleada-de-auditora-que-avalo-numeros-de-ueno-era-directora-del-banco/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Incautan 260 celulares en frontera con Brasil",
+      "resumen": "Dos paraguayos fueron detenidos en la aduana de Foz de Yguazú tras intentar ingresar al vecino país con 260 aparatos de contrabando ocultos en dos vehículos con chapa paraguaya.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/08/en-aduana-de-foz-aprehenden-a-dos-paraguayos-y-se-incautan-de-260-celulares-de-contrabando/"
+      ],
+      "delicada": true
+    }
+  ]
+}
