@@ -1,0 +1,108 @@
+{
+  "noticias": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Cuotas de noviembre y diciembre pasan al final",
+      "resumen": "La banca matriz dispuso que las cuotas de los meses de noviembre y diciembre de los clientes pasen al final del calendario de pagos, aplicándose sin generar intereses adicionales, penalidades, comisiones ni ningún otro tipo de cargo extra.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/09/cuotas-de-noviembre-y-diciembre-de-clientes-pasan-al-final-del-calendario/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Río Paraguay entra en zona de alerta en Asunción",
+      "resumen": "Asunción y Villeta experimentaron un incremento de 18 centímetros en el nivel del río Paraguay. Con esta crecida, la capital llegó a los 5,50 metros, posicionándose oficialmente en la zona de alerta según el reporte de Meteorología.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/08/asuncion-registra-la-crecida-mas-importante-y-entra-en-zona-de-alerta/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Proyectan instalar una industria por distrito",
+      "resumen": "El plan económico gubernamental prevé la instalación de una industria por cada distrito del país, acompañada de una preparación de créditos destinados a mipymes para generar empleo, disminuir la informalidad y mejorar los ingresos familiares.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/09/instalaran-una-industria-por-distrito-y-preparan-creditos-para-mipymes/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Irán cierra oficinas y escuelas por falta de energía",
+      "resumen": "Ante la escasez crítica de energía que atraviesa el país, las autoridades de Irán ordenaron el cierre temporal de las oficinas públicas y de todos los centros educativos para mitigar el consumo general.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/09/iran-cierra-oficinas-publicas-y-centros-educativos-ante-la-escasez-de-energia/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Zverev y Alcaraz encabezan el Abierto de Australia",
+      "resumen": "Los tenistas Alexander Zverev y Carlos Alcaraz figuran en lo más alto de la lista oficial de inscritos anunciada para disputar la siguiente edición del Abierto de Australia en el circuito internacional de tenis.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/tenis/2026/12/09/zverev-y-alcaraz-encabezan-la-lista-de-inscritos-del-abierto-de-australia/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "OTROS",
+      "titulo": "Microsoft alerta sobre idioma propio de la IA",
+      "resumen": "Especialistas de Microsoft advirtieron que la inteligencia artificial ha comenzado a desarrollar y utilizar patrones de comunicación en un idioma propio, desconocido e ininterpretable hasta el momento para los seres humanos.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/ciencia/2026/12/09/microsoft-avisa-de-que-la-ia-empieza-a-comunicarse-en-un-idioma-que-los-humanos-desconocen/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Cuotas de noviembre y diciembre pasan al final",
+  "prompt_imagen": "Editorial illustration of a stormy city skyline with fallen trees and heavy rain, dramatic lighting, minimalist style, no text, no real people, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n💰 Cuotas de noviembre y diciembre pasan al final\n🇵🇾 Río Paraguay entra en zona de alerta en Asunción\n💰 Proyectan instalar una industria por distrito\n🌎 Irán cierra oficinas y escuelas por falta de energía\n⚽ Zverev y Alcaraz encabezan el Abierto de Australia\n📌 Microsoft alerta sobre idioma propio de la IA\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#MaranduIA #Paraguay #Noticias #Actualidad #Asuncion #Economia #Mundo #Deportes",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Ocho muertos y graves destrozos por temporal",
+      "resumen": "Un fuerte temporal con vientos de hasta 100 km/h azotó Asunción y el departamento Central, dejando al menos ocho fallecidos, árboles caídos, bloqueos de avenidas y hospitales con pocas horas de combustible para generadores. El Gobierno activó un gabinete de emergencia.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/09/temporal-hospitales-tienen-combustible-para-solo-dos-horas-mas-de-funcionamiento-de-sus-generadores/",
+        "https://www.abc.com.py/nacionales/2026/12/09/temporal-en-paraguay-estas-suren-las-principales-avenidas-bloqueadas-por-arboles-caidos/",
+        "http://www.lanacion.com.py/pais/2026/12/09/reportan-ocho-fallecidos-tras-temporal/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Detienen a hombre-bomba frente a la Cancillería",
+      "resumen": "La policía brasileña detuvo a un hombre que se había rociado con combustible y amenazaba con hacer estallar su vehículo frente al edificio de la Cancillería en Brasilia, en medio de situaciones de alta tensión reportadas en la región.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/mundo_edicion_impresa/2026/12/09/detienen-a-hombre-bomba/"
+      ],
+      "delicada": true
+    }
+  ]
+}
