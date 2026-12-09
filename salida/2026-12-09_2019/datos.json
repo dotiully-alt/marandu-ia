@@ -1,0 +1,111 @@
+{
+  "noticias": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Itaipú alcanza récord mundial histórico de producción",
+      "resumen": "La hidroeléctrica Itaipú llegó a la marca histórica de 3.200 millones de megavatios-hora acumulados desde el inicio de sus operaciones en 1984, un registro inédito a nivel global.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/09/itaipu-alcanza-record-nunca-visto-en-el-mundo-en-produccion-de-energia/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Evalúan impacto del temporal en zonas frutihortícolas",
+      "resumen": "Productores del sector frutihortícola iniciaron el relevamiento de datos para determinar los daños causados por las fuertes lluvias y vientos en sus áreas de cultivo.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/09/productores-frutihorticolas-buscan-determinar-el-impacto-del-temporal-en-las-zonas-productivas/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Ríos Paraguay y Paraná registran continuas crecidas",
+      "resumen": "El nivel del río Paraguay sigue en aumento frente a Asunción, mientras que el río Paraná sobrepasó el umbral de alerta en Ayolas, según reportes meteorológicos.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/09/rio-paraguay-sube-en-asuncion-y-anuncian-que-la-crecida-continuara/",
+        "https://www.abc.com.py/clima/2026/12/09/el-parana-supera-el-nivel-de-alerta-en-ayolas-y-sigue-creciendo/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Joshua Duerksen logra Top 10 en ensayos de F2 en Abu Dhabi",
+      "resumen": "El piloto paraguayo Joshua Duerksen finalizó entre los diez primeros puestos durante la primera jornada de entrenamientos de la Fórmula 2 disputada en el circuito de Abu Dhabi.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/motor/2026/12/09/joshua-duerksen-comienza-con-un-top-10-las-pruebas-de-formula-2-en-abu-dhabi/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "La Fed incrementa nuevamente las tasas de interés",
+      "resumen": "La Reserva Federal de Estados Unidos aprobó un nuevo aumento en las tasas de interés para contener la inflación, generando reacciones en los mercados de Wall Street.",
+      "medios": [
+        "La Nación",
+        "ABC Color"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/mundo/2026/12/09/la-fed-sacude-wall-street-con-una-nueva-suba-de-las-tasas-de-interes/",
+        "https://www.abc.com.py/internacionales/2026/12/09/trump-se-queja-de-la-subida-de-tipos-de-interes-de-una-fed-con-panico-a-la-inflacion/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Itaipú alcanza récord mundial histórico de producción",
+  "prompt_imagen": "Editorial illustration depicting a storm scene with dark clouds over urban infrastructure, fallen power lines, and stylized rain graphic elements, minimal design, vector style, dark blue and dark grey tones.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n💰 Itaipú alcanza récord mundial histórico de producción\n🌾 Evalúan impacto del temporal en zonas frutihortícolas\n🇵🇾 Ríos Paraguay y Paraná registran continuas crecidas\n⚽ Joshua Duerksen logra Top 10 en ensayos de F2 en Abu Dhabi\n🌎 La Fed incrementa nuevamente las tasas de interés\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Itaipu #JoshuaDuerksen #EconomiaPY #Actualidad #MaranduIA #ClimaPY",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Temporal causa destrozos y cortes masivos",
+      "resumen": "Un fuerte temporal provocó fallecidos, destrozos e interrupciones de luz y agua. La ANDE desplegó 750 obreros, la DNIT postergó vencimientos y la Corte suspendió plazos procesales.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/clima/2026/12/09/temporal-en-paraguay-minuto-a-minuto-fallecidos-y-destrozos-en-asuncion-y-central/",
+        "http://www.lanacion.com.py/pais/2026/12/09/ande-despliega-750-trabajadores-para-reponer-el-servicio-electrico-en-todo-el-pais/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Avance legislativo para activos de Ueno Bank",
+      "resumen": "El Senado otorgó media sanción al proyecto de ley que modifica la garantía de depósitos y fija medidas extraordinarias para agilizar la resolución bancaria y cobro de exempleados.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica/2026/12/09/senado-da-media-sancion-a-proyecto-que-busca-acelerar-la-recuperacion-de-activos-de-ueno-bank/",
+        "http://www.lanacion.com.py/negocios/2026/12/09/mtess-habilita-sistema-para-el-pago-de-adelanto-a-exempleados-del-grupo-vazquez/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Condenan a exintendente de San Pedro de Ycuamandyyú",
+      "resumen": "El exjefe municipal Gustavo Rodríguez fue condenado tras la conclusión del proceso judicial llevado en su contra en el departamento de San Pedro.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/politica/2026/12/09/condenan-a-exintendente-de-san-pedro-de-ycuamandyyu-gustavo-rodriguez/"
+      ],
+      "delicada": true
+    }
+  ]
+}
