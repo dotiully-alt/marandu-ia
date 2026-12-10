@@ -1,0 +1,110 @@
+{
+  "noticias": [
+    {
+      "categoria": "CAMPO",
+      "titulo": "Obras en la Ruta PY10 impulsarán el sector agrícola",
+      "resumen": "Comenzó la instalación de campamentos para pavimentar la Ruta PY10 con una inversión de USD 132,3 millones. La obra busca optimizar el transporte de 1,5 millones de toneladas de producción agrícola al año.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/10/ruta-py10-instalan-campamentos-y-preparan-el-inicio-de-las-obras-de-pavimentacion/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "La DNIT posterga vencimientos de impuestos al 14",
+      "resumen": "La Dirección Nacional de Ingresos Tributarios trasladó al 14 de diciembre las fechas límite de vencimientos previstos entre el 7 y 11 de este mes, debido a problemas técnicos experimentados en sus sistemas.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/10/dnit-vuelve-a-postergar-vencimientos-impositivos-hasta-el-14-de-diciembre/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "La RAE elige a su primera directora tras 300 años",
+      "resumen": "Inés Fernández-Ordóñez se convirtió en la primera mujer elegida para dirigir la Real Academia Española desde su fundación hace más de 300 años, según confirmó la propia institución en un comunicado oficial.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/mundo/2026/12/10/la-real-academia-espanola-elige-a-una-mujer-como-directora-por-primera-vez-en-mas-de-300-anos/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Juventus encamina su clasificación a octavos de final",
+      "resumen": "El conjunto italiano sumó una nueva goleada en el certamen europeo y quedó a un paso de sellar su clasificación formal a la etapa de octavos de final.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/futbol/internacional/2026/12/10/el-juventus-pone-pie-y-medio-en-octavos-con-otra-goleada/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Obras en la Ruta PY10 impulsarán el sector agrícola",
+  "prompt_imagen": "A dramatic vector graphic illustration of a storm-damaged city landscape with fallen trees, broken power lines, and heavy storm clouds overhead, minimalist news style, vector art.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🌾 Obras en la Ruta PY10 impulsarán el sector agrícola\n💰 La DNIT posterga vencimientos de impuestos al 14\n🌎 La RAE elige a su primera directora tras 300 años\n⚽ Juventus encamina su clasificación a octavos de final\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Temporal #UenoBank #PavoReal #RutaPY10 #DNIT #RAE",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Temporal causa 12 muertes y destrozos en el país",
+      "resumen": "Un fuerte temporal dejó 12 fallecidos y 1.500 árboles caídos en Asunción. Zonas como Ñemby y 34 barrios capitalinos continúan sin servicios de luz ni agua, mientras las autoridades activan planes de asistencia.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/10/nemby-en-emergencia-intendente-reporta-que-el-80-esta-sin-luz-y-sin-agua/",
+        "http://www.lanacion.com.py/pais/2026/12/10/tragedia-en-paraguay-estas-son-las-12-victimas-fatales-tras-el-fuerte-temporal/",
+        "http://www.lanacion.com.py/pais/2026/12/10/essap-informa-que-34-barrios-de-asuncion-y-area-metropolitana-siguen-sin-agua-tras-el-temporal/",
+        "http://www.lanacion.com.py/pais/2026/12/10/cifra-historica-asuncion-registra-1500-arboles-caidos-tras-el-paso-del-ciclon/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Ratifican prisión en caso Ueno Bank y BCP amplia plazo",
+      "resumen": "El juzgado confirmó la prisión preventiva de la exdirectora del BCP Liana Caballero. Por su parte, la entidad monetaria extendió el plazo para presentar ofertas por los activos y pasivos de Ueno Bank.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/judiciales/2026/12/10/caso-ueno-bank-juez-ratifica-prision-preventiva-para-la-exdirectora-del-bcp-liana-caballero/",
+        "http://www.lanacion.com.py/negocios/2026/12/10/bcp-extiende-plazo-para-recibir-ofertas-sobre-activos-y-pasivos-de-ueno-bank/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Inicia el juicio oral contra 26 acusados del caso Pavo Real",
+      "resumen": "Arrancó el juicio oral para 26 personas imputadas por presunto lavado de dinero y asociación criminal, señaladas como supuestos colaboradores y testaferros del capo narcotraficante Jarvis Chimenes Pavão.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/10/caso-pavo-real-inicio-juicio-contra-26-supuestos-colaboradores-y-testaferros-de-pavao/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Condenan a 4 años de prisión a exintendente de San Pedro",
+      "resumen": "El exintendente Gustavo Rodríguez Leguizamón recibió una pena de 4 años de cárcel por lesión de confianza. Exfuncionarios de finanzas y obras públicas también fueron sentenciados a penas de 1 año y 10 meses.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/judiciales/2026/12/10/condenan-a-4-anos-de-carcel-a-exintendente-de-san-pedro-de-ycuamandyyu-por-lesion-de-confianza/"
+      ],
+      "delicada": true
+    }
+  ]
+}
