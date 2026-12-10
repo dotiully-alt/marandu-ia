@@ -1,0 +1,107 @@
+{
+  "noticias": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Itaipú registra récord histórico de producción de energía",
+      "resumen": "La central hidroeléctrica Itaipú llegó a la marca acumulada de 3.200 millones de megavatios-hora. El logro resalta la eficiencia operativa de la entidad en la generación eléctrica regional.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/10/itaipu-alcanza-record-en-la-produccion-de-energia/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Impulsan el desarrollo de la industria porcina",
+      "resumen": "El sector porcino paraguayo busca expandirse mediante la integración entre agricultura, producción animal e industrialización, posicionando la carne de cerdo como uno de los rubros estrella del campo.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/foco/2026/12/10/nueva-joya-el-oro-rosado-de-sudamerica/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Cerro Porteño suma cuatro inhibiciones de FIFA",
+      "resumen": "El club azulgrana enfrenta sanciones de la FIFA que le impiden fichar jugadores debido a deudas pendientes por los pases de futbolistas y haberes de un exentrenador de la institución.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/futboledicion-impresa/2026/12/10/cuatro-inhibiciones-quebranto-azulgrana/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "El futbolista Christian Eriksen anuncia su retiro",
+      "resumen": "El mediocampista danés Christian Eriksen decidió poner fin a su carrera profesional. El jugador utilizaba un desfibrilador cardiaco desde su desvanecimiento en la Eurocopa disputada en 2021.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/futboledicion-impresa/2026/12/10/danes-christian-eriksen-anuncio-su-retirada/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Itaipú registra récord histórico de producción de energía",
+  "prompt_imagen": "A minimalist editorial illustration showing a storm-damaged city skyline with a symbolic glowing shield of assistance overhead, flat vector style, deep blues and emergency yellow accents, no people, no text, no logos.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n💰 Itaipú registra récord histórico de producción de energía\n🌾 Impulsan el desarrollo de la industria porcina\n⚽ Cerro Porteño suma cuatro inhibiciones de FIFA\n⚽ El futbolista Christian Eriksen anuncia su retiro\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Asuncion #Itaipu #CerroPorteno #Eriksen #UltimoMomento #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Declaran emergencia en Asunción y 5 departamentos",
+      "resumen": "El Poder Ejecutivo declaró emergencia por 30 días tras los severos daños del temporal. Cuadrillas y militares trabajan para restablecer la luz, limpiar calles y evacuar familias vulnerables afectadas por la crecida.",
+      "medios": [
+        "La Nación",
+        "ABC Color"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/10/ejecutivo-declara-emergencia-en-asuncion-y-cinco-departamentos/",
+        "https://www.abc.com.py/clima/2026/12/10/crecida-y-temporal-gobierno-prioriza-evacuaciones-y-despeje-de-calles-segun-ministro/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Falleció el titular de Capadei durante el temporal",
+      "resumen": "El empresario e ingeniero Raúl Constantino, presidente de la Cámara Paraguaya de Desarrolladores Inmobiliarios, falleció a los 62 años en medio de las intensas tormentas que azotaron la capital.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/foco/2026/12/10/raul-constantino-una-voz-que-impulso-el-desarrollo-inmobiliario-paraguayo/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Juraron nuevos miembros del Consejo de la Magistratura",
+      "resumen": "Alicia Pucheta, Enrique Berni y Jorge Bogarín prestaron juramento ante la Cámara de Senadores para asumir formalmente sus funciones dentro del órgano encargado de seleccionar magistrados.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/10/juraron-miembros-del-consejo-de-la-magistratura/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Grave crisis de recursos en la UNRWA por Gaza",
+      "resumen": "La agencia de la ONU advierte sobre la falta crítica de fondos para sostener la asistencia humanitaria en la Franja de Gaza, en un contexto de persistentes ataques e inseguridad extrema en la zona.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/10/la-unrwa-lamenta-una-falta-de-financiacion-para-su-trabajo-en-gaza-no-puede-seguir-asi/"
+      ],
+      "delicada": true
+    }
+  ]
+}
