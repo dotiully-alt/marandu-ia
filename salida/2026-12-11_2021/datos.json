@@ -1,0 +1,98 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Restablecen servicios de luz y agua tras el temporal",
+      "resumen": "Instituciones públicas y voluntarios trabajan en Asunción y Central para liberar calles, entregar asistencia y devolver el suministro de agua y energía a miles de usuarios afectados por las fuertes tormentas.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/11/reportan-que-121000-usuarios-siguen-sin-luz-en-asuncion-y-central/",
+        "http://www.lanacion.com.py/politica/2026/12/11/essap-restablecio-74-del-servicio-y-mas-de-400000-usuarios-ya-cuentan-con-energia-electrica/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Inundaciones preocupan a productores en el Chaco y Misiones",
+      "resumen": "Productores agropecuarios del Chaco alertan sobre cuantiosas pérdidas por acumulación de agua. Asimismo, en Villa Florida temen la afectación de campos comunales ante el avance de las crecidas.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/11/video-nos-hace-recordar-a-la-inundacion-del-83-productores-chaquenos-alertan-de-perdidas/",
+        "https://www.abc.com.py/clima/2026/12/11/villa-florida-teme-perder-campo-comunal-en-plena-emergencia-por-inundacion/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Restringen paso en puente Nanawa por choque de barcaza",
+      "resumen": "Autoridades habilitaron solo media calzada en el puente Nanawa de Concepción para realizar evaluaciones de infraestructura, luego de que una embarcación colisionara contra una de sus columnas.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/11/concepcion-cierran-media-calzada-del-puente-nanawa-para-evaluacion-estructural/",
+        "http://www.lanacion.com.py/negocios/2026/12/11/mopc-restringe-la-circulacion-por-el-puente-nanawa-a-causa-de-choque-de-barcaza/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "BCP define la transferencia de activos de Ueno Bank",
+      "resumen": "El Banco Central del Paraguay informó que las primeras operaciones de traspaso de activos y pasivos de Ueno Bank concluirían la próxima semana, tras evaluar varias ofertas en el proceso.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/11/transferencias-activos-y-pasivos-de-ueno-bank-se-concretarian-a-inicios-de-la-proxima-semana/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Gobierno autoriza el pago del aguinaldo al sector público",
+      "resumen": "A través de un decreto del Poder Ejecutivo, se fijaron las condiciones y cronogramas para autorizar el desembolso del aguinaldo 2026 destinado a los funcionarios de la administración estatal.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/11/gobierno-autoriza-el-pago-del-aguinaldo-2026-a-funcionarios-publicos/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Olimpia y Cerro encaran mercado con sanciones de FIFA",
+      "resumen": "Los dos clubes más populares del fútbol paraguayo deben resolver inhibiciones impuestas por la entidad rectora del fútbol mundial para poder inscribir contrataciones de cara a la nueva temporada.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/futbol/2026/12/11/olimpia-y-cerro-porteno-encaran-el-mercado-de-pases-con-inhibiciones-de-fifa/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Restablecen servicios de luz y agua tras el temporal",
+  "prompt_imagen": "Editorial illustration showing electrical utility trucks and workers repairing power lines in a stormy suburban landscape, clean graphic style, bold colors, atmospheric lighting, no text, no real people, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Restablecen servicios de luz y agua tras el temporal\n🌾 Inundaciones preocupan a productores en el Chaco y Misiones\n🇵🇾 Restringen paso en puente Nanawa por choque de barcaza\n💰 BCP define la transferencia de activos de Ueno Bank\n💰 Gobierno autoriza el pago del aguinaldo al sector público\n⚽ Olimpia y Cerro encaran mercado con sanciones de FIFA\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #MaranduIA #Asuncion #EconomiaPY #DeportesPY #Chaco #ActualidadPY",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Confirmada imputación a exdirector de Inteligencia SENAD",
+      "resumen": "La Cámara de Apelaciones ratificó el procesamiento contra Cristian Amarilla por supuesta filtración de información confidencial en beneficio del grupo investigado por narcotráfico denominado Clan Gomes.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/judiciales/2026/12/11/ratifican-imputacion-contra-exdirector-de-inteligencia-de-la-senad-por-filtracion-al-clan-gomes/"
+      ],
+      "delicada": true
+    }
+  ]
+}
