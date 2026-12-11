@@ -1,0 +1,107 @@
+{
+  "noticias": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Tres zonas concentran más del 60% del PIB nacional",
+      "resumen": "Central, Asunción y Alto Paraná lideran la participación en la economía paraguaya, mientras que Ñeembucú registró el mayor crecimiento. El dinamismo estuvo impulsado por servicios, construcción y electricidad.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/foco/2026/12/11/tres-territorios-concentran-mas-del-60-de-la-economia-paraguaya/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Paraguay suma más de 600 tractores agrícolas",
+      "resumen": "Entre enero y octubre se registró un fuerte incremento en la compra de tractores y pulverizadoras. La apreciación del guaraní ante el dólar favoreció las inversiones en el sector agropecuario.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/foco/agro/2026/12/11/paraguay-suma-mas-de-600-tractores-a-su-parque-de-maquinaria-agricola/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Entregan Premio Nobel de la Paz a Navanethem Pillay",
+      "resumen": "La jurista sudafricana recibió el galardón internacional y durante su discurso defendió la labor de la Corte Penal Internacional contra la impunidad en crímenes de gravedad extrema.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/mundo_edicion_impresa/2026/12/11/pillay-recibe-nobel-de-la-paz-y-defiende-a-cpi/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Zverev y Rybakina son los mejores tenistas del 2026",
+      "resumen": "La Federación Internacional de Tenis eligió al alemán Alexander Zverev y a la kazaja Elena Rybakina como los tenistas más destacados del año en el circuito mundial.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/tenis/2026/12/11/zverev-y-rybakina-mejores-jugadores-del-mundo-2026-para-la-federacion-internacional/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Tres zonas concentran más del 60% del PIB nacional",
+  "prompt_imagen": "Editorial illustration showing a severe rainstorm over a South American city, with fallen trees and rising river waters, dramatic lighting, dark storm clouds, artistic style, no real people, no text, no logos.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n💰 Tres zonas concentran más del 60% del PIB nacional\n🌾 Paraguay suma más de 600 tractores agrícolas\n🌎 Entregan Premio Nobel de la Paz a Navanethem Pillay\n⚽ Zverev y Rybakina son los mejores tenistas del 2026\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #TemporalParaguay #EconomiaPY #CampoParaguay #DeportesPY #NoticiasDelDia #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Efectos del temporal y crecida del río Paraguay",
+      "resumen": "La Policía confirmó 13 fallecidos tras el ciclón. Asunción registra 1.500 árboles caídos, cortes de agua y luz en varias zonas, mientras el río Paraguay se aproxima a los seis metros de altura.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/policiales/2026/12/11/temporal-policia-sube-a-13-los-fallecidos-vinculados/",
+        "http://www.lanacion.com.py/pais/2026/12/11/crecida-del-rio-paraguay-nos-estamos-preparando-para-lo-peor-dice-comandante-de-las-ff-mm/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Ratifican prisión preventiva para Liana Caballero",
+      "resumen": "Un juez rechazó el pedido de arresto domiciliario planteado por la defensa de la imputada, a pesar del ofrecimiento de una fianza real de un inmueble valuado en más de 2.080 millones de guaraníes.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/11/juez-ratifica-prision-para-liana-caballero/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Atentado con coche bomba deja fallecidos en Kiev",
+      "resumen": "Un ataque con vehículo explosivo en el centro de la capital ucraniana provocó la muerte de al menos cuatro personas. El hecho se produce en medio de un recrudecimiento de las ofensivas militares en la región.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/11/al-menos-cuatro-muertos-en-un-acto-terrorista-con-coche-bomba-en-el-centro-de-kiev/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Amplían plazo de ofertas por activos de Ueno Bank",
+      "resumen": "Debido a los cortes del suministro eléctrico e interrupciones en los sistemas informáticos tras el temporal, se prorrogó la recepción de propuestas para la adjudicación de activos y pasivos de la entidad.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/11/extienden-plazo-para-recibir-ofertas-sobre-activos-y-pasivos-de-ueno-bank/"
+      ],
+      "delicada": true
+    }
+  ]
+}
