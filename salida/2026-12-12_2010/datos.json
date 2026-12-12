@@ -1,0 +1,109 @@
+{
+  "noticias": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Exportaciones paraguayas a Argentina crecieron un 41,5%",
+      "resumen": "Según datos del Banco Central del Paraguay, los productos nacionales incrementaron sus envíos hacia Argentina con un salto del 41,5%, posicionando a ese país como un comprador clave de la producción local.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/12/productos-paraguayos-ganan-terreno-en-argentina-con-un-salto-del-415-en-las-exportaciones/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Costo para cultivar soja alcanza los USD 861 por hectárea",
+      "resumen": "La siembra de soja de la campaña 2026/27 registra el costo más alto de los últimos tres periodos. Las intensas lluvias por el fenómeno El Niño exigen un mayor gasto en insumos agrícolas como herbicidas.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/12/producir-soja-cuesta-usd-861ha-y-marca-el-valor-mas-elevado-de-las-ultimas-tres-zafras/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Paraguay queda fuera del Sudamericano de Hándbol",
+      "resumen": "Inconvenientes de origen presupuestario y bancario impidieron la participación del equipo paraguayo en el certamen sudamericano de la disciplina, según se confirmó oficialmente.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/polideportivo/2026/12/12/un-problema-bancario-y-presupuestario-dejo-a-paraguay-fuera-del-sudamericano-de-handbol/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Colombia acuerda comprar gas a Venezuela por déficit",
+      "resumen": "La estatal Ecopetrol anunció un acuerdo con PDVSA para importar gas natural desde Venezuela, con el fin de suplir el déficit generado por la reducción de las reservas energéticas colombianas.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/mundo/2026/12/12/colombia-firma-acuerdo-con-venezuela-para-importar-gas-ante-deficit/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "OTROS",
+      "titulo": "Teletón 2026 busca alcanzar su meta con apoyos digitales",
+      "resumen": "La maratón solidaria atraviesa sus horas finales e incentiva las donaciones mediante códigos QR y medios de pago electrónicos facilitados por Bancard para recibir aportes de todo el país.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/12/teleton-2026-entra-en-horas-decisivas-y-aguarda-aportes-para-llegar-a-su-meta/",
+        "http://www.lanacion.com.py/negocios/2026/12/12/un-qr-muchas-razones-para-ayudar-teleton-2026-recibe-donaciones-con-todos-los-medios-de-pago-digitales/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Exportaciones paraguayas a Argentina crecieron un 41,5%",
+  "prompt_imagen": "An editorial vector illustration showing storm clouds over a city landscape with a fallen tree blocking a street, clean lines, flat lighting, dramatic teal and orange color palette, no people, no text, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n💰 Exportaciones paraguayas a Argentina crecieron un 41,5%\n🌾 Costo para cultivar soja alcanza los USD 861 por hectárea\n⚽ Paraguay queda fuera del Sudamericano de Hándbol\n🌎 Colombia acuerda comprar gas a Venezuela por déficit\n📌 Teletón 2026 busca alcanzar su meta con apoyos digitales\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Asuncion #ClimaPY #EconomiaPY #Teleton2026 #DeportesPY #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Severo temporal provoca daños y víctimas en varias zonas",
+      "resumen": "Un fuerte temporal dejó una mujer fallecida en Asunción, más de 1.300 árboles caídos en la capital y unas 250 familias afectadas en Santaní tras el colapso de puentes e inundaciones.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/12/una-sexagenaria-se-convierte-en-la-victima-14-del-temporal-en-paraguay/",
+        "http://www.lanacion.com.py/pais/2026/12/12/asuncion-registra-mas-de-1300-arboles-caidos-y-despliega-30-cuadrillas-para-limpiar-la-ciudad/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Vacunación contra el dengue supera las 9.000 aplicaciones",
+      "resumen": "El Ministerio de Salud reportó que ya se aplicaron más de 9.000 dosis contra el dengue en Paraguay. Sin embargo, las autoridades señalaron que muy pocas personas se presentaron para completar la segunda dosis.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/12/vacunacion-contra-el-dengue-supera-las-9000-dosis-pero-pocas-personas-completaron-el-esquema/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "BCP y Asoban coordinan tareas por proceso de Ueno Bank",
+      "resumen": "La Asociación de Bancos del Paraguay y el Banco Central del Paraguay coordinan trabajos para avanzar en la resolución de Ueno Bank, con la prioridad puesta en la atención a los usuarios afectados.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/12/caso-ueno-asoban-y-bcp-coordinan-trabajos-para-avanzar-en-el-proceso-y-priorizar-a-los-afectados/"
+      ],
+      "delicada": true
+    }
+  ]
+}
