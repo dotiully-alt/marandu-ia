@@ -1,0 +1,109 @@
+{
+  "noticias": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Las exportaciones crecieron 24,2 % hasta noviembre",
+      "resumen": "Los envíos al exterior registraron un dinamismo sostenido al sumar 19.494,9 millones de dólares al cierre de noviembre, superando ampliamente lo obtenido en el mismo período del año anterior.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/12/exportaciones-con-dinamismo-se-expandieron-242-a-noviembre/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Advierten que impacto de El Niño durará varios años",
+      "resumen": "Especialistas destacan la necesidad de anticipar medidas en el sector agrícola mundial, ya que los efectos del fenómeno climático El Niño sobre la producción de alimentos se extenderán en el tiempo.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/12/el-impacto-de-el-nino-en-la-agricultura-mundial-puede-durar-anos-y-requiere-anticipacion/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Palmeiras busca el pase a la final con sello paraguayo",
+      "resumen": "El conjunto brasileño integrado por Gustavo Gómez, Ramón Sosa y Maurício disputa las semifinales frente al Mamelodi Sundowns. El defensor paraguayo recibió además un nuevo reconocimiento.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/futboledicion-impresa/2026/12/12/palmeiras-por-la-final-sonada/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Anuncian acuerdo de alto al fuego entre Rusia y Ucrania",
+      "resumen": "Según declaraciones del mandatario estadounidense, la presidencia rusa aceptó establecer dos treguas temporales y realizar un intercambio de prisioneros de guerra antes del cierre de año.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/mundo_edicion_impresa/2026/12/12/putin-acepta-llegar-a-un-alto-al-fuego-con-ucrania-para-fin-de-ano/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Las exportaciones crecieron 24,2 % hasta noviembre",
+  "prompt_imagen": "Minimalist editorial vector illustration showing a flooded neighborhood under heavy storm clouds with fallen electric poles, flat graphic design style, navy blue and dark yellow color palette, no real people, no text, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n💰 Las exportaciones crecieron 24,2 % hasta noviembre\n🌾 Advierten que impacto de El Niño durará varios años\n⚽ Palmeiras busca el pase a la final con sello paraguayo\n🌎 Anuncian acuerdo de alto al fuego entre Rusia y Ucrania\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #ClimaPy #ANDE #EconomiaPy #DeportesPy #ActualidadPy #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Temporal y crecida del río dejan a miles en emergencia",
+      "resumen": "Las lluvias persisten en Asunción y 10 departamentos. La ANDE reporta 110.000 usuarios sin luz tras fallas en reposición, mientras que la crecida del río Paraguay ya afecta a más de 1.000 personas en Concepción.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/11/ande-pide-disculpas-y-admite-que-se-equivoco-en-el-plazo-de-reposicion-aun-hay-110000-clientes-sin-luz/",
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/12/mas-de-1000-damnificados-por-crecida-del-rio-paraguay/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Cancelan licitación de Hambre Cero para lograr ahorro",
+      "resumen": "Se ordenó la cancelación del llamado para el programa Hambre Cero en Asunción, Central y Presidente Hayes. Con una nueva licitación se proyecta un ahorro anual cercano a los 69 millones de dólares.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/12/cancelan-licitacion-de-hambre-cero-y-buscan-ahorro-anual-de-usd-69-millones/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Murió en Inglaterra la persona más longeva del mundo",
+      "resumen": "Ethel Caterham falleció a la edad de 117 años. Organizaciones dedicadas al registro de longevidad confirmaron su deceso en territorio británico.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/12/muere-con-117-anos-en-inglaterra-la-persona-mas-vieja-del-mundo/",
+        "http://www.lanacion.com.py/mundo/2026/12/12/fallecio-a-los-117-anos-la-persona-mas-longeva-del-mundo/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Incautan 3.500 dosis de crack en Ciudad del Este",
+      "resumen": "Agentes detuvieron a una mujer sospechosa de distribuir estupefacientes a microvendedores y consumidores de la zona desde su vivienda en el Alto Paraná.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/12/incautan-3500-dosis-de-crack-en-ciudad-del-este/"
+      ],
+      "delicada": true
+    }
+  ]
+}
