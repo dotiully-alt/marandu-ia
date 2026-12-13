@@ -1,0 +1,95 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Caen cabeceras de puentes y aíslan San Pedro",
+      "resumen": "La caída de las estructuras de dos puentes en el departamento de San Pedro dejó prácticamente incomunicada a la zona norte del país tras las recientes lluvias.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/13/video-caen-dos-puentes-en-san-pedro-y-el-norte-del-pais-queda-aislado/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Protestas y falta de servicios tras el temporal",
+      "resumen": "Vecinos de Villa Elisa y San Antonio cerraron avenidas debido a varios días sin energía ni agua. Bomberos y cuadrillas brindan asistencia con agua potable y poda.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/13/video-bloqueo-de-avenida-en-villa-elisa-tras-seis-dias-a-oscuras-y-sin-agua/",
+        "http://www.lanacion.com.py/pais/2026/12/13/bomberos-de-nemby-brindaron-asistencia-humanitaria-proveyendo-agua-potable/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Reunión de URUPABOL para integración regional",
+      "resumen": "Autoridades de Paraguay, Uruguay y Bolivia se citan este lunes para coordinar proyectos conjuntos orientados al fortalecimiento del bloque regional.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica/2026/12/13/autoridades-de-uruguay-paraguay-y-bolivia-se-reuniran-para-fortalecer-la-integracion-regional/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Habilitan viaducto en la zona de Pedrozo",
+      "resumen": "Quedó abierto al tránsito el nuevo paso superior sobre la ruta PY02, diseñado para reemplazar el antiguo semáforo y agilizar la circulación vehicular.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/ojo/2026/12/13/paso-superior-habilitado-en-pedrozo/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Construirán pabellón de fisioterapia oncológica",
+      "resumen": "La Fundación Apostar por la Vida iniciará las obras en Hernandarias con financiamiento de Taiwán, en un terreno adjudicado por el Indert.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/13/fundacion-anuncia-obra-para-fisioterapia-oncologica-en-tierra-donada-por-indert/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Manuel Rojas logra bronce en esgrima",
+      "resumen": "El atleta paraguayo conquistó la medalla de bronce en el Campeonato Sudamericano de Esgrima tras una destacada actuación internacional.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/polideportivo/2026/12/13/manuel-rojas-conquista-el-bronce-en-el-sudamericano-de-esgrima/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Caen cabeceras de puentes y aíslan San Pedro",
+  "prompt_imagen": "A minimalist editorial illustration showing a broken concrete bridge over a wide river surrounded by green foliage, under a dramatic cloudy sky, vector art style, flat colors, clean graphic design",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Caen cabeceras de puentes y aíslan San Pedro\n🇵🇾 Protestas y falta de servicios tras el temporal\n💰 Reunión de URUPABOL para integración regional\n🇵🇾 Habilitan viaducto en la zona de Pedrozo\n🇵🇾 Construirán pabellón de fisioterapia oncológica\n⚽ Manuel Rojas logra bronce en esgrima\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #SanPedro #URUPABOL #Pedrozo #Hernandarias #DeportesPy #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Detienen a hombre por presunto abuso de su hija",
+      "resumen": "Agentes policiales detuvieron en Capitán Meza a un sujeto imputado tras la denuncia formal presentada por la madre de la niña de 6 años.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/13/detienen-en-capitan-meza-a-un-hombre-imputado-por-supuesto-abuso-de-su-hija-de-6-anos/"
+      ],
+      "delicada": true
+    }
+  ]
+}
