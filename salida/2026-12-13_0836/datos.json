@@ -1,0 +1,95 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Teletón supera su meta de recaudación",
+      "resumen": "La maratón solidaria Teletón logró alcanzar su objetivo financiero previsto para este año gracias al aporte de la ciudadanía y diversas organizaciones en todo el territorio nacional.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/13/teleton-llego-a-la-meta-un-pais-demostro-su-solidaridad-a-pesar-de-las-dificultades/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Lanzan créditos de auxilio para pymes tras el temporal",
+      "resumen": "El Crédito Agrícola de Habilitación y la AFD habilitaron líneas de financiamiento de hasta 9.000 millones de guaraníes para apoyar a micro, pequeñas y medianas empresas perjudicadas por las tormentas.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/13/temporal-lanzan-creditos-para-mipymes-afectadas/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Starlink dará conectividad a escuelas y hospitales",
+      "resumen": "Nuevos equipos de internet satelital se destinarán principalmente a instituciones educativas públicas, centros sanitarios y la Secretaría de Emergencia Nacional para reforzar la conectividad.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/13/starlink-reforzara-la-conectividad/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Paraguay será sede del Congreso Mundial Braford 2028",
+      "resumen": "El país recibirá a productores e inversionistas de la ganadería internacional en junio de 2028, lo que posicionará la producción genética bovina nacional en el escenario global.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/13/no-es-solo-una-exposicion-es-una-plataforma-para-mostrar-el-pais/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Claves y pautas sobre el cobro del aguinaldo 2026",
+      "resumen": "El Ministerio de Trabajo recordó que el aguinaldo es inembargable y debe abonarse antes del 31 de diciembre. Habilitaron además una herramienta digital para calcular el monto exacto.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/foco/2026/12/13/aguinaldo-2026-como-calcular-cuanto-te-corresponde-y-que-hacer-si-no-te-pagan/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Palmeiras queda fuera de la Copa Intercontinental",
+      "resumen": "El equipo brasileño cayó eliminado ante el Mamelodi Sundowns en penales, donde el paraguayo Gustavo Gómez falló su ejecución. El cuadro sudafricano jugará la final del torneo contra el PSG.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/futboledicion-impresa/2026/12/13/mamelodi-hunde-a-palmeiras/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Teletón supera su meta de recaudación",
+  "prompt_imagen": "A minimalist editorial digital illustration featuring energetic lines connecting a hydroelectric dam, satellite signals floating over school buildings, and financial growth graphics, vibrant modern color palette, clean aesthetic, no text, no real people, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Teletón supera su meta de recaudación\n💰 Lanzan créditos de auxilio para pymes tras el temporal\n🇵🇾 Starlink dará conectividad a escuelas y hospitales\n🌾 Paraguay será sede del Congreso Mundial Braford 2028\n💰 Claves y pautas sobre el cobro del aguinaldo 2026\n⚽ Palmeiras queda fuera de la Copa Intercontinental\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Itaipu #Teleton #EconomiaPy #DeportesPy #MaranduIA #ActualidadPy",
+  "apartadas": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Brasil propondrá bajar la tarifa de Itaipú para 2027",
+      "resumen": "Las delegaciones de Paraguay y Brasil se reunirán en Brasilia para negociar la tarifa energética de Itaipú, donde la postura brasileña apuntaría a una reducción para el año 2027.",
+      "medios": [
+        "La Nación",
+        "ABC Color"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/13/brasil-plantearia-reducir-tarifa-de-itaipu-en-2027/",
+        "https://www.abc.com.py/edicion-impresa/suplementos/economico/2026/12/13/tarifa-de-mercado-para-brasil/"
+      ],
+      "delicada": true
+    }
+  ]
+}
