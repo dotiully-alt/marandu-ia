@@ -1,0 +1,108 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Diputados aprueban ley de Alerta Temprana",
+      "resumen": "Tras las severas lluvias que afectaron a cientos de familias y causaron destrozos, la Cámara Baja aprobó un proyecto para fortalecer la prevención. El Poder Ejecutivo reportó la distribución de auxilio a damnificados.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/politica/2026/12/14/diputados-aprueban-proyecto-de-ley-de-alerta-temprana-que-busca-evitar-tragedias-ante-temporales/",
+        "http://www.lanacion.com.py/politica/2026/12/14/alliana-informa-que-ya-distribuyeron-612000-kilos-de-alimentos-a-familias-afectadas-por-las-inundaciones/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "El agro cierra 2026 con exportaciones récord",
+      "resumen": "El sector agroexportador registró marcas históricas en volúmenes e ingresos de divisas durante el 2026, aunque estiman una producción inferior a 12 millones de toneladas para el próximo periodo agrícola.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/14/agro-cierra-ano-record-en-exportaciones-pero-preve-menos-de-12-millones-de-t-el-proximo-ciclo/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Presentan el calendario del Rally Nacional 2027",
+      "resumen": "La organización del Campeonato Nacional de Rally anunció de manera oficial la programación de fechas y competencias previstas para la temporada 2027 en el país.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/motor/2026/12/14/el-campeonato-nacional-de-rally-ya-tiene-calendario-para-la-temporada-2027/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "António Guterres se despide de la ONU",
+      "resumen": "El secretario general de las Naciones Unidas ofreció su discurso final ante la Asamblea General del organismo, expresando su postura sobre el panorama global al término de su mandato.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/14/guterres-se-despide-de-asamblea-general-de-onu-sin-ilusiones-sobre-el-estado-del-mundo/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Harán maratón quirúrgica gratuita en Pilar",
+      "resumen": "Una jornada médica especializada brindará cirugías y estudios endoscópicos de forma gratuita a más de 200 pobladores de la ciudad de Pilar.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/14/mas-de-200-pacientes-accederan-a-cirugias-y-endoscopias-gratuitas-en-pilar/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Diputados aprueban ley de Alerta Temprana",
+  "prompt_imagen": "Editorial vector illustration of a rainstorm over a Paraguayan city skyline, integrated with financial graphs, a gavel symbol, and agricultural elements, clean modern aesthetic, soft color palette, no text, no real human faces, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Diputados aprueban ley de Alerta Temprana\n🌾 El agro cierra 2026 con exportaciones récord\n⚽ Presentan el calendario del Rally Nacional 2027\n🌎 António Guterres se despide de la ONU\n🇵🇾 Harán maratón quirúrgica gratuita en Pilar\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #MaranduIA #NoticiasParaguay #ClimaPy #UenoBank #EconomiaPy #RallyPy #NoticiasDelDia",
+  "apartadas": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Modifican ley de garantías por caso Ueno Bank",
+      "resumen": "La Cámara de Diputados aprobó ajustes a la Ley de Garantía de Depósitos para agilizar la devolución de fondos en un plazo máximo de 360 días, mientras ahorristas se manifestaron ante el Congreso exigiendo sus activos.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/14/diputados-modifican-ley-de-garantia-de-depositos-e-incorporan-medidas-extraordinarias-en-el-caso-ueno-bank/",
+        "http://www.lanacion.com.py/negocios/2026/12/14/ahorristas-de-ueno-se-movilizan-y-exigen-fecha-para-recuperar-sus-fondos/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Sancionan préstamo de US$ 150 millones",
+      "resumen": "La Cámara de Diputados dio visto bueno al endeudamiento por 150 millones de dólares destinados al pago de obligaciones pendientes con empresas del sector de la construcción vial.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/politica/2026/12/14/sancion-expres-en-diputados-al-prestamo-de-us-150-millones-para-pagar-a-vialeras/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Miguel Prieto se resta del pacto opositor",
+      "resumen": "El exintendente de Ciudad del Este confirmó que no participará de la firma formal del acuerdo de unidad entre dirigentes de la oposición con miras a las elecciones generales de 2028.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica/2026/12/14/prieto-no-estara-en-la-foto-de-unidad-y-vuelve-a-pasar-factura-al-plra/"
+      ],
+      "delicada": true
+    }
+  ]
+}
