@@ -1,0 +1,113 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "El río Paraguay alcanzará nivel crítico de 7 metros",
+      "resumen": "Meteorología advirtió que el río Paraguay sigue en ascenso y tocará los 7 metros esta semana en Asunción, afectando a familias ribereñas. Además, rige una alerta por lluvias intensas en el centro y sur.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/14/el-rio-paraguay-alcanzara-su-nivel-critico-en-asuncion-esta-semana/",
+        "https://www.abc.com.py/clima/2026/12/14/intensa-lluvia-sobre-el-sur-de-paraguay-a-que-hora-llegarian-a-asuncion/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Empresas reportan dificultades para pagar aguinaldos",
+      "resumen": "Diferentes sectores empresariales advierten sobre complicaciones para cumplir con la obligación del pago del aguinaldo a sus trabajadores a finales de este año, debido al contexto económico de varios rubros.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/14/pago-de-aguinaldo-que-dificultades-enfrentan-las-empresas-para-cumplir-este-diciembre/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Colectivo de la Línea 48 se incendió en Asunción",
+      "resumen": "Un bus de la empresa San Isidro ardió por completo sobre la avenida Primer Presidente. El chofer y los pasajeros evacuaron la unidad a tiempo sin sufrir lesiones, aunque el hecho generó congestión vehicular.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/14/video-bus-arde-en-llamas-sobre-la-avenida-primer-presidente/",
+        "http://www.lanacion.com.py/pais/2026/12/14/susto-en-el-botanico-un-bus-de-la-linea-48-se-incendio-y-provoco-caos-en-el-transito/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Avanzan ocho selecciones en el Torneo Interligas",
+      "resumen": "El torneo de fútbol de ascenso ingresa a sus fases finales con la confirmación de los ocho seleccionados locales que se mantienen en carrera por el título de la competición.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/futbol/ascenso/2026/12/14/las-ocho-selecciones-que-siguen-en-carrera-en-el-interligas/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Arranca la cumbre del G20 con foco en la economía",
+      "resumen": "Líderes de las principales economías del mundo se dan cita en la cumbre del G20 para discutir tensiones comerciales y geopolíticas, con intervenciones en modalidad presencial y virtual de jefes de Estado.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/14/putin-intervendra-este-lunes-en-la-cumbre-del-g20-de-modo-telematico/",
+        "http://www.lanacion.com.py/mundo/2026/12/14/trump-reune-al-g20-en-su-club-de-golf-de-miami-con-putin-y-xi-jinping-en-la-agenda/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "El río Paraguay alcanzará nivel crítico de 7 metros",
+  "prompt_imagen": "An editorial illustration representing electric power grids struggling under extreme weather and rising river waters, conceptual design with storm clouds, rising waters, and electric pylons, modern flat graphic style, vector art, vibrant contrast.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 El río Paraguay alcanzará nivel crítico de 7 metros\n💰 Empresas reportan dificultades para pagar aguinaldos\n🇵🇾 Colectivo de la Línea 48 se incendió en Asunción\n⚽ Avanzan ocho selecciones en el Torneo Interligas\n🌎 Arranca la cumbre del G20 con foco en la economía\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Asuncion #ANDE #ClimaPY #EconomiaPY #DeportesPY #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Cortes de luz generan protestas en Central",
+      "resumen": "Tras días sin luz por temporales, la ANDE prometió agilizar reparaciones. Mientras tanto, en Itá, un grupo de manifestantes por fallas de agua y luz retuvo momentáneamente al ministro de Obras Públicas.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/14/ande-pide-comprension-a-usuarios-algunos-de-los-cuales-llevan-6-dias-sin-luz/",
+        "http://www.lanacion.com.py/politica/2026/12/14/reclamo-por-servicios-basicos-ministro-baruja-quedo-en-medio-de-una-protesta-en-ita/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Santiago Peña vendió sus acciones de Ueno",
+      "resumen": "El presidente de la República concretó la salida de su participación en la entidad financiera, un día después de que el Ministerio Público designara a un fiscal para investigar denuncias vinculadas al caso.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/politica/2026/12/14/pena-saco-sus-acciones-de-ueno-un-dia-despues-que-le-asignaran-fiscal/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Investigan avioneta devuelta que reincidió en el narco",
+      "resumen": "La SENAD indagará cómo una aeronave incautada, que volvió a manos de su dueño en 2025 tras una decisión judicial, reincidió en vuelos clandestinos vinculados al tráfico de drogas hacia Bolivia.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/14/senad-investiga-como-una-avioneta-incautada-termino-vinculada-a-vuelos-narcos-hacia-bolivia/"
+      ],
+      "delicada": true
+    }
+  ]
+}
