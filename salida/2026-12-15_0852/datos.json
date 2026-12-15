@@ -1,0 +1,108 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Se desploma un puente sobre el río Jejuí en San Pedro",
+      "resumen": "Un puente ubicado en la Ruta PY22 colapsó en el departamento de San Pedro. Autoridades locales señalaron que se había advertido con anterioridad sobre el deterioro del paso vehicular.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/15/san-pedro-se-desploma-puente-en-ruta-py22-sobre-el-rio-jejui/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Comercio exterior paraguayo sumó US$ 38.417 millones",
+      "resumen": "Los datos registrados hasta el mes de noviembre reflejan un movimiento comercial global de Paraguay que alcanzó los 38.417 millones de dólares en lo que va del año.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/negocios/2026/12/15/el-comercio-exterior-de-paraguay-movilizo-us-38417-millones-a-noviembre/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Diputados aprueba Sistema de Alerta Temprana",
+      "resumen": "La Cámara Baja dio luz verde al SINAT para emitir avisos obligatorios ante eventos meteorológicos e incendios. La Dirección de Meteorología e Hidrología será la entidad encargada.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica/2026/12/15/diputados-aprueba-la-creacion-del-sistema-nacional-de-alerta-temprana-ante-eventos-extremos/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Olimpia recibe dos nuevas sanciones de la FIFA",
+      "resumen": "El club franjeado vuelve a ser inhibido por el máximo organismo del fútbol mundial debido a deudas pendientes que le impiden realizar contrataciones.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/futbol/olimpia/2026/12/15/olimpia-y-dos-nuevas-inhibiciones-fifa-cuanto-debe-pagar-en-total/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "OTROS",
+      "titulo": "Película paraguaya 'Narciso' es nominada a los Goya",
+      "resumen": "El filme nacional logró una candidatura en los célebres premios del cine español, representando nuevamente al audiovisual paraguayo en la competencia internacional.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/espectaculos/cine-y-tv/2026/12/15/narciso-vuelve-a-inscribir-a-paraguay-entre-los-nominados-de-los-premios-goya/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Rusia y Ucrania pactan tregua para las fiestas",
+      "resumen": "Ambos países acordaron pausar los combates durante las festividades de Navidad, Año Nuevo y la Pascua ortodoxa tras gestiones diplomáticas internacionales.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/mundo/2026/12/15/rusia-y-ucrania-acuerdan-una-tregua-por-navidad-ano-nuevo-y-la-pascua-ortodoxa/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Se desploma un puente sobre el río Jejuí en San Pedro",
+  "prompt_imagen": "A dramatic editorial illustration of rising river waters flooding a city in Paraguay, vector graphic style, stormy sky, no people, no text.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Se desploma un puente sobre el río Jejuí en San Pedro\n💰 Comercio exterior paraguayo sumó US$ 38.417 millones\n🇵🇾 Diputados aprueba Sistema de Alerta Temprana\n⚽ Olimpia recibe dos nuevas sanciones de la FIFA\n📌 Película paraguaya 'Narciso' es nominada a los Goya\n🌎 Rusia y Ucrania pactan tregua para las fiestas\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #ClimaParaguay #EconomiaPY #DeportesPY #Olimpia #CineParaguayo #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Crecidas e inundaciones provocan estragos en el país",
+      "resumen": "El río Paraguay superó los 7 metros y Concepción está bajo agua. Miles de familias fueron evacuadas en Asunción y se registró un fallecido en Caaguazú por el desborde de un arroyo tras intensas lluvias.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/15/video-el-rio-paraguay-sube-25-centimetros-en-un-dia-y-supera-los-7-metros/",
+        "http://www.lanacion.com.py/pais/2026/12/15/caaguazu-desborde-de-arroyo-dejo-un-fallecido/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Avanza devolución de fondos de Ueno Bank e investigan a IPS",
+      "resumen": "El BCP habilitó la plataforma para desembolsar G. 1,3 billones a clientes defraudados. A la par, la Fiscalía evalúa imputar al extitular del IPS por un depósito de G. 250.000 millones en el banco.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/15/bcp-anuncia-habilitacion-de-plataforma-para-segunda-tanda-de-devolucion-de-dinero/",
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/15/caso-ueno-bank-fiscalia-analiza-imputacion-contra-extitular-de-ips/"
+      ],
+      "delicada": true
+    }
+  ]
+}
