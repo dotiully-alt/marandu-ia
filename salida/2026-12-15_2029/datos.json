@@ -1,0 +1,107 @@
+{
+  "noticias": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Estiman que la economía paraguaya crecerá 5% este año",
+      "resumen": "Pese a los recientes inconvenientes climáticos y de infraestructura, las proyecciones oficiales mantienen una expectativa de expansión del producto interno bruto del 5 % para 2026 y 3,5 % para 2027.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/negocios/2026/12/15/pese-a-crisis-recientes-se-mantiene-proyeccion-del-pib-en-5-para-este-ano-y-35-para-el-2027/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "El MAG distribuye ayuda a familias rurales afectadas",
+      "resumen": "El Ministerio de Agricultura canaliza donaciones privadas y de la agricultura familiar para brindar asistencia alimentaria a los sectores productivos golpeados por las intensas lluvias.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/15/mag-distribuye-donaciones-para-asistir-a-familias-afectadas-por-inundaciones/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Clases escolares arrancarán en marzo de 2027",
+      "resumen": "Autoridades educativas confirmaron que el periodo lectivo 2027 iniciará en el tercer mes del año y no en febrero, con el fin de coordinar adecuadamente la implementación del programa Hambre Cero.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/15/mec-maidana-confirma-inicio-de-clases-en-marzo-2027-y-desiste-de-febrero-en-linea-con-hambre-cero/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Ñemby se consagra campeón nacional de salonismo C17",
+      "resumen": "El conjunto de Ñemby se adjudicó el título de la categoría C17 tras la definición del certamen, consolidando su destacada actuación en el torneo de fútbol de salón.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/polideportivo/2026/12/15/nemby-campeon-del-c17-paranaense-se-resigna-ante-wo-de-san-juan/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "OTROS",
+      "titulo": "Robert Downey Jr. devela su estrella en Hollywood",
+      "resumen": "El célebre actor estadounidense recibió su reconocimiento en el Paseo de la Fama rodeado de colegas del cine, destacando su trayectoria en la industria cinematográfica internacional.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/15/robert-downey-jr-recibe-estrella-en-el-paseo-de-la-fama-de-hollywood-rodeado-de-avengers/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Estiman que la economía paraguaya crecerá 5% este año",
+  "prompt_imagen": "A minimalist editorial vector illustration showing humanitarian assistance packages and food supplies being delivered over a flooded rural landscape, clean modern graphic design style, deep blue and teal tones, no real people, no text, no logos.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n💰 Estiman que la economía paraguaya crecerá 5% este año\n🌾 El MAG distribuye ayuda a familias rurales afectadas\n🇵🇾 Clases escolares arrancarán en marzo de 2027\n⚽ Ñemby se consagra campeón nacional de salonismo C17\n📌 Robert Downey Jr. devela su estrella en Hollywood\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#MaranduIA #NoticiasParaguay #Paraguay #Actualidad #EconomíaPy #DeportesPy #InundacionesPy #NoticiasDelDía",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Inundaciones: EE. UU. y Taiwán envían ayuda al país",
+      "resumen": "Tras las severas crecidas del río y temporales en varios departamentos, gobiernos extranjeros donaron fondos e insumos de asistencia, mientras pobladores afectados se movilizan pidiendo mayor contención.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/15/eeuu-ofrece-ayuda-a-paraguay-por-el-temporal-de-lluvias-y-manda-condolencias-por-victimas/",
+        "http://www.lanacion.com.py/politica/2026/12/15/para-asistir-a-familias-afectadas-embajada-de-taiwan-dona-usd-200000-en-insumos/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Diputados designa al nuevo Defensor del Pueblo",
+      "resumen": "La Cámara Baja eligió a Walter Olmedo como Defensor del Pueblo y a Olga Paredes como adjunta para el periodo 2026-2031. Ambos prestaron juramento ante el pleno legislativo.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica/2026/12/15/diputados-designa-a-walter-olmedo-como-defensor-del-pueblo-y-a-olga-paredes-como-adjunta/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Reportan decenas de heridos tras violencia en Colombia",
+      "resumen": "Una jornada de atentados y episodios de violencia dejó más de 60 personas heridas en territorio colombiano, generando preocupación en las autoridades locales sobre la seguridad ciudadana.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/15/colombia-vive-una-nueva-jornada-de-ataques-violentos-con-mas-de-60-personas-heridas/"
+      ],
+      "delicada": true
+    }
+  ]
+}
