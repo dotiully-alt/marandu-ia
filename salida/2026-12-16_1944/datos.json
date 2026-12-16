@@ -1,0 +1,93 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Conforman mesa técnica ante la emergencia climática",
+      "resumen": "El Gobierno creó una Mesa Técnica Hidroclimática con expertos nacionales e internacionales para reforzar los sistemas de alerta temprana y la vigilancia de riesgos por inundaciones y temporales en el país.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica/2026/12/16/paraguay-instala-mesa-tecnica-para-anticipar-riesgos-ante-la-emergencia-climatica/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Déficit fiscal llega al 2,4 % del PIB a noviembre",
+      "resumen": "El Ministerio de Economía reportó un déficit fiscal acumulado de USD 1.560,5 millones. El incremento responde a un crecimiento de los gastos del 9,7 %, frente a una suba del 1,4 % en los ingresos.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/16/deficit-fiscal-de-paraguay-llego-a-g-96-billones-a-noviembre-y-representa-el-24-del-pib/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Paraguay y Marruecos evalúan proyectos agrícolas",
+      "resumen": "Representantes de Paraguay y Marruecos abrieron conversaciones para concretar inversiones en fertilizantes, nutrición de plantas y desarrollo agroindustrial para potenciar la recuperación de suelos.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/16/paraguay-y-marruecos-exploran-inversiones-en-fertilizantes-y-desarrollo-agroindustrial/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Subió el desarrollo humano en Paraguay, según el PNUD",
+      "resumen": "Un reporte del PNUD indicó que entre 1990 y 2025 el Índice de Desarrollo Humano nacional aumentó 26,6 %. Destacan un alza de 6,8 años en la esperanza de vida, mejoras de escolaridad y mayor ingreso per cápita.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/16/los-paraguayos-viven-mas-anos-estudian-mas-y-registran-mayores-ingresos/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Senado reconoció a Marko Kaethler tras ganar en Dakar",
+      "resumen": "El piloto Marko Kaethler recibió una distinción oficial en la Cámara de Senadores en reconocimiento al histórico logro obtenido al consagrarse con la medalla de oro en la competencia Dakar 2026.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/polideportivo/2026/12/16/el-senado-homenajeo-a-marko-kaethler-por-su-historico-oro-en-dakar-2026/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "OTROS",
+      "titulo": "Apple habilita Apple TV y Arcade en Paraguay",
+      "resumen": "La compañía tecnológica liberó el acceso a sus plataformas Apple TV y Apple Arcade para usuarios suscritos a iCloud+ en Paraguay y otros 12 países de la región.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/lnpop/2026/12/16/inesperado-apple-libera-apple-tv-y-apple-arcade-para-usuarios-de-paraguay-y-otros-12-paises-de-america-latina/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Conforman mesa técnica ante la emergencia climática",
+  "prompt_imagen": "Minimalist editorial digital illustration showing a weather forecast radar map overlaying Paraguayan topography with storm clouds and rising water symbols, clean vector style, modern color palette of blue, teal, and charcoal, no text, no real people, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Conforman mesa técnica ante la emergencia climática\n💰 Déficit fiscal llega al 2,4 % del PIB a noviembre\n🌾 Paraguay y Marruecos evalúan proyectos agrícolas\n🇵🇾 Subió el desarrollo humano en Paraguay, según el PNUD\n⚽ Senado reconoció a Marko Kaethler tras ganar en Dakar\n📌 Apple habilita Apple TV y Arcade en Paraguay\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #EconomiaPY #ClimaPY #DeportesPY #ActualidadPY #MaranduIA #Asuncion",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Senado aprueba ascensos militares y policiales",
+      "resumen": "La Cámara de Senadores otorgó la aprobación para el ascenso del general Óscar Lovera y otros jefes de las Fuerzas Armadas y de la Policía Nacional, pese a la controversia por el uso de polígrafos.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/politica/2026/12/16/pese-a-escandalo-de-poligrafos-senado-concede-ascenso-a-lovera-jefes-militares-y-policiales/"
+      ],
+      "delicada": true
+    }
+  ]
+}
