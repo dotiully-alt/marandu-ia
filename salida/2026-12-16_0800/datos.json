@@ -1,0 +1,107 @@
+{
+  "noticias": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Inyección de USD 837 millones por pago de aguinaldos",
+      "resumen": "El Ministerio de Economía anunció el desembolso previsto para dinamizar la actividad comercial del país durante los últimos días del año, basándose en la recaudación.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/16/aguinaldos-inyectaran-usd-837millones-para-dinamizar-economia/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "BCP prevé menor crecimiento agrícola y desaceleración en 2027",
+      "resumen": "La banca matriz proyecta una expansión del 3,5 % para 2027. La moderación respondería principalmente a una menor producción en el sector agropecuario tras un periodo de alta producción.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/16/bcp-proyecta-desaceleracion-para-2027-con-un-crecimiento-de-35/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Diego Gómez brilla en el Brighton con doble asistencia",
+      "resumen": "El mediocampista paraguayo se afianza en el fútbol inglés tras destacar como la figura de su equipo frente al Everton en la última jornada.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/futboledicion-impresa/2026/12/16/influencia-de-gomez-en-el-brighton-es-mayor/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "FIFA intima a pago de USD 1,2 millones a club local",
+      "resumen": "El organismo internacional emplazó la cancelación de la deuda por la transferencia de Fabricio Domínguez al Sport Recife, bajo amenaza de sanción de inhibición.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/futboledicion-impresa/2026/12/16/se-confirma-otra-intimacion/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Inyección de USD 837 millones por pago de aguinaldos",
+  "prompt_imagen": "Minimalist editorial illustration showing a rising river flooding houses next to a hydroelectric dam outline, dramatic lighting, modern flat vector art, blue and warm orange tones, cinematic composition.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n💰 Inyección de USD 837 millones por pago de aguinaldos\n🌾 BCP prevé menor crecimiento agrícola y desaceleración en 2027\n⚽ Diego Gómez brilla en el Brighton con doble asistencia\n⚽ FIFA intima a pago de USD 1,2 millones a club local\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Itaipu #RioParaguay #EconomiaPY #DeportesPY #BCP #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Río Paraguay rozaría los 8,5 metros y activan contingencia",
+      "resumen": "La ANNP advirtió que las aguas en Asunción subirían a esa altura este mes. El Gobierno informó que asistió a más de 8.000 familias e inició evacuaciones preventivas con ayuda de la Fuerza Aérea.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/clima/2026/12/16/rio-paraguay-llegaria-a-85-metros-de-altura-en-asuncion-este-mes-advierte-annp/",
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/16/gobierno-ya-asistio-a-8033-familias-afectadas-por-crecida-del-rio-paraguay/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Paraguay y Brasil retoman diálogo por la tarifa de Itaipú",
+      "resumen": "Ambos países reactivaron las conversaciones técnicas y ministeriales sobre el Anexo C y la fijación de la tarifa energética del emprendimiento binacional.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/16/paraguay-y-brasil-retoman-dialogo-sobre-tarifa-y-anexo-c-de-itaipu/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Crean Fondo para Seguridad tras fallo de la Corte IDH",
+      "resumen": "El Gobierno anunció la creación de este fondo especial para acatar la sentencia dictada en el caso del periodista Santiago Leguizamón contra el Estado paraguayo.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/16/crean-fondo-para-seguridad/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Reportan 341 periodistas en prisión en todo el mundo",
+      "resumen": "Un informe reveló que la cifra de comunicadores encarcelados alcanzó este récord global en 2026, encabezado por China como el país con mayor número de detenciones.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/16/el-numero-de-periodistas-encarcelados-en-el-mundo-sube-a-341-en-2026-con-china-al-frente/"
+      ],
+      "delicada": true
+    }
+  ]
+}
