@@ -1,0 +1,105 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Itaipú eleva descarga por crecida del Paraná",
+      "resumen": "La entidad binacional liberará más agua del embalse tras lluvias en la cuenca. Prevén que el río alcance 122 metros este sábado y advierten riesgos de inundación en zonas ribereñas de Ciudad del Este.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/17/itaipu-aumenta-la-descarga-de-agua-del-embalse-ante-las-intensas-lluvias-en-la-cuenca-del-parana/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Elevan proyección de crecimiento del PIB a 4,7%",
+      "resumen": "Agentes económicos ajustaron al alza el pronóstico del producto interno bruto nacional, pasándolo del 4,5% a un 4,7%, impulsado por las proyecciones de reactivación y mercado local.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/17/agentes-elevan-pronostico-de-crecimiento-economico/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Aprueban pagos a jubilados municipales",
+      "resumen": "El Senado habilitó el empleo de recursos de royalties y compensaciones para abonar deudas atrasadas y el aguinaldo a unos 2.500 jubilados del sector municipal.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica/2026/12/17/senado-aprueba-mecanismo-para-pagar-haberes-atrasados-y-aguinaldo-a-jubilados-municipales/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Productores reclaman en Alto Paraná por el gasto",
+      "resumen": "Representantes del sector productivo trasladan a Alto Paraná su exigencia de control y optimización del gasto público, en el marco de sus movilizaciones gremiales.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/17/sector-productivo-lleva-hoy-a-alto-parana-su-reclamo-por-el-gasto-publico/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "FIFA otorga más cupos a Sudamérica",
+      "resumen": "La FIFA confirmó tres pasajes directos adicionales para la región y dos lugares para la fase de repechaje intercontinental de cara a los próximos torneos mundialistas.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/futboledicion-impresa/2026/12/17/mas-plazas-para-sudamerica/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Itaipú eleva descarga por crecida del Paraná",
+  "prompt_imagen": "An editorial vector illustration of a massive hydroelectric dam opening spillway gates into a rising river near a green coastline, modern minimal flat art style, vibrant blue and green tones, no text, no human faces, no logos.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Itaipú eleva descarga por crecida del Paraná\n💰 Elevan proyección de crecimiento del PIB a 4,7%\n💰 Aprueban pagos a jubilados municipales\n🌾 Productores reclaman en Alto Paraná por el gasto\n⚽ FIFA otorga más cupos a Sudamérica\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#NoticiasParaguay #Itaipu #EconomiaPy #Paraguay #DeportesPy #Internacionales #MaranduIA #NoticiasDelDia",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Debaten propuesta de reducir tarifa de Itaipú",
+      "resumen": "Brasil plantea bajar la tarifa energética un 27,7% para 2027. Expertos consideran viable la postura, pero recuerdan la necesidad de salvaguardar los beneficios económicos e ingresos de Paraguay.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica/2026/12/17/experto-considera-viable-bajar-la-tarifa-de-itaipu-pero-pide-mantener-beneficios-para-paraguay/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Donald Trump veta ley sobre archivos de Epstein",
+      "resumen": "El mandatario estadounidense vetó la legislación que buscaba transparentar y publicar de forma íntegra los expedientes relacionados con el caso Epstein, poco antes de vencer el plazo legal.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/17/trump-veta-la-ley-de-transparencia-de-archivos-epstein-minutos-antes-de-vencer-el-plazo/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Reportan más de 2.600 deudores morosos de pensión",
+      "resumen": "El Registro de Deudores Alimentarios Morosos suma 2.649 personas inscriptas en el sistema judicial paraguayo, además de 1.621 registros por agresiones sexuales.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/17/redam-mas-de-2600-personas-figuran-en-el-registro-de-deudores-alimentarios-morosos/"
+      ],
+      "delicada": true
+    }
+  ]
+}
