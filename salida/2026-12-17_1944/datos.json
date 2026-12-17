@@ -1,0 +1,98 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "El río Paraguay llegaría a 8,75 metros en Asunción",
+      "resumen": "Dirección de Meteorología prevé que el río alcanzará los 8,75 metros en Asunción para fin de año. Además, rige una alerta por lluvias intensas y vientos fuertes en varios puntos del país.",
+      "medios": [
+        "La Nación",
+        "ABC Color"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/17/meteorologia-anuncio-que-el-rio-paraguay-llegaria-a-875-metros-en-asuncion-para-navidad/",
+        "https://www.abc.com.py/nacionales/2026/12/17/activan-alerta-por-tormentas-con-vientos-de-hasta-100-kmh-desde-manana/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Inundaciones ponen en riesgo a 1,8 millones de vacunos",
+      "resumen": "Las crecidas derivadas del fenómeno El Niño afectan a campos y dificultan el transporte de alimentos. La ganadería registra cerca de 1,8 millones de cabezas en zonas de riesgo.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/17/crecida-de-los-rios-pone-en-alerta-a-18-millones-de-cabezas-de-ganado/",
+        "http://www.lanacion.com.py/foco/2026/12/17/el-nino-ministro-advierte-danos-en-cultivos-y-mayores-dificultades-para-transportar-alimentos/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Paraguay pide mantener la tarifa actual de Itaipú",
+      "resumen": "El equipo negociador paraguayo planteó a Brasil prorrogar por un año la tarifa vigente de Itaipú Binacional, fijada en 19,28 dólares por kW-mes, mientras continúan las tratativas.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica/2026/12/17/paraguay-pide-mantener-por-un-ano-mas-la-tarifa-vigente-de-itaipu/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Paraguay exportará carne aviar a las Bahamas",
+      "resumen": "Productores locales habilitarán envíos de productos avícolas a las Bahamas, consolidando la apertura de nuevos mercados de exportación para el sector agropecuario nacional.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/17/paraguay-exportara-carne-aviar-a-bahamas/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Lanzan descuentos de hasta 45 % en supermercados",
+      "resumen": "Capasu dio inicio a la campaña Ofertas Porã, con rebajas de entre el 10 % y el 45 % en más de 200 productos de la canasta básica familiar hasta el 31 de diciembre.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/17/ofertas-pora-aplicara-descuentos-de-hasta-45-en-mas-de-200-productos/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Unión Europea sanciona a TikTok con millonaria multa",
+      "resumen": "Bruselas multó a la red social TikTok con 1.910 millones de euros por utilizar patrones de diseño considerados adictivos para los usuarios.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/ciencia/2026/12/17/bruselas-impone-a-tiktok-multa-record-de-1910-millones-de-euros-por-su-diseno-adictivo/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "El río Paraguay llegaría a 8,75 metros en Asunción",
+  "prompt_imagen": "An editorial illustration depicting a cracked piggy bank placed on an executive office desk surrounded by financial documents, modern flat vector style, dark background, conceptual art without any text or real people",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 El río Paraguay llegaría a 8,75 metros en Asunción\n🌾 Inundaciones ponen en riesgo a 1,8 millones de vacunos\n🇵🇾 Paraguay pide mantener la tarifa actual de Itaipú\n🌾 Paraguay exportará carne aviar a las Bahamas\n💰 Lanzan descuentos de hasta 45 % en supermercados\n🌎 Unión Europea sanciona a TikTok con millonaria multa\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #UenoBank #Itaipu #EconomiaPy #ClimaPy #Noticias #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "BCP confirma déficit de US$ 2.019 millones en Ueno",
+      "resumen": "El Banco Central del Paraguay confirmó un déficit de US$ 2.019 millones en Ueno Bank tras la evaluación de sus activos. En tanto, ordenaron traslados penitenciarios e instalaron una mesa de seguimiento con ahorristas.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/17/ueno-bank-bcp-confirma-un-deficit-de-us-2019-millones-tras-evaluacion-de-activos/",
+        "http://www.lanacion.com.py/negocios/2026/12/17/bcp-confirma-agujero-de-mas-de-usd-2000-millones-en-ueno-tras-proceso-de-resolucion/"
+      ],
+      "delicada": true
+    }
+  ]
+}
