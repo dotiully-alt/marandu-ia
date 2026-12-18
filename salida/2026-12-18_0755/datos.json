@@ -1,0 +1,113 @@
+{
+  "noticias": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Cepal prevé que Paraguay crezca 4,5 % en el año",
+      "resumen": "El organismo internacional revisó al alza sus estimaciones para la economía paraguaya, proyectando un crecimiento del 4,5 %, cifra superior al promedio previsto para la región.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/18/cepal-paraguay-creceria-por-encima-del-promedio-regional/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Crecidas ponen en riesgo a 1,8 millones de cabezas",
+      "resumen": "El aumento del nivel del río Paraguay, entre Fuerte Olimpo y Villeta, mantiene en alerta al sector ganadero. Además, el exceso de humedad complica las labores sanitarias y el control de plagas en la soja.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/18/crecida-de-los-rios-pone-en-alerta-a-18-millones-de-cabezas-de-ganado/",
+        "http://www.lanacion.com.py/foco/2026/12/18/lluvias-complican-el-control-de-plagas-y-el-acceso-a-los-cultivos-de-soja/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Paraguay plantea mantener por un año la tarifa de Itaipú",
+      "resumen": "El gobierno paraguayo solicitó a Brasil extender por un año más el acuerdo tarifario firmado en 2024, cuyo vencimiento está programado para este 31 de diciembre.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/18/paraguay-pide-a-brasil-mantener-por-un-ano-mas-la-tarifa-vigente/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Cerro Porteño enfrentará a Guaraní en la Sudamericana",
+      "resumen": "Ambos clubes paraguayos buscarán la clasificación a la fase de grupos del torneo continental. Por su parte, la selección nacional de fútbol playa, Los Pynandi, fue elegida cabeza de serie en el Grupo B.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/futboledicion-impresa/2026/12/18/cerro-ante-guarani-partidazo/",
+        "http://www.lanacion.com.py/futboledicion-impresa/2026/12/18/los-pynandi-cabeza-de-serie/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Bahamas aprueba el ingreso de carne aviar paraguaya",
+      "resumen": "El mercado del país caribeño autorizó la importación de carne y menudencias de ave procedentes de Paraguay tras obtener las certificaciones sanitarias correspondientes.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/18/sector-avicola-bahamas-nuevo-destino/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Cepal prevé que Paraguay crezca 4,5 % en el año",
+  "prompt_imagen": "A conceptual paper cutout digital illustration showing rising river waters overflowing riverbanks around small rustic houses, warm tone background, minimalist editorial style, soft lighting.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n💰 Cepal prevé que Paraguay crezca 4,5 % en el año\n🌾 Crecidas ponen en riesgo a 1,8 millones de cabezas\n🇵🇾 Paraguay plantea mantener por un año la tarifa de Itaipú\n⚽ Cerro Porteño enfrentará a Guaraní en la Sudamericana\n🌾 Bahamas aprueba el ingreso de carne aviar paraguaya\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Itaipu #EconomiaPy #DeportesPy #InundacionesPy #Ueno #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Inundaciones dejan más de 32.800 familias desplazadas",
+      "resumen": "Las continuas lluvias elevaron los caudales de los ríos y provocaron el desplazamiento de 32.830 familias a nivel nacional. Meteorología advierte que las precipitaciones intensas continuarán durante el fin de semana.",
+      "medios": [
+        "La Nación",
+        "ABC Color"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/18/son-32830-familias-desplazadas-por-las-inundaciones-a-nivel-pais/",
+        "http://www.lanacion.com.py/pais/2026/12/18/fin-de-semana-con-tiempo-inestable-meteorologia-preve-precipitaciones-intensas/",
+        "https://www.abc.com.py/clima/2026/12/18/clima-en-paraguay-fin-de-semana-traeria-lluvias-y-tormentas-intensas/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Investigan créditos de alto riesgo y déficit en Ueno",
+      "resumen": "El BCP detectó créditos de riesgo que aumentan el déficit de Ueno. Trasladaron a exautoridades de la entidad reguladora y el Senado prevé convocar a representantes del BCP y la Superintendencia de Valores.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/18/caso-ueno-piden-convocar-al-bcp-y-a-la-superintendencia-de-valores-al-senado-por-fondos-de-cadiem/",
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/18/el-bcp-detecta-creditos-de-alto-riesgo-y-agrava-el-deficit-de-ueno/",
+        "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/18/disponen-traslado-del-extitular-del-bcp-y-del-exsuperintendente/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Maduro reclama inmunidad en su juicio en EE. UU.",
+      "resumen": "El expresidente venezolano Nicolás Maduro solicitó inmunidad diplomática ante la nueva jueza que llevará su caso por narcotráfico y tortura en la ciudad de Nueva York.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/mundo_edicion_impresa/2026/12/18/maduro-reclama-inmunidad/"
+      ],
+      "delicada": true
+    }
+  ]
+}
