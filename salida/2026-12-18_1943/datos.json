@@ -1,0 +1,111 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Alerta por tormentas severas moviliza a bomberos",
+      "resumen": "Meteorología emitió un aviso para nueve departamentos por temporales. Ante la severidad del pronóstico, el cuerpo de bomberos convocó a todo su personal activo para atender posibles emergencias.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/clima/2026/12/18/atencion-nueve-departamentos-estan-ahora-en-zona-de-tormentas-severas/",
+        "http://www.lanacion.com.py/pais/2026/12/18/bomberos-convocan-a-todo-su-personal-activo-previendo-condiciones-climaticas-muy-severas/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Inundaciones amenazan la próxima cosecha de soja",
+      "resumen": "El exceso de lluvias dificulta el ingreso a las fincas y el traslado de la producción. El sector agrícola advierte que las crecidas fluviales podrían perjudicar las exportaciones de la temporada.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/18/inundaciones-por-el-nino-amenazan-la-proxima-cosecha-de-soja-y-las-exportaciones-paraguayas/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Paraguayas se consagran en la liga de futsal de Brasil",
+      "resumen": "Una tripleta de jugadoras paraguayas se coronó campeona del torneo de futsal femenino en Brasil defendiendo los colores del club Magnus, logrando un destacado hito para el deporte nacional.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/polideportivo/2026/12/18/taboao-magnus-se-consagra-en-el-futsal-femenino-brasileno-con-tridente-guarani/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Brasil, México y Canadá acuerdan alianza estratégica",
+      "resumen": "Los tres países establecieron un acuerdo multilateral enfocado en la lucha contra el crimen organizado y la cooperación regional, buscando equilibrar la influencia de Estados Unidos.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/mundo/2026/12/18/brasil-mexico-y-canada-sellan-una-alianza-estrategica-que-busca-contrapesar-a-trump/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Alerta por tormentas severas moviliza a bomberos",
+  "prompt_imagen": "A conceptual editorial illustration showing heavy rain over a submerged South American town alongside financial charts with a downward slope, vector art style, dark blue and gray tones, no text, no real people, no logos.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Alerta por tormentas severas moviliza a bomberos\n🌾 Inundaciones amenazan la próxima cosecha de soja\n⚽ Paraguayas se consagran en la liga de futsal de Brasil\n🌎 Brasil, México y Canadá acuerdan alianza estratégica\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Nanawa #UenoBank #EconomiaPy #ClimaPy #DeportesPy #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Crecida anega casi todo Nanawa y obliga a evacuaciones",
+      "resumen": "Las intensas lluvias por El Niño afectaron a más de 32.000 familias en el país. Casi la totalidad de la población de Nanawa tuvo que evacuar sus viviendas ante el avance del agua.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/18/donaciones-y-solidaridad-alivian-a-miles-de-paraguayos-desplazados-por-las-inundaciones/",
+        "http://www.lanacion.com.py/pais/2026/12/18/nanawa-casi-totalmente-bajo-el-agua-sus-habitantes-evacuan-en-canoas-ante-la-crecida-de-los-rios/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Caso Ueno desploma la confianza del consumidor",
+      "resumen": "El índice de confianza cayó a su mínimo histórico en noviembre tras la crisis en Ueno Bank. Ahorristas exigen un cronograma de devolución mientras el BCP solicita el reintegro de pagos indebidos.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/18/caso-ueno-desplomo-el-indice-de-confianza-del-consumidor-que-registro-minimo-historico-en-noviembre/",
+        "http://www.lanacion.com.py/politica/2026/12/18/ahorristas-de-ueno-reclaman-un-cronograma-claro-para-recuperar-sus-fondos/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Deuda de kits escolares pone en riesgo el ciclo 2027",
+      "resumen": "El Ministerio de Educación reporta un saldo pendiente de 130.000 millones de guaraníes con proveedores. La falta de pago compromete la distribución a tiempo de los materiales para el año lectivo 2027.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/18/mec-deuda-de-g-130000-millones-por-kits-escolares-pone-en-vilo-el-inicio-de-clases-2027/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Condenan a 4 años de cárcel a Cristian Turrini",
+      "resumen": "Un Tribunal de Sentencia impuso cuatro años de prisión al exdirector de TV Pública tras hallarlo culpable del delito de producción de documentos no auténticos en una causa penal.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/judiciales/2026/12/18/condenan-a-4-anos-de-carcel-a-cristian-turrini-por-produccion-de-documentos-no-autenticos/"
+      ],
+      "delicada": true
+    }
+  ]
+}
