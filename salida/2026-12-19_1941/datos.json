@@ -1,0 +1,107 @@
+{
+  "noticias": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Paraguay lidera la generación renovable en la región",
+      "resumen": "Un informe de Olacde ubicó al país en el primer lugar de América Latina y el Caribe en participación de energías limpias en su matriz eléctrica, al registrar un 99,99 % de generación renovable, superando a Costa Rica.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/destacado/2026/12/19/paraguay-lidera-la-generacion-electrica-renovable-en-america-latina-con-un-indice-del-9999/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Disponen G. 10.000 millones en créditos para mipymes",
+      "resumen": "El Ministerio de Industria y Comercio habilitó líneas de financiamiento por G. 10.000 millones y asistencia técnica vía WhatsApp para apoyar a los pequeños negocios afectados por la caída de ventas y las inundaciones.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/19/mic-articula-creditos-por-g-10000-millones-para-mipymes-afectadas-por-la-caida-de-ventas/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Ganaderos cierran el 2026 con señales de recuperación",
+      "resumen": "Luego de periodos de sequía y menores precios, la actividad ganadera mostró una mejora en sus valores e inversiones durante el año. No obstante, el sector analiza con cautela el impacto del exceso de lluvias para 2027.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/foco/2026/12/19/la-ganaderia-cierra-un-ano-de-recuperacion-y-mira-con-cautela-el-2027/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Clausuran puente sobre el arroyo Ñe’ã por hundimiento",
+      "resumen": "El Ministerio de Obras Públicas y Comunicaciones anunció el cierre de la pasarela vial tras detectarse el hundimiento de su losa, con el objetivo de prevenir accidentes en la zona de tránsito.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/19/atencion-mopc-anuncia-clausura-puente-sobre-el-arroyo-nea-por-hundimiento-de-su-losa/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Sofía García destaca en la gira europea de golf",
+      "resumen": "La golfista paraguaya quedó muy cerca de obtener la tarjeta completa de membresía para el Ladies European Tour 2027 tras sus últimas actuaciones competitivas en el circuito internacional.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/polideportivo/2026/12/19/sofia-garcia-a-un-paso-de-conseguir-la-tarjeta-completa-del-ladies-european-tour-2027/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Paraguay lidera la generación renovable en la región",
+  "prompt_imagen": "An editorial digital illustration showing a flooded town in South America under heavy rain, with river waters surrounding houses and stylized emergency boats in simple geometric forms, using muted blue and grey tones.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n💰 Paraguay lidera la generación renovable en la región\n💰 Disponen G. 10.000 millones en créditos para mipymes\n🌾 Ganaderos cierran el 2026 con señales de recuperación\n🇵🇾 Clausuran puente sobre el arroyo Ñe’ã por hundimiento\n⚽ Sofía García destaca en la gira europea de golf\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Inundaciones #EnergiaRenovable #EconomiaPy #Ganaderia #DeportesPy #Noticias",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Inundaciones afectan a más de 34.000 familias en el país",
+      "resumen": "Las crecidas de los ríos alcanzaron niveles históricos en Concepción y otros puntos. El Gobierno desplegó asistencia militar a zonas en emergencia como Alberdi y proyecta un sistema de alertas vía mensajes telefónicos.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/19/desesperacion-en-alberdi-cedio-una-compuerta-y-el-agua-amenaza-con-ingresar-a-la-ciudad/",
+        "http://www.lanacion.com.py/politica/2026/12/19/ya-son-34593-familias-afectadas-por-la-inundacion-ninguna-sera-abandonada/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Lluvias extremas provocan fatalidades en Ecuador",
+      "resumen": "Las intensas precipitaciones asociadas al fenómeno de El Niño dejaron al menos 11 personas fallecidas y 12 desparecidas debido a desbordamientos e inundaciones masivas en diversas localidades.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/mundo/2026/12/19/lluvias-por-el-nino-dejan-11-muertos-y-12-desaparecidos-en-dos-localidades-de-ecuador/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Falleció el reconocido humorista Luis Landriscina",
+      "resumen": "El célebre cuentista y humorista de amplia trayectoria regional falleció a los 91 años. Su estilo narrativo dejó una profunda huella en la cultura del Cono Sur.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/19/adios-a-un-grande-del-humor-murio-luis-landriscina-a-los-91-anos/"
+      ],
+      "delicada": true
+    }
+  ]
+}
