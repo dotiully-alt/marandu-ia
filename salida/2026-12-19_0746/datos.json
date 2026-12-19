@@ -1,0 +1,108 @@
+{
+  "noticias": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Aprueban préstamo de USD 150 millones del Banco Mundial",
+      "resumen": "Los fondos aprobados por el organismo internacional estarán destinados a ejecutar diversos proyectos económicos en el país durante los próximos meses.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/19/aprueban-credito-de-usd-150-millones/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Nueva granja en Paraguarí producirá 18 millones de aves",
+      "resumen": "Con inversión nacional y equipamiento de vanguardia, el establecimiento proyecta la producción mensual de 1,5 millones de pollitos para potenciar el sector avícola.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/foco/2026/12/19/con-tecnologia-de-punta-una-granja-paraguaya-producira-18-millones-de-pollitos-al-ano/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Anuncian obras de reparación en la avenida Artigas",
+      "resumen": "Los trabajos de refacción requerirán una inversión aproximada de 4 millones de dólares y arrancarán este lunes con un plazo previsto de tres meses.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/19/anuncian-recuperacion-integral-de-avda-artigas/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Diego Gómez se une a Unicef para ayudar a damnificados",
+      "resumen": "El futbolista de la selección paraguaya se sumó a una campaña solidaria con el fin de recolectar asistencia para las familias afectadas por las inundaciones.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/futboledicion-impresa/2026/12/19/mi-corazon-esta-con-paraguay/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Conacom autoriza la fusión de Catedral y Farmacenter",
+      "resumen": "La autoridad de competencia dio luz verde a la alianza operativa entre ambas cadenas, integrando sus servicios y más de 500 locales distribuidos en el territorio nacional.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/19/catedral-y-farmacenter-con-luz-verde-de-la-conacom/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Aprueban préstamo de USD 150 millones del Banco Mundial",
+  "prompt_imagen": "An editorial conceptual illustration representing financial uncertainty and banking crisis, featuring a stylized piggy bank on a scale over stormy skies, flat vector art style with navy blue, gold and crimson accents, minimal design.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n💰 Aprueban préstamo de USD 150 millones del Banco Mundial\n🌾 Nueva granja en Paraguarí producirá 18 millones de aves\n🇵🇾 Anuncian obras de reparación en la avenida Artigas\n⚽ Diego Gómez se une a Unicef para ayudar a damnificados\n💰 Conacom autoriza la fusión de Catedral y Farmacenter\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #EconomiaPY #UenoBank #Asuncion #DeportesPY #Actualidad #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Ahorristas exigen respuestas tras inyección a Ueno Bank",
+      "resumen": "Depositantes cuestionan al Banco Central mientras se reveló que el Estado inyectó más de 47 millones de dólares en la entidad financiera en medio de su difícil situación.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/politica/2026/12/19/en-plena-agonia-de-ueno-bank-el-estado-inyecto-mas-de-us-47-millones-a-la-vista/",
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/19/ahorristas-de-ueno-bank-cuestionan-al-banco-central-y-exigen-respuestas/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Tormentas causan destrozos y una víctima en Asunción",
+      "resumen": "El severo temporal provocó cortes de luz en Paraguarí y el hallazgo del cuerpo de un hombre arrastrado por los raudales en la capital. Rige alerta meteorológica.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/policiales/2026/12/19/hallan-cadaver-de-hombre-desaparecido-en-zona-inundada-en-asuncion/",
+        "https://www.abc.com.py/clima/2026/12/18/temporal-dejo-sin-energia-electrica-a-varias-localidades-de-paraguari/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "EE. UU. contempla eventual plan militar en Cuba",
+      "resumen": "Según reportes de cadenas internacionales, el gobierno estadounidense evalúa la preparación de una posible intervención armada en la isla del Caribe.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/19/eeuu-prepara-una-posible-operacion-militar-en-cuba-segun-cnn/"
+      ],
+      "delicada": true
+    }
+  ]
+}
