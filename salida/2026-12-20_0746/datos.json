@@ -1,0 +1,107 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Paraguay asume la presidencia del Parlatino",
+      "resumen": "El diputado Carlos Núñez Salinas se convirtió en el primer representante paraguayo en asumir la presidencia del Parlamento Latinoamericano y Caribeño.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/20/paraguay-accede-por-primera-vez-a-presidencia-del-parlatino/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Paraguay cumple un año con segundo grado de inversión",
+      "resumen": "Se cumple un año del otorgamiento de la segunda calificación de grado de inversión para Paraguay, abriendo debates sobre los resultados alcanzados y los desafíos económicos pendientes.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/20/paraguay-cumple-un-ano-con-segundo-grado-de-inversion-que-resultados-dejo-y-que-desafios-enfrenta/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "La ARP refuerza asistencia social ante inundaciones",
+      "resumen": "Desde el sector ganadero impulsan acciones de asistencia social para apoyar a las comunidades afectadas por las crecidas y temporales en distintos puntos del país.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/20/cada-aporte-por-mas-pequeno-que-sea-puede-marcar-una-diferencia/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Roque Santa Cruz continuará un año más en cancha",
+      "resumen": "El delantero paraguayo de 45 años confirmó que seguirá compitiendo profesionalmente durante la temporada 2027.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/futboledicion-impresa/2026/12/20/roque-santa-cruz-jugara-un-ano-mas/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Destacan a la India como socio estratégico regional",
+      "resumen": "El embajador paraguayo en India remarcó oportunidades en comercio, energía y seguridad, posicionando a Paraguay como plataforma para inversiones indias en la región.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/mundo/2026/12/20/india-una-alternativa-a-china-en-sudamerica-que-abre-oportunidades-para-paraguay/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Paraguay asume la presidencia del Parlatino",
+  "prompt_imagen": "An editorial digital illustration depicting heavy rain falling over flooded streets and houses near a rising river, symbolic of natural disasters, minimal dramatic artwork, blue and teal tones, vector style, high resolution, no text, no real people, no logos.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Paraguay asume la presidencia del Parlatino\n💰 Paraguay cumple un año con segundo grado de inversión\n🌾 La ARP refuerza asistencia social ante inundaciones\n⚽ Roque Santa Cruz continuará un año más en cancha\n🌎 Destacan a la India como socio estratégico regional\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Actualidad #EconomiaPy #DeportesPy #Central #Mundo #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Inundaciones afectan Central y Nanawa por lluvias",
+      "resumen": "Intensas lluvias provocaron desbordes de arroyos y cortes de luz en Central. El río Paraguay alcanzó 8,07 metros, obligando la evacuación en los bañados y dejando casi despoblada a Nanawa.",
+      "medios": [
+        "La Nación",
+        "ABC Color"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/20/las-intensas-lluvias-provocaron-inundaciones-en-el-area-de-central/",
+        "https://www.abc.com.py/nacionales/2026/12/20/inundaciones-por-el-nino-desplazan-a-casi-toda-la-poblacion-de-nanawa/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Registran promedio de 110 víctimas de violencia al día",
+      "resumen": "Reportan un importante incremento en las denuncias y casos de violencia familiar atendidos diariamente por la institución competente en el país.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/20/registran-110-victimas-de-violencia-familiar-por-dia/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Ucrania ataca el puente de Crimea con drones y misiles",
+      "resumen": "Fuerzas ucranianas lanzaron un ataque masivo con más de 200 drones y misiles contra la infraestructura del puente de Crimea.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/20/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles/"
+      ],
+      "delicada": true
+    }
+  ]
+}
