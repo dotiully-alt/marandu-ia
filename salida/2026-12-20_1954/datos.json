@@ -1,0 +1,109 @@
+{
+  "noticias": [
+    {
+      "categoria": "CAMPO",
+      "titulo": "Piden mejoras viales y eléctricas rurales",
+      "resumen": "El gremio de productores y exportadores de carne solicitó mayor inversión estatal en caminos y energía eléctrica para prevenir pérdidas económicas ocasionadas por eventos climáticos en el sector ganadero.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/20/plantean-reforzar-caminos-rurales-y-redes-electricas-para-reducir-perdidas-en-la-ganaderia/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Más del 50% de firmas contratará en 2027",
+      "resumen": "Un estudio sectorial reveló que el 55 % de las empresas en Paraguay planea incorporar personal durante el próximo año, enfocado en el crecimiento de equipos y la reorganización de estructuras laborales.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/20/encuesta-revela-que-mas-de-la-mitad-de-las-empresas-planea-contratar-personal-en-2027/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Sofía García clasifica a circuito europeo",
+      "resumen": "La golfista paraguaya aseguró su membresía completa para competir en el Ladies European Tour durante la temporada 2027, logrando un destacado hito internacional para el deporte nacional.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/polideportivo/2026/12/20/sofia-garcia-obtiene-la-tarjeta-completa-para-el-ladies-european-tour-2027/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Lula designa a su nuevo canciller",
+      "resumen": "El presidente brasileño Luiz Inácio Lula da Silva confirmó a su asesor Audo Faleiro para asumir la conducción del Ministerio de Relaciones Exteriores en la próxima etapa de su gobierno.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/mundo/2026/12/20/lula-da-silva-anuncia-como-nuevo-canciller-a-un-consejero-de-confianza/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "SpaceX pospone misión del Starship",
+      "resumen": "La empresa aeroespacial decidió aplazar el intento de recuperación completa de su cohete Starship, postergando la histórica maniobra técnica planificada.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/ciencia/2026/12/20/spacex-aplaza-su-historica-mision-de-recuperar-por-completo-su-cohete-starship/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Piden mejoras viales y eléctricas rurales",
+  "prompt_imagen": "An editorial digital illustration depicting a rising river overflowing into a city landscape under a stormy sky, dramatic blue and gray lighting, vector art style.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🌾 Piden mejoras viales y eléctricas rurales\n💰 Más del 50% de firmas contratará en 2027\n⚽ Sofía García clasifica a circuito europeo\n🌎 Lula designa a su nuevo canciller\n🌎 SpaceX pospone misión del Starship\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Asuncion #EconomiaPY #DeportesPY #ElNino #MaranduIA #ActualidadPY",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Río Paraguay se acerca a récord histórico",
+      "resumen": "Las inundaciones colocan al río Paraguay en nivel de desastre, dejando 23 fallecidos en el mes. Ante la crecida, las autoridades cerraron el paso en Puerto Falcón y desviaron el tránsito internacional hacia Encarnación.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/policiales/2026/12/20/suman-23-las-victimas-fatales-por-temporales-e-inundaciones-este-mes-en-paraguay/",
+        "http://www.lanacion.com.py/pais/2026/12/20/el-rio-paraguay-esta-cerca-de-superar-el-record-de-9-metros-y-se-halla-en-categoria-de-desastre/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Exigen transparentar depósitos estatales",
+      "resumen": "Ordenan al Poder Ejecutivo publicar la información sobre la colocación de fondos públicos en entidades bancarias. Por otro lado, informes confirman que el expresidente Peña estuvo en Ueno Bank poco antes de su resolución.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/politica/2026/12/20/ordenan-que-instituciones-del-poder-ejecutivo-publiquen-datos-sobre-colocacion-de-fondos-en-bancos/",
+        "http://www.lanacion.com.py/politica/2026/12/20/antes-del-colapso-pena-visito-casa-matriz-de-ueno-bank/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Galaverna en cuidados intensivos",
+      "resumen": "El exsenador Juan Carlos Galaverna permanece internado en una unidad de terapia intensiva de Asunción. Familiares señalaron que su estado de salud evoluciona de manera favorable.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica/2026/12/20/kale-galaverna-esta-muy-bien-asegura-su-hijo/"
+      ],
+      "delicada": true
+    }
+  ]
+}
