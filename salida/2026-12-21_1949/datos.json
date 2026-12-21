@@ -1,0 +1,113 @@
+{
+  "noticias": [
+    {
+      "categoria": "CAMPO",
+      "titulo": "El Niño amenaza los cultivos y la cosecha",
+      "resumen": "El fenómeno El Niño genera lluvias persistentes que complican la siembra y amenazan la sanidad de la soja, advierten desde el sector agrícola y el Ministerio de Agricultura.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/foco/2026/12/21/el-nino-cambia-el-escenario-exceso-de-agua-amenaza-cultivos-y-complica-la-cosecha/",
+        "http://www.lanacion.com.py/foco/2026/12/21/el-nino-gimenez-advierte-un-fuerte-impacto-eco-y-dificultades-para-recuperar-cultivos/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Exportaciones de maquila alcanzan récord",
+      "resumen": "Las industrias maquiladoras lograron exportaciones récord por USD 1.430 millones entre enero y noviembre de 2026, lo que representa un crecimiento interanual del 23%.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/21/maquila-alcanza-exportaciones-record-por-usd-1430-millones-y-crece-un-23-hasta-noviembre/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Vaca paraguaya gana título mundial",
+      "resumen": "Un ejemplar de la raza Brahman, criado en una cabaña paraguaya, conquistó el título Miss World 2026, destacando la calidad genética de la ganadería nacional a nivel internacional.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/21/ejemplar-criado-en-paraguay-conquista-el-titulo-mundial-de-la-raza-brahman/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Preocupación por precios en el Abasto",
+      "resumen": "Las lluvias y problemas logísticos provocan encarecimientos en frutas, verduras y hortalizas como tomate, cebolla y locote en el Mercado de Abasto, aunque no descartan faltantes.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/21/que-pasa-con-las-frutas-y-verduras-importadores-advierten-sobre-el-abastecimiento/",
+        "http://www.lanacion.com.py/negocios/2026/12/21/mercado-de-abasto-reporta-encarecimiento-de-frutas-y-hortalizas-pero-sin-confirmar-desabastecimiento/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Pronostican temperaturas de hasta 43°C",
+      "resumen": "Meteorología anuncia máximas de hasta 43 grados y la posible llegada de una ola de calor que afectará a todo el territorio nacional durante la Nochebuena y Navidad.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/21/meteorologia-pronostica-maximas-de-hasta-43-grados-y-posible-ola-de-calor-durante-navidad/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Starship supera fase de vuelo de prueba",
+      "resumen": "El cohete Starship de la compañía SpaceX completó con éxito la primera fase de su decimosexto vuelo de prueba en el ámbito internacional.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/21/el-starship-de-spacex-supera-con-exito-la-primera-fase-de-su-decimosexto-vuelo-de-prueba/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "El Niño amenaza los cultivos y la cosecha",
+  "prompt_imagen": "An editorial digital illustration showing overflowing rivers threatening homes in Paraguay, gloomy skies, no text, no real people, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🌾 El Niño amenaza los cultivos y la cosecha\n💰 Exportaciones de maquila alcanzan récord\n🌾 Vaca paraguaya gana título mundial\n💰 Preocupación por precios en el Abasto\n🇵🇾 Pronostican temperaturas de hasta 43°C\n🌎 Starship supera fase de vuelo de prueba\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#MaranduIa #Paraguay #Noticias #Actualidad #Economia #Inundaciones #Clima #Asuncion",
+  "delicada": false,
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Inundaciones afectan a miles de personas",
+      "resumen": "Las inundaciones y temporales ya afectan a unas 160.000 personas en todo el país. Diputados sancionó el programa Ñaño Pytyvõ para asistir con alimentos a los damnificados y habilitan refugios.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/21/muvh-habilitara-predio-frente-a-la-expo-de-mariano-roque-alonso-como-refugio-para-damnificados/",
+        "http://www.lanacion.com.py/politica/2026/12/21/inundaciones-afectan-a-160000-personas-y-ponen-en-alerta-a-varias-ciudades/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Jubilados del IPS anuncian movilización",
+      "resumen": "La Unión Nacional de Jubilados del Paraguay convoca a una gran movilización nacional para enero exigiendo un reajuste del 5,5% y por fondos retenidos.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/21/jubilados-del-ips-anuncian-movilizacion-nacional-y-exigen-un-reajuste/",
+        "http://www.lanacion.com.py/pais/2026/12/21/jubilados-convocan-gran-movilizacion-para-enero-por-el-reajuste-del-55-y-fondos-retenidos-de-ueno-bank/"
+      ],
+      "delicada": true
+    }
+  ]
+}
