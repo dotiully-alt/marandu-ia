@@ -1,0 +1,120 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Crecida del río Paraguay genera cierres y asistencia",
+      "resumen": "La crecida del río Paraguay obligó a cerrar accesos en la Costanera de Asunción y afecta a zonas como Piquete Cué y Villeta. Instituciones estatales brindan asistencia médica y social a los damnificados.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/21/transito-en-asuncion-desvios-desde-hoy-en-costanera-por-inundaciones-y-en-artigas-por-obras/",
+        "http://www.lanacion.com.py/pais/2026/12/21/costanera-de-asuncion-cierran-dos-accesos-por-la-crecida-del-rio-paraguay/",
+        "http://www.lanacion.com.py/pais/2026/12/21/tesai-nepytyvo-y-jupigui-salud-y-fuerzas-armadas-brindan-atencion-a-familias-damnificadas/",
+        "http://www.lanacion.com.py/politica/2026/12/21/villeta-intensifica-asistencia-a-damnificados-por-temporal-y-la-crecida-del-rio/",
+        "http://www.lanacion.com.py/ojo/2026/12/21/la-crecida-afecta-a-piquete-cue/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Desvíos por obras en avenida Artigas y clima caluroso",
+      "resumen": "Desde tempranas horas arrancaron los trabajos de recuperación sobre la avenida Artigas con cambios de circulación. Por otro lado, meteorología anuncia una semana de Navidad muy calurosa y sin precipitaciones significativas.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/21/transito-en-asuncion-desvios-desde-hoy-en-costanera-por-inundaciones-y-en-artigas-por-obras/",
+        "http://www.lanacion.com.py/pais/2026/12/21/obras-de-recuperacion-de-la-av-artigas-comienzan-este-lunes-con-desvios-y-cambios-de-circulacion/",
+        "https://www.abc.com.py/clima/2026/12/21/clima-en-paraguay-paran-las-lluvias-pero-el-calor-se-intensifica/",
+        "http://www.lanacion.com.py/pais/2026/12/21/preven-una-semana-calurosa-y-casi-sin-lluvias/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Éxito histórico de taquilla para Avengers: Doomsday",
+      "resumen": "La nueva película de Marvel logró recaudar 975 millones de dólares a nivel mundial en su fin de semana de estreno, posicionándose con uno de los mayores registros históricos de la industria cinematográfica.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/21/avengers-doomsday-arrasa-con-una-taquilla-mundial-de-975-millones-de-dolares/",
+        "http://www.lanacion.com.py/espectaculo/2026/12/21/avengers-doomsday-logra-el-segundo-mayor-estreno-mundial-con-usd-975-millones/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Kevin De Bruyne dejaría el Nápoles",
+      "resumen": "Medios internacionales y de la prensa belga señalan que el mediocampista Kevin De Bruyne tiene previsto abandonar el club italiano Nápoles durante el próximo mercado de fichajes de invierno.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/futbol/internacional/2026/12/21/kevin-de-bruyne-dejara-el-napoles-en-el-mercado-de-invierno-segun-la-prensa-belga/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Crecida del río Paraguay genera cierres y asistencia",
+  "prompt_imagen": "A modern editorial style illustration showing a flooded river bank near a city bridge under a bright hot sun, clean minimalist design, no text, no real people, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Crecida del río Paraguay genera cierres y asistencia\n🇵🇾 Desvíos por obras en avenida Artigas y clima caluroso\n🌎 Éxito histórico de taquilla para Avengers: Doomsday\n⚽ Kevin De Bruyne dejaría el Nápoles\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#MaranduIA #Paraguay #Noticias #Actualidad #Asunción #Economía #Mundo #Deportes",
+  "apartadas": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Críticas por subsidio al transporte y fusión de Ueno",
+      "resumen": "Cuestionan el millonario pago de subsidios a empresas de transporte público pese al servicio deficiente. Además, un informe señala que el 90% del fideicomiso de la fusión de Ueno no era transferible y se otorgaron préstamos sin garantías.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/21/transporte-publico-el-millonario-subsidio-que-ya-cobraron-las-empresas-pese-al-pesimo-servicio/",
+        "https://www.abc.com.py/economia/2026/12/21/ueno-bank-informe-expone-que-90-del-fideicomiso-de-la-fusion-no-era-transferible-y-prestamos-a-21-empresas-sin-garantias/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Ataques y tensión en Oriente Medio y Europa",
+      "resumen": "Reportan incendios en dos barcos en Ormuz tras recibir proyectiles y un ataque hutí en un puerto saudí que dejó un fallecido. En Ucrania, un ataque ruso a una instalación eléctrica dejó sin luz a miles de usuarios en Chernikov.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/21/dos-barcos-se-incendian-tras-ser-alcanzados-por-proyectiles-en-ormuz-segun-ukmto/",
+        "https://www.abc.com.py/internacionales/2026/12/21/un-trabajador-muerto-y-dos-heridos-en-un-ataque-huti-contra-el-puerto-saudi-de-yizan/",
+        "https://www.abc.com.py/internacionales/2026/12/21/ataque-ruso-a-una-instalacion-electrica-deja-sin-luz-a-124000-abonados-en-chernikov/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Indulto en España por accidente de tren de 2013",
+      "resumen": "El Gobierno español concedió el indulto al maquinista del tren que protagonizó un trágico accidente en el año 2013, siniestro que en su momento dejó un saldo de 80 personas fallecidas.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/21/el-gobierno-espanol-indulta-al-maquinista-del-tren-en-el-que-murieron-80-personas-en-2013/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Cambios políticos en Filipinas y ley fiscal en Colombia",
+      "resumen": "El presidente filipino nominó a un senador aliado como vicepresidente tras la destitución de Sara Duterte. En tanto, el parlamento colombiano aprobó la Ley de Rescate Económico para hacer frente a la crisis fiscal.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/21/marcos-nomina-a-un-senador-aliado-como-vicepresidente-filipino-tras-destitucion-de-duterte/",
+        "https://www.abc.com.py/internacionales/2026/12/21/el-parlamento-colombiano-aprueba-la-ley-de-rescate-economico-para-atajar-la-crisis-fiscal/"
+      ],
+      "delicada": true
+    }
+  ]
+}
