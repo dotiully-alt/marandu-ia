@@ -1,0 +1,494 @@
+[
+ {
+  "medio": "ABC Color",
+  "titulo": "“Cosecha turística” en La Colmena: productor vende 8.000 kilos de uva en su finca",
+  "texto": "",
+  "link": "https://www.abc.com.py/viajes/2026/12/22/cosecha-turistica-en-la-colmena-productor-vende-8000-kilos-de-uva-en-su-finca/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Sergio Scariolo debuta con un triunfo ante el Partizan en el banquillo del Hapoel",
+  "texto": "",
+  "link": "https://www.abc.com.py/deportes/basquetbol/2026/12/22/sergio-scariolo-debuta-con-un-triunfo-ante-el-partizan-en-el-banquillo-del-hapoel/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Capturan a dos ladrones de pesebres en la ciudad de Capiatá",
+  "texto": "",
+  "link": "https://www.abc.com.py/policiales/2026/12/22/capturan-a-dos-ladrones-de-pesebres-en-la-ciudad-de-capiata/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Navidad en streaming: 10 películas para disfrutar en estas fiestas",
+  "texto": "",
+  "link": "https://www.abc.com.py/espectaculos/cine-y-tv/2026/12/22/navidad-en-streaming-10-peliculas-para-disfrutar-en-estas-fiestas/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Trump acusa a Netanyahu de \"intentar sabotear\" al nuevo Gobierno de Israel",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/22/trump-acusa-a-netanyahu-de-intentar-sabotear-al-nuevo-gobierno-de-israel/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Caso Ueno: prisión preventiva para exconsejeros del IPS y Brítez irá a su casa",
+  "texto": "",
+  "link": "https://www.abc.com.py/politica/2026/12/22/caso-ueno-dan-prision-preventiva-para-exconsejeros-del-ips-y-britez-ira-a-su-casa/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Wall Street cierra rojo, tras aprobar el Congreso de EEUU controles a exportación de chips",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/22/wall-street-cierra-rojo-tras-aprobar-el-congreso-de-eeuu-controles-a-exportacion-de-chips/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "La bolsa de São Paulo cede casi un 1 % lastrado por la banca",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/22/la-bolsa-de-sao-paulo-cede-casi-un-1-lastrado-por-la-banca/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "SpaceX recupera por primera vez las dos partes del Starship, un \"hito\" aeroespacial",
+  "texto": "",
+  "link": "https://www.abc.com.py/ciencia/2026/12/22/spacex-recupera-por-primera-vez-las-dos-partes-del-starship-un-hito-aeroespacial/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "San Roque González: Paso Carreta abre el Chorro Ytororó y promueve el turismo interno",
+  "texto": "",
+  "link": "https://www.abc.com.py/viajes/2026/12/22/san-roque-gonzalez-paso-carreta-abre-el-chorro-ytororo-y-promueve-el-turismo-interno/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Gobierno paga anticipo de liquidaciones a empleados de Ueno bank en Paraguay",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/22/gobierno-paga-anticipo-de-liquidaciones-a-empleados-de-ueno-bank-en-paraguay/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "México golpea a cartel por 23 millones de dólares y captura a cinco presuntos miembros",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/22/mexico-golpea-a-cartel-por-23-millones-de-dolares-y-captura-a-cinco-presuntos-miembros/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Manu Ginóbili, al Salón de la Fama de la FIBA en 2027",
+  "texto": "",
+  "link": "https://www.abc.com.py/deportes/polideportivo/2026/12/22/manu-ginobili-al-salon-de-la-fama-de-la-fiba-en-2027/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Isla Pucú renovará su pesebre ecológico con tejidos tradicionales paraguayos",
+  "texto": "",
+  "link": "https://www.abc.com.py/viajes/2026/12/22/isla-pucu-renovara-su-pesebre-ecologico-con-tejidos-tradicionales-paraguayos/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Senador Nakayama denuncia que se movió dinero en hangares antes de la caída de Ueno",
+  "texto": "",
+  "link": "https://www.abc.com.py/politica/2026/12/22/senador-nakayama-denuncia-que-se-movio-dinero-en-hangares-antes-de-la-caida-de-ueno/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Argentina aprueba ley que abre el transporte marítimo y fluvial a buques extranjeros",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/22/argentina-aprueba-ley-que-abre-el-transporte-maritimo-y-fluvial-a-buques-extranjeros/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "“No están dando señales claras”: el duro reclamo a las nuevas autoridades del MEC por Medicina",
+  "texto": "",
+  "link": "https://www.abc.com.py/nacionales/2026/12/22/no-estan-dando-senales-claras-el-duro-reclamo-a-las-nuevas-autoridades-del-mec-por-medicina/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "85-93. El Barça se regala un triunfo balsámico antes de Navidad",
+  "texto": "",
+  "link": "https://www.abc.com.py/deportes/basquetbol/2026/12/22/85-93-el-barca-se-regala-un-triunfo-balsamico-antes-de-navidad/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Rubio dice que el cambio en Cuba \"es inevitable\" pero que EEUU \"no quiere dominar\" la isla",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/22/rubio-dice-que-el-cambio-en-cuba-es-inevitable-pero-que-eeuu-no-quiere-dominar-la-isla/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Villa Florida: Salud realiza jornadas de sensibilización en barrios afectados por la crecida del Tebicuary",
+  "texto": "",
+  "link": "https://www.abc.com.py/clima/2026/12/22/villa-florida-salud-realiza-jornadas-de-sensibilizacion-en-barrios-afectados-por-la-crecida-del-tebicuary/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Víctima número 25 del temporal: fue filmado tratando de escapar del raudal en Luque",
+  "texto": "",
+  "link": "https://www.abc.com.py/policiales/2026/12/22/victima-numero-25-del-temporal-lo-habian-filmado-tratando-de-escapar-del-raudal-en-luque/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "El petróleo de Texas sube un 3,27 % en medio de la escalada de ataques en Oriente Medio",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/22/el-petroleo-de-texas-sube-un-327-en-medio-de-la-escalada-de-ataques-en-oriente-medio/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Gesto solidario tras la suspensión de la entrega de premios del hipismo",
+  "texto": "",
+  "link": "https://www.abc.com.py/deportes/polideportivo/2026/12/22/gesto-solidario-tras-la-suspension-de-la-entrega-de-premios-del-hipismo/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "La bebé española trasplantada con los pulmones más pequeños del mundo sale del hospital",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/22/la-bebe-espanola-trasplantada-con-los-pulmones-mas-pequenos-del-mundo-sale-del-hospital/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Trump nombra director de Comunicación de la Casa Blanca su asesor de política energética",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/22/trump-nombra-director-de-comunicacion-de-la-casa-blanca-su-asesor-de-politica-energetica/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Te mostramos las postales navideñas de los príncipes de Gales y sus tres hijos",
+  "texto": "",
+  "link": "https://www.abc.com.py/gente/2026/12/22/te-mostramos-las-postales-navidenas-de-los-principes-de-gales-y-sus-tres-hijos/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "El Ejército israelí mata a un palestino de 16 años en Cisjordania, según Sanidad palestina",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/22/el-ejercito-israeli-mata-a-un-palestino-de-16-anos-en-cisjordania-segun-sanidad-palestina/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Albergues para damnificados: proyecto fija condiciones de seguridad y prohíbe ocupar espacios públicos",
+  "texto": "",
+  "link": "https://www.abc.com.py/politica/2026/12/22/albergues-para-damnificados-proyecto-fija-condiciones-de-seguridad-y-prohibe-ocupar-espacios-publicos/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "México crea mesa de trabajo permanente con empresas estadounidenses en el país",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/22/mexico-crea-mesa-de-trabajo-permanente-con-empresas-estadounidenses-en-el-pais/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Venezuela otorga licencia de gas a británica Shell y firma contrato con la brasileña Eneva",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/22/venezuela-otorga-licencia-de-gas-a-britanica-shell-y-firma-contrato-con-la-brasilena-eneva/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Condenan a 18 años de cárcel a un hombre que asesinó a su pareja e intentó simular un suicidio",
+  "texto": "",
+  "link": "https://www.abc.com.py/este/2026/12/22/condenan-a-18-anos-de-carcel-a-un-hombre-que-asesino-a-su-pareja-e-intento-simular-un-suicidio/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Nelson Segovia se consolida en la cuna de grandes pilotos de la Fórmula 1",
+  "texto": "",
+  "link": "https://www.abc.com.py/deportes/motor/2026/12/22/nelson-segovia-se-consolida-en-la-cuna-de-grandes-pilotos-de-la-formula-1/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Una importante ciudad brasileña prohíbe los centros de datos que consuman mucha agua",
+  "texto": "",
+  "link": "https://www.abc.com.py/ciencia/2026/12/22/una-importante-ciudad-brasilena-prohibe-los-centros-de-datos-que-consuman-mucha-agua/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "La Bolsa de Buenos Aires cierra con una subida del 1,06 %",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/22/la-bolsa-de-buenos-aires-cierra-con-una-subida-del-106/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Parlamento argentino aprueba nuevo régimen de incentivos a las grandes inversiones",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/22/parlamento-argentino-aprueba-nuevo-regimen-de-incentivos-a-las-grandes-inversiones/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Bella Vista Norte se abastece de agua desde Brasil tras inundación de planta de bombeo",
+  "texto": "",
+  "link": "https://www.abc.com.py/clima/2026/12/22/bella-vista-norte-se-abastece-de-agua-desde-brasil-tras-inundacion-de-planta-de-bombeo/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Asciende a 88 la cifra de fallecidos por las lluvias asociadas a El Niño en Ecuador",
+  "texto": "",
+  "link": "https://www.abc.com.py/internacionales/2026/12/22/asciende-a-88-la-cifra-de-fallecidos-por-las-lluvias-asociadas-a-el-nino-en-ecuador/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "SpaceX recupera por primera vez las dos partes de su megacohete Starship",
+  "texto": "",
+  "link": "https://www.abc.com.py/ciencia/2026/12/22/spacex-recupera-por-primera-vez-las-dos-partes-de-su-megacohete-starship/"
+ },
+ {
+  "medio": "ABC Color",
+  "titulo": "Vinicius: \"Me duele, pero no van a conseguir hundirme, voy a seguir jugando y bailando\"",
+  "texto": "",
+  "link": "https://www.abc.com.py/deportes/futbol/internacional/2026/12/22/vinicius-me-duele-pero-no-van-a-conseguir-hundirme-voy-a-seguir-jugando-y-bailando/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Senador gestiona ayuda para familias damnificadas de Concepción",
+  "texto": "El senador Dionisio Amarilla expuso la complicada situación que afronta el país debido a las inundaciones provocadas por el fenómeno de El Niño. Desde su banca gestiona una asistencia a las familias damnificadas, y particularmente a Concepción, tras visitar la zona y observar la emergencia que enfrenta la ciudad. “Hay mucha necesidad y mucha desesperación de la gente. Recién estuve en [...]",
+  "link": "http://www.lanacion.com.py/politica/2026/12/22/senador-gestiona-ayuda-para-familias-damnificadas-de-concepcion/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Piden usar predios administrados por la Municipalidad para albergar a damnificados",
+  "texto": "El presidente del Congreso Nacional, Basilio “Bachi” Núñez consideró que la intendenta de Asunción debería autorizar que predios administrados por la comuna acojan a los damnificados, entre ellos el Jardín Botánico. Dijo que se debe priorizar a las personas y mencionó una reciente experiencia vivida en Puerto Falcón donde la administración de Puertos había destinado un sitio para aparcar [...]",
+  "link": "http://www.lanacion.com.py/politica/2026/12/22/piden-usar-predios-administrados-por-la-municipalidad-para-albergar-a-damnificados/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Dinatran libera horarios de buses por Navidad y coordina desvíos por rutas afectadas",
+  "texto": "La Dinatran liberará los horarios de buses desde el 24 de diciembre, mientras coordina desvíos y recorridos alternativos para mantener el servicio hacia las zonas afectadas por las crecidas.",
+  "link": "http://www.lanacion.com.py/negocios/2026/12/22/dinatran-libera-horarios-de-buses-por-navidad-y-coordina-desvios-por-rutas-afectadas/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Ueno Bank: juez decretó prisión para exconsejeros del IPS y arresto domiciliario para Jorge Brítez",
+  "texto": "El juez Humberto Otazú decretó la prisión preventiva de los exconsejeros del Instituto de Previsión Social (IPS) Carlos Pereira y José Emilio Argaña Contreras, imputados por lesión de confianza en una causa en la que se presume un perjuicio patrimonial de USD 516 millones en el caso Ueno Bank. La resolución judicial se dio a conocer luego de la audiencia de imposición de medidas cautelares.",
+  "link": "http://www.lanacion.com.py/judiciales/2026/12/22/ueno-bank-juez-decreto-prision-para-exconsejeros-del-ips-y-arresto-domiciliario-para-jorge-britez/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Temporal similar al del 8 de diciembre afectaría al sur y este del país en los próximos días",
+  "texto": "Se esperan precipitaciones puntualmente intensas, descargas eléctricas y ráfagas de viento de moderadas a fuertes.",
+  "link": "http://www.lanacion.com.py/pais/2026/12/22/temporal-similar-al-del-8-de-diciembre-afectaria-al-sur-y-este-del-pais-en-los-proximos-dias/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "El MDS cerró noviembre con 88 % de ejecución y refuerza asistencia a zonas en emergencia",
+  "texto": "El ministro Tadeo Rojas destacó el avance de programas sociales y también se reunió con Iván Ojeda para mejorar la focalización estatal. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/politica/2026/12/22/el-mds-cerro-noviembre-con-88-de-ejecucion-y-refuerza-asistencia-a-zonas-en-emergencia/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Fecoprod cierra el 2026 con récord productivo y apuesta a más valor agregado",
+  "texto": "El sector cooperativo de producción cerró el 2026 con resultados favorables, impulsado por una cosecha récord de soja, mejores precios para algunos rubros y la apertura de nuevos mercados para los productos paraguayos. Desde la Federación de Cooperativas de Producción (Fecoprod) destacaron el crecimiento de la actividad agropecuaria y la agroindustria, así como el aporte de las cooperativas [...]",
+  "link": "http://www.lanacion.com.py/negocios/2026/12/22/fecoprod-cierra-el-2026-con-record-productivo-y-apuesta-a-mas-valor-agregado/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Destacan el aporte de empresas electromecánicas ante la emergencia climática",
+  "texto": "La Unión Industrial Paraguaya (UIP) destacó el papel de las empresas nacionales en la atención de las necesidades generadas por los recientes eventos climáticos que afectaron al país, y señaló la importancia de fortalecer las capacidades del sector privado para responder ante situaciones de emergencia.",
+  "link": "http://www.lanacion.com.py/negocios/2026/12/22/destacan-el-aporte-de-empresas-electromecanicas-ante-la-emergencia-climatica/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Gabinete Social presentó sus avances de gestión y entregó el Premio a la Integridad 2026",
+  "texto": "La UTGS expuso sus resultados en protección social y transparencia, además de reconocer la conducta ética de un funcionario. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/politica/2026/12/22/gabinete-social-presento-sus-avances-de-gestion-y-entrego-el-premio-a-la-integridad-2026/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Empresas tienen hasta el 31 de diciembre para aplicar normas contra la violencia laboral",
+  "texto": "El Ministerio de Trabajo exige al sector privado implementar instrumentos de prevención y atención antes del inicio de enero de 2027.",
+  "link": "http://www.lanacion.com.py/negocios/2026/12/22/empresas-tienen-hasta-el-31-de-diciembre-para-aplicar-normas-contra-la-violencia-laboral/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "El MDS habilita el cobro a 378.000 adultos mayores y familias de Tekoporã Mbarete",
+  "texto": "El Ministerio de Desarrollo Social habilitó el cobro para 378.889 adultos mayores y participantes de Tekoporã Mbarete vía BNF. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/negocios/2026/12/22/el-mds-habilita-el-cobro-a-378000-adultos-mayores-y-familias-de-tekopora-mbarete/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "El río Paraguay sigue en ascenso y frena el desagüe del Tebicuary",
+  "texto": "Asunción alcanzó 8,64 metros y Concepción registró un máximo histórico de 9,50 metros. La crecida del Paraguay también frena el desagüe del Tebicuary, que permanece elevado en Villa Florida.",
+  "link": "http://www.lanacion.com.py/foco/2026/12/22/el-rio-paraguay-sigue-en-ascenso-asuncion-queda-a-37-centimetros-de-su-record-historico/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Video: Melody, la perrita que se volvió viral por chupar mango en Paraguay",
+  "texto": "Su nombre es Melody y su video no pasó desapercibido en las redes. En medio de un jardín lleno de plantas, la perrita le mostró al mundo su mayor pasión: chupar mangos.",
+  "link": "http://www.lanacion.com.py/lnpop/2026/12/22/video-melody-la-perrita-que-se-volvio-viral-por-chupar-mango-en-paraguay/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Fabi versus Betha: ¿Quién será la ganadora de MasterChef?",
+  "texto": "¡Un verdadero duelo de Misses! Fabi Martínez y Betha Borba se enfrentan esta noche en la gran final de “MasterChef Celebrity Paraguay”, donde solo una podrá quedarse con el título de campeona y el premio de la suma de G. 50 millones.",
+  "link": "http://www.lanacion.com.py/lnpop/2026/12/22/fabi-versus-betha-quien-sera-la-ganadora-de-masterchef/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Encarnación refuerza la campaña “Compra Segura” ante el aumento del movimiento comercial",
+  "texto": "La iniciativa municipal busca proteger a vecinos y turistas durante las compras de fin de año y facilitar la presentación de reclamos. Foto: Rocío Gómez/Nación Media",
+  "link": "http://www.lanacion.com.py/negocios/2026/12/22/encarnacion-refuerza-la-campana-compra-segura-ante-el-aumento-del-movimiento-comercial/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "ESSAP mantiene operativa Viñas Cué y realiza parada preventiva en Concepción por crecida",
+  "texto": "La ESSAP sostiene el suministro en Asunción y Central, pero detuvo Concepción por crecida. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/pais/2026/12/22/essap-mantiene-operativa-vinas-cue-y-realiza-parada-preventiva-en-concepcion-por-crecida/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "ANDE realiza cortes preventivos en zonas afectadas por las inundaciones",
+  "texto": "Las interrupciones eléctricas en zonas de riesgo podrían afectar temporalmente el suministro de agua potable en varias localidades.",
+  "link": "http://www.lanacion.com.py/pais/2026/12/22/ande-realiza-cortes-preventivos-en-zonas-afectadas-por-las-inundaciones/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Itaipú reporta la entrega de más de 34.000 kits de alimentos a familias damnificadas",
+  "texto": "La Binacional reporta la entrega de 34.814 kits de alimentos y materiales de apoyo, mientras amplía sus envíos a zonas golpeadas por las crecidas. Foto: Gentileza",
+  "link": "http://www.lanacion.com.py/politica/2026/12/22/itaipu-reporta-la-entrega-de-mas-de-34000-kits-de-alimentos-a-familias-damnificadas/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Se inició en juzgados de Ejecución plan piloto de comparecencia digital",
+  "texto": "Se inicio este martes 22 de diciembre la implementación de un sistema de comparecencia digital para personas condenadas en los Juzgados de Ejecución Penal N.º 1 y N.º 2 de la Capital, a cargo de las magistradas Luz Rosanna Bogarín y María Lidia Wyder, conforme a lo establecido en la Acordada N.º 1.830, de abril de 2026.",
+  "link": "http://www.lanacion.com.py/judiciales/2026/12/22/se-inicio-en-juzgados-de-ejecucion-plan-piloto-de-comparecencia-digital/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Los 30 destacados del K-pop: las mejores canciones, discos y videos del año",
+  "texto": "Las selecciones reúnen producciones de BTS, Stray Kids, i-dle y otros artistas que marcaron la escena musical coreana.",
+  "link": "http://www.lanacion.com.py/espectaculo/2026/12/22/los-30-destacados-del-k-pop-las-mejores-canciones-discos-y-videos-del-ano/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Transparencia y control electoral, ejes de reunión entre el PLRA y el TSJE",
+  "texto": "El presidente del Partido Liberal Radical Auténtico (PLRA) Alcides Riveros, junto a otras autoridades partidarias, recibieron la visita del presidente del Tribunal Superior de Justicia Electoral, Jorge Bogarin González junto a los ministros César Rossel y Jaime Bestard en el marco del fortalecimiento interinstitucional con los Partidos y Movimientos Políticos.",
+  "link": "http://www.lanacion.com.py/politica/2026/12/22/transparencia-y-control-electoral-ejes-de-reunion-entre-el-plra-y-el-tsje/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Toyota presenta en Paraguay la novena generación de Hilux: una nueva era para un ícono",
+  "texto": "Toyotoshi S.A., representante oficial de Toyota en Paraguay, anunció este martes 22 de diciembre la llegada de la novena generación de Toyota Hilux",
+  "link": "http://www.lanacion.com.py/negocios/2026/12/22/toyota-presenta-en-paraguay-la-novena-generacion-de-hilux-una-nueva-era-para-un-icono/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Ñemby: camión de mediano porte volcó sobre la ruta PY01 y generó congestión vehicular",
+  "texto": "Agentes policiales trabajan en el lugar para despejar la calzada y normalizar el paso, confirmando que no hubo heridos.",
+  "link": "http://www.lanacion.com.py/pais/2026/12/22/nemby-camion-de-mediano-porte-volco-sobre-la-ruta-py01-y-genero-congestion-vehicular/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Lluvias desiguales esta semana: Ñeembucú podría acumular hasta 107 mm en sectores puntuales",
+  "texto": "El pronóstico semanal prevé mayores acumulados en puntos del centro y sur de Paraguay. En contraste, Boquerón y Alto Paraguay recibirían principalmente entre 1 y 5 mm, de acuerdo a lo reportado por el Instituto de Biotecnología Agrícola (Inbio).",
+  "link": "http://www.lanacion.com.py/foco/2026/12/22/lluvias-desiguales-esta-semana-neembucu-podria-acumular-hasta-107-mm-en-sectores-puntuales/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Ueno Bank: inició la audiencia de imposición de medidas para extitular de IPS y exmiembros del Consejo",
+  "texto": "Ante el juez de Delitos Económicos Humberto Otazú se lleva adelante la audiencia de imposición de medidas cautelares para el expresidente del IPS, Jorge Brítez, y otros imputado por lesión de confianza por el caso Ueno Bank.",
+  "link": "http://www.lanacion.com.py/judiciales/2026/12/22/ueno-bank-inicio-la-audiencia-de-imposicion-de-medidas-para-extitular-de-ips-y-exmiembros-del-consejo/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Un plato de solidaridad llevó más de 1.100 comidas a familias afectadas por la crecida del río",
+  "texto": "La solidaridad también se sirve en un plato de comida. Una iniciativa que nació entre funcionarios de la Vicepresidencia de la República y el Ministerio de Tecnologías de la Información y Comunicación (Mitic), y que posteriormente sumó a colaboradores de la Compañía Paraguaya de Comunicaciones (Copaco) y la Empresa de Servicios Sanitarios del Paraguay (Essap), logró preparar y distribuir [...]",
+  "link": "http://www.lanacion.com.py/politica/2026/12/22/un-plato-de-solidaridad-llevo-mas-de-1100-comidas-a-familias-afectadas-por-la-crecida-del-rio/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "ARP llama a productores de todo el país a recibir ganado de zonas inundadas",
+  "texto": "Ante el avance de las inundaciones que afectan a distintas zonas del territorio nacional, la Asociación Rural del Paraguay (ARP) realizó un llamado urgente a los productores que dispongan de campos en zonas altas y estén en condiciones de recibir temporalmente ganado proveniente de establecimientos damnificados.",
+  "link": "http://www.lanacion.com.py/negocios/2026/12/22/arp-llama-a-productores-de-todo-el-pais-a-recibir-ganado-de-zonas-inundadas/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Comisión de Pueblos Indígenas de Diputados ofreció mediación en solución de conflictos en comunidades",
+  "texto": "Un informe de gestión de la Comisión de Pueblos Indígenas de la Cámara de Diputados destaca la mediación ofrecida desde esta instancia legislativa para la solución de conflictos en comunidades nativas. El reporte detalla las actividades legislativas, la atención a representantes de comunidades indígenas y las gestiones de intermediación ante distintas instituciones.",
+  "link": "http://www.lanacion.com.py/politica/2026/12/22/comision-de-pueblos-indigenas-de-diputados-ofrecio-mediacion-en-solucion-de-conflictos-en-comunidades/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Paraguay escala 10 posiciones entre las mejores cocinas del mundo, según TasteAtlas",
+  "texto": "La gastronomía nacional se ubica en el puesto 73 del ranking internacional 2026/2027, con el vorivori, el mbeju y el mandi’o chyryry entre sus preparaciones destacadas.",
+  "link": "http://www.lanacion.com.py/pais/2026/12/22/paraguay-escala-10-posiciones-entre-las-mejores-cocinas-del-mundo-segun-tasteatlas/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Alliana entregó bastón de mando a oficiales de las FFAA y destaca labor en emergencia",
+  "texto": "El presidente Pedro Alliana destacó el trabajo de las Fuerzas Armadas con el soporte a la asistencia de las familias afectadas por la crecida y el temporal.",
+  "link": "http://www.lanacion.com.py/politica/2026/12/22/alliana-entrego-baston-de-mando-a-oficiales-de-las-ffaa-y-destaca-labor-en-emergencia/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "En robo a joyería de CDE, la Policía tiene identificado a uno de los supuestos autores",
+  "texto": "Una joyería ubicada fue asaltada y robada ayer tras un asalto a mano armada, por parte de dos hombres que ingresaron al local como clientes y llevaron tres bandejas de joyas, según el reporte del personal de la Comisaría 1ª. Uno de los supuestos autores fue identificado por la Policía y la fiscal Julia González ya dictó la orden de detención, dijo a La Nación/Nación media el comisario [...]",
+  "link": "http://www.lanacion.com.py/pais/2026/12/22/en-robo-a-joyeria-de-cde-la-policia-tiene-identificado-a-uno-de-los-supuestos-autores/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Choque múltiple de 10 vehículos generó caos en el viaducto de Calle Última",
+  "texto": "Se presume que el accidente se registró tras una frenada repentina de uno de los rodados.",
+  "link": "http://www.lanacion.com.py/pais/2026/12/22/choque-multiple-de-10-vehiculos-genero-caos-en-el-viaducto-de-calle-ultima/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Gobierno ya asistió a 63.800 personas en Asunción",
+  "texto": "El Gobierno nacional y la SEN ya asistió a las familias de 14 barrios y zonas afectas por la crecida del río en Asunción.",
+  "link": "http://www.lanacion.com.py/politica/2026/12/22/gobierno-ya-asistio-a-63800-personas-en-asuncion/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "CDE: nivel del Río Paraná llegó a 120 metros y sube a 170 las familias en albergues",
+  "texto": "El río Paraná sigue subiendo y llegó a 120, 22 metros (msnm) en la estación hidrométrica del Puente Internacional de la Amistad (PIA), lo que determinó que ya sean 171 familias damnificadas las que fueron acogidos en albergues temporales instalados en zonas más altas de los barrios inundados: San Rafael, San Agustín y Remansito, de Ciudad del Este, según datos del Centro de Operaciones de [...]",
+  "link": "http://www.lanacion.com.py/pais/2026/12/22/cde-nivel-del-rio-parana-llego-a-120-metros-y-sube-a-170-las-familias-en-albergues/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "¡A lo Disney! La boda simbólica de Tini y De Paul, en fotos",
+  "texto": "Después de tres días de haber dado el sí de manera simbólica, Tini Stoessel y Rodrigo De Paul compartieron las imágenes de su romántica celebración de amor. Las postales de una boda de ensueño que parece haber salido de una peli de Disney.",
+  "link": "http://www.lanacion.com.py/lnpop/2026/12/22/a-lo-disney-la-boda-simbolica-de-tini-y-de-paul-en-fotos/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Lovera confirma emisión de bonos por USD 2.000 millones en los primeros meses de 2027",
+  "texto": "El ministro de Economía y Finanzas, Óscar Lovera, confirmó que el país se prepara para emitir deuda por valor de USD 2.000 en los dos primeros meses de 2027 en mercados internacionales. El secretario de Estado dio a conocer la información con un medio internacional de gran preponderancia en términos económicos a nivel global.",
+  "link": "http://www.lanacion.com.py/negocios/2026/12/22/lovera-confirma-emision-de-bonos-por-usd-2000-millones-en-los-primeros-meses-de-2027/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Senadora expresa preocupación por situación sanitaria de niños en albergues",
+  "texto": "La senadora Lizarella Valiente se reunió con el ministro de la Niñez y Adolescencia Walter Gutiérrez para analizar la situación de menores en los albergues.",
+  "link": "http://www.lanacion.com.py/politica/2026/12/22/senadora-expresa-preocupacion-por-situacion-sanitaria-de-ninos-en-albergues/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Cafym: tras un año récord, el sector naviero se prepara para un 2027 muy “desafiante”",
+  "texto": "Cafym informó que el sector naviero movilizó cerca de 28 millones de toneladas en 2026, pero las crecidas complican la operativa portuaria y anticipan nuevos desafíos logísticos para el próximo año.",
+  "link": "http://www.lanacion.com.py/negocios/2026/12/22/cafym-tras-un-ano-record-el-sector-naviero-se-prepara-para-un-2027-muy-desafiante/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "Presidente del Congreso plantea presencia de la FFAA para el control en refugios",
+  "texto": "“Esto no se trata de una militarización, sino es para ayudar a evitar una estallido”, dijo el presidente del Congreso Nacional, Basilio “Bachi” Núñez, al requerir la participación de las Fuerzas Armadas para el resguardo de la seguridad ante la instalación de refugios en sitios públicos.",
+  "link": "http://www.lanacion.com.py/politica/2026/12/22/presidente-del-congreso-plantea-presencia-de-la-ffaa-para-el-control-en-refugios/"
+ },
+ {
+  "medio": "La Nación",
+  "titulo": "ANR producirá leche de soja para familias damnificadas con apoyo de la Fundación Juntas Podemos",
+  "texto": "La Asociación Nacional Republicana (ANR) recibió la donación de una vaca mecánica por parte de la Fundación Juntas Podemos, en el marco de una iniciativa solidaria que busca contribuir a la asistencia alimentaria de las familias damnificadas por la crecida del río Paraguay.",
+  "link": "http://www.lanacion.com.py/pais/2026/12/22/anr-producira-leche-de-soja-para-familias-damnificadas-con-apoyo-de-la-fundacion-juntas-podemos/"
+ },
+ {
+  "medio": "Valor Agro",
+  "titulo": "Concepción, emergencia y mercado: cómo cambia la estrategia ganadera",
+  "texto": "Hoy en Valor Agregado pusimos el foco en Concepción y en cómo la emergencia climática está obligando a los productores a priorizar la supervivencia de la hacienda, dejando en segundo plano la retención de vientres y la producción de terneros, con posibles efectos sobre la recuperación ganadera del norte de la Región Oriental. También actualizamos [&#8230;]",
+  "link": "https://www.valoragro.com.py/uncategorized/concepcion-emergencia-y-mercado-como-cambia-la-estrategia-ganadera/"
+ },
+ {
+  "medio": "Valor Agro",
+  "titulo": "Emergencia climática, mercado y estrategias para sostener la producción",
+  "texto": "Este lunes en Valor Agregado hablamos con el intendente de Concepción para dimensionar la magnitud de la emergencia climática que atraviesan la ciudad y el departamento. También repasamos la reactivación del mercado de haciendas gordas de exportación, compartimos el informe del tiempo de José María Rodríguez y analizamos señales del mercado de Estados Unidos. Además, [&#8230;]",
+  "link": "https://www.valoragro.com.py/valor-agregado-radio/emergencia-climatica-mercado-y-estrategias-para-sostener-la-produccion/"
+ },
+ {
+  "medio": "Valor Agro",
+  "titulo": "Marcha, lluvias y mercado: así cerramos la semana en Valor Agregado",
+  "texto": "Cerrando la semana en Valor Agregado hablamos de la Marcha de la Producción realizada por los gremios en Colonia Yguazú y repasamos una actualización del informe climático de José María Rodríguez. También analizamos el mercado de haciendas gordas en Paraguay y la región, conversamos con el ministro de la Producción de Formosa sobre el impacto [&#8230;]",
+  "link": "https://www.valoragro.com.py/valor-agregado-radio/marcha-lluvias-y-mercado-asi-cerramos-la-semana-en-valor-agregado/"
+ }
+]
