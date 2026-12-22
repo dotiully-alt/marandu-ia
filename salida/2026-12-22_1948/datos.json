@@ -1,0 +1,109 @@
+{
+  "noticias": [
+    {
+      "categoria": "CAMPO",
+      "titulo": "Sector cooperativo cierra el año con producción récord",
+      "resumen": "La Federación de Cooperativas de Producción reportó un balance positivo impulsado por cosechas récord en el rubro de la soja y la apertura de nuevos mercados de exportación durante este periodo.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/22/fecoprod-cierra-el-2026-con-record-productivo-y-apuesta-a-mas-valor-agregado/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Habilitan pagos para adultos mayores y Tekoporã",
+      "resumen": "El Ministerio de Desarrollo Social activó el pago de subsidios para más de 378.000 beneficiarios del programa Tekoporã Mbarete y adultos mayores a través del Banco Nacional de Fomento.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/22/el-mds-habilita-el-cobro-a-378000-adultos-mayores-y-familias-de-tekopora-mbarete/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Exigen protocolo contra la violencia laboral en empresas",
+      "resumen": "El Ministerio de Trabajo estableció como fecha límite el 31 de diciembre para que el sector privado implemente mecanismos internos de prevención y atención de la violencia laboral.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/22/empresas-tienen-hasta-el-31-de-diciembre-para-aplicar-normas-contra-la-violencia-laboral/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Argentina autoriza navegación de buques extranjeros",
+      "resumen": "El Congreso argentino aprobó una legislación que permite a embarcaciones con bandera extranjera operar en sus rutas de transporte marítimo y fluvial.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/22/argentina-aprueba-ley-que-abre-el-transporte-maritimo-y-fluvial-a-buques-extranjeros/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "SpaceX recupera ambas etapas de la nave Starship",
+      "resumen": "La empresa espacial logró por primera vez capturar y recuperar las dos partes de su megacohete tras una prueba de vuelo, marcando un hito en la industria aeroespacial.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/ciencia/2026/12/22/spacex-recupera-por-primera-vez-las-dos-partes-del-starship-un-hito-aeroespacial/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Piloto paraguayo se destaca en categorías de monoplazas",
+      "resumen": "El joven automovilista Nelson Segovia avanza en su formación internacional compitiendo en circuitos formativos vinculados al camino hacia la Fórmula 1.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/motor/2026/12/22/nelson-segovia-se-consolida-en-la-cuna-de-grandes-pilotos-de-la-formula-1/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Sector cooperativo cierra el año con producción récord",
+  "prompt_imagen": "An editorial digital illustration depicting rising river waters overflowing onto riverbanks near a South American city under stormy skies, vibrant color palette, modern graphic style, no text, no real people, no logos.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🌾 Sector cooperativo cierra el año con producción récord\n💰 Habilitan pagos para adultos mayores y Tekoporã\n💰 Exigen protocolo contra la violencia laboral en empresas\n🌎 Argentina autoriza navegación de buques extranjeros\n🌎 SpaceX recupera ambas etapas de la nave Starship\n⚽ Piloto paraguayo se destaca en categorías de monoplazas\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #CrecidaRioParaguay #UenoBank #EconomiaPy #CampoPy #SpaceX #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Río Paraguay alcanza niveles críticos y causa inundaciones",
+      "resumen": "La crecida del río Paraguay afecta severamente a varias localidades del país, como Asunción y Concepción. Las autoridades coordinan la asistencia a familias damnificadas y la habilitación de albergues.",
+      "medios": [
+        "La Nación",
+        "ABC Color"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/foco/2026/12/22/el-rio-paraguay-sigue-en-ascenso-asuncion-queda-a-37-centimetros-de-su-record-historico/",
+        "https://www.abc.com.py/clima/2026/12/22/villa-florida-salud-realiza-jornadas-de-sensibilizacion-en-barrios-afectados-por-la-crecida-del-tebicuary/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Decretan prisión preventiva para exconsejeros del IPS",
+      "resumen": "En el marco de la investigación a Ueno Bank, la Justicia dispuso la prisión preventiva de exdirectivos del IPS imputados por lesión de confianza. El expresidente de la entidad obtuvo arresto domiciliario.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/politica/2026/12/22/caso-ueno-dan-prision-preventiva-para-exconsejeros-del-ips-y-britez-ira-a-su-casa/",
+        "http://www.lanacion.com.py/judiciales/2026/12/22/ueno-bank-juez-decreto-prision-para-exconsejeros-del-ips-y-arresto-domiciliario-para-jorge-britez/"
+      ],
+      "delicada": true
+    }
+  ]
+}
