@@ -1,0 +1,109 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Fondos y ley especial para asistir a damnificados",
+      "resumen": "El Gobierno liberó G. 142.000 millones a 77 municipios para asistir a familias afectadas por inundaciones, mientras Diputados aprobó una ley de emergencia por 90 días para cubrir a unas 150.000 personas.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica/2026/12/22/alliana-libera-g-142000-millones-para-municipios-al-servicio-de-los-que-mas-necesitan/",
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/22/diputados-aprobo-ley-de-asistencia-a-damnificados-pasa-al-ejecutivo/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Prevén calor extremo con temperaturas de hasta 42 °C",
+      "resumen": "Meteorología pronostica jornadas de calor intenso en la antesala de la Navidad en todo Paraguay, con máximas que oscilarán entre los 36 °C y 42 °C en diversas zonas del país.",
+      "medios": [
+        "La Nación",
+        "ABC Color"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/22/pronostican-una-jornada-muy-calurosa-y-temperaturas-de-hasta-42/",
+        "https://www.abc.com.py/clima/2026/12/22/clima-en-paraguay-cuanto-subira-la-temperatura-en-la-previa-de-navidad/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Crecidas de ríos suben costos del flete hasta 16 %",
+      "resumen": "Las complicaciones en la navegación fluvial, por donde ingresa el 60 % de las mercaderías del exterior, encarecieron las tarifas de transporte hasta un 16 % afectando al comercio.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/22/crecidas-complican-importaciones-y-elevan-hasta-16-costos-de-flete/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Precio internacional de la carne vacuna registra alza",
+      "resumen": "La carne deshuesada de exportación alcanzó un promedio de USD 7.906 por tonelada FOB. Pese a bajas en ciertos cortes locales, la cotización internacional mostró un incremento respecto al mes previo.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/22/carne-precio-de-ciertos-cortes-bajo-pero-aumento-a-nivel-internacional/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Economía realiza pagos a veteranos y adultos mayores",
+      "resumen": "El Ministerio de Economía y Finanzas concreta este martes el desembolso de haberes dirigidos a veteranos de la Guerra del Chaco y beneficiarios de la pensión alimentaria para adultos mayores.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/22/mef-paga-hoy-a-veteranos-y-a-adultos-mayores/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Diego Gómez no cambiará de club y seguirá en Brighton",
+      "resumen": "El representante del futbolista desmintió rumores de traspaso y confirmó que el mediocampista paraguayo continuará en el Brighton de Inglaterra, equipo disputando los primeros puestos de la Premier League.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/futboledicion-impresa/2026/12/22/gomez-no-cambia-de-equipo/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Fondos y ley especial para asistir a damnificados",
+  "prompt_imagen": "An editorial vector illustration depicting a stylized map of Paraguay split between rising river waters with rescue boats on one side and a scorching bright sun with high temperature gauges on the other, flat design, modern colors, no text, no real people, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Fondos y ley especial para asistir a damnificados\n🇵🇾 Prevén calor extremo con temperaturas de hasta 42 °C\n💰 Crecidas de ríos suben costos del flete hasta 16 %\n🌾 Precio internacional de la carne vacuna registra alza\n💰 Economía realiza pagos a veteranos y adultos mayores\n⚽ Diego Gómez no cambiará de club y seguirá en Brighton\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasPY #MaranduIA #ActualidadPY #ClimaPY #EconomiaPY #DeportesPY #Internacionales",
+  "apartadas": [
+    {
+      "categoria": "MUNDO",
+      "titulo": "Escalada de tensión por ataques armados en Oriente Medio",
+      "resumen": "Una milicia iraquí confirmó la muerte de cuatro miembros en un ataque atribuido a EE. UU. e Israel, al tiempo que se registraron impactos en buques petroleros e intensas disputas de seguridad en la región.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/22/milicia-proirani-iraqui-confirma-muerte-de-4-miembros-en-ataque-atribuido-a-eeuu-e-israel/",
+        "https://www.abc.com.py/internacionales/2026/12/22/un-buque-cisterna-sufre-un-incendio-tras-ser-alcanzado-por-un-proyectil-frente-a-emiratos/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Ejecutan requisa simultánea en dos penales del país",
+      "resumen": "El Ministerio de Justicia coordinó un operativo de inspección general llevado a cabo en simultáneo en dos penales para reforzar los controles internos y la seguridad penitenciaria.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/22/realizan-requisa-simultanea-en-dos-penitenciarias/"
+      ],
+      "delicada": true
+    }
+  ]
+}
