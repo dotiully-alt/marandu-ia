@@ -1,0 +1,110 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "La UE enviará 26 toneladas de ayuda por inundaciones",
+      "resumen": "La Unión Europea enviará carpas, filtros de agua y mosquiteros para asistir a familias afectadas por la crecida de los ríos en el país.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica/2026/12/23/union-europea-enviara-26-toneladas-de-ayuda-logistica-a-paraguay-para-asistir-a-familias-afectadas/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "El PIB de Paraguay creció 5,6% en el tercer trimestre",
+      "resumen": "La economía paraguaya registró un crecimiento interanual del 5,6% al cierre del tercer trimestre de 2026, según el reporte oficial.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/23/el-pib-trimestral-registro-un-crecimiento-del-56-al-tercer-trimestre-del-2026/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Feria de agricultura familiar logró importante venta",
+      "resumen": "Productores rurales de diez departamentos vendieron la totalidad de sus productos en la Plaza de la Democracia, sumando más de G. 422 millones.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/foco/2026/12/23/pequenos-productores-generaron-mas-de-g-422-millones-en-feria-de-agricultura-familiar/",
+        "http://www.lanacion.com.py/negocios/2026/12/23/ary-paha-fiestas-con-sabor-a-campo-genero-ventas-por-g-422800000/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Capeco pide habilitar paso de cargas en nuevo puente",
+      "resumen": "El gremio agroexportador solicitó la apertura del Puente de la Integración para el transporte de carga, debido al deterioro del trazado vial por las constantes lluvias.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/foco/2026/12/23/capeco-urge-habilitar-el-puente-de-la-integracion-para-cargas-ante-los-danos-en-la-red-vial/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "La UE enviará 26 toneladas de ayuda por inundaciones",
+  "prompt_imagen": "Editorial illustration showing a wooden gavel resting beside official legal documents on a table, soft watercolor background, minimal vector design, no people, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 La UE enviará 26 toneladas de ayuda por inundaciones\n💰 El PIB de Paraguay creció 5,6% en el tercer trimestre\n🌾 Feria de agricultura familiar logró importante venta\n🌾 Capeco pide habilitar paso de cargas en nuevo puente\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #SantiagoPeña #EconomiaParaguay #InundacionesPy #CampoParaguay #NoticiasMundo #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Imputan a expresidente Santiago Peña por coacción",
+      "resumen": "La Fiscalía imputó al expresidente Santiago Peña y a cuatro militares por presunta coacción, tras el uso del polígrafo con personal de la residencia presidencial y familiares.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/policiales/2026/12/23/imputan-a-santiago-pena-y-a-cuatro-militares-por-uso-del-poligrafo-en-luz-candado-y-su-familia/",
+        "http://www.lanacion.com.py/judiciales/2026/12/23/imputan-al-expresidente-santiago-pena-y-a-cuatro-militares-por-presunta-coaccion/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Imputan nuevamente a Eddie Jara y piden su prisión",
+      "resumen": "La Fiscalía imputó por segunda vez al extitular de Petropar por supuesta producción de documentos falsos y lavado de dinero, solicitando su prisión preventiva.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/policiales/2026/12/23/fiscalia-presenta-nueva-imputacion-contra-eddie-jara-y-pide-su-prision-preventiva/",
+        "http://www.lanacion.com.py/judiciales/2026/12/23/eddie-jara-soporta-una-segunda-imputacion-y-piden-su-prision/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Entra en vigor una tregua navideña en Ucrania",
+      "resumen": "Inició una tregua temporal por las festividades de fin de año, tras registrarse la muerte de 17 personas producto de ataques recientes.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/23/entra-en-vigor-la-primera-tregua-navidena-tras-muerte-de-17-ucranianos-en-bombardeos-rusos/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Robinho sale por primera vez del presidio en Brasil",
+      "resumen": "El exfutbolista brasileño abandonó por primera vez el establecimiento carcelario donde cumple una condena por abuso sexual.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/futbol/internacional/2026/12/23/robinho-sale-por-primera-vez-de-prision-tras-casi-tres-anos-encarcelado-por-violacion/"
+      ],
+      "delicada": true
+    }
+  ]
+}
