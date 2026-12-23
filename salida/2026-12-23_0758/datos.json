@@ -1,0 +1,110 @@
+{
+  "noticias": [
+    {
+      "categoria": "POLÍTICA",
+      "titulo": "Asueto por Navidad y fondos para municipios",
+      "resumen": "El gobierno dispuso asueto para funcionarios públicos este 24 de diciembre. Asimismo, liberó G. 142 mil millones para asistir a 77 municipios afectados, con prioridad en zonas ribereñas.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica/2026/12/23/el-gobierno-declara-asueto-para-funcionarios-publicos-este-24-de-diciembre-por-la-navidad/",
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/23/gobierno-libera-g-142-mil-millones-para-asistir-a-municipios-afectados/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Caterppa advierte sobre impacto de inundaciones",
+      "resumen": "Si bien el año cierra con buen movimiento de cargas por la producción agrícola, el sector portuario enfrenta un 2027 desafiante debido a la crecida del río Paraguay y las inundaciones.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/23/caterppa-cierra-un-ano-de-mucho-movimiento-pero-enfrente-un-2027-desafiante-por-las-inundaciones/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Ampliación de horario en paso Ayolas-Ituzaingó",
+      "resumen": "Para agilizar el tránsito y reducir la congestión en la frontera entre Paraguay y Argentina, el paso fronterizo amplió su horario de funcionamiento desde este 23 de diciembre.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/23/paso-ayolasituzaingo-amplia-su-horario-para-agilizar-el-transito-entre-paraguay-y-argentina/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Destacada actuación de Gómez en el Brighton",
+      "resumen": "El jugador paraguayo volvió a recibir reconocimientos tras marcar un doblete en la goleada 4-0 de su equipo, el Brighton, frente al Ipswich en la liga inglesa.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/futboledicion-impresa/2026/12/23/otro-reconocimiento-a-gomez/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Fallece la leyenda del cine Clint Eastwood",
+      "resumen": "El icónico actor y director de cine estadounidense murió a los 96 años de edad. Diversas personalidades y referentes de Hollywood expresaron sus tributos tras la noticia.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/espectaculos/cine-y-tv/2026/12/23/muere-clint-eastwood-leyenda-del-cine-a-los-96-anos/",
+        "http://www.lanacion.com.py/espectaculo/2026/12/23/el-cine-mundial-esta-de-luto-clint-eastwood-fallece-a-los-96-anos/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Asueto por Navidad y fondos para municipios",
+  "prompt_imagen": "Editorial illustration representing rising river levels affecting communities, minimalist design, muted colors, no text, no people's faces, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n📌 Asueto por Navidad y fondos para municipios\n💰 Caterppa advierte sobre impacto de inundaciones\n🇵🇾 Ampliación de horario en paso Ayolas-Ituzaingó\n⚽ Destacada actuación de Gómez en el Brighton\n🌎 Fallece la leyenda del cine Clint Eastwood\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #Noticias #Actualidad #MaranduIA #Asunción #Inundaciones #Economía #Deportes",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Inundaciones afectan a casi 42 mil familias",
+      "resumen": "Cerca de 42 mil familias sufren las consecuencias de las inundaciones en todo el país. El río Paraguay registró una crecida récord en Concepción, donde el COE pidió evacuar tres zonas.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/23/inundaciones-afectan-ya-a-cerca-de-42-mil-familias-en-todo-el-pais/",
+        "http://www.lanacion.com.py/pais/2026/12/23/coe-pide-evacuar-tres-zonas-de-concepcion-ante-crecida-record-del-rio-paraguay-a-964-m/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Imputan a exautoridades del IPS por caso Ueno",
+      "resumen": "La justicia imputó al extitular del IPS y a ocho exconsejeros. Dos de ellos cumplirán prisión preventiva, mientras que otros cuatro recibieron arresto domiciliario por superar los 70 años.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/23/ueno-bank-imputan-a-extitular-del-ips-y-a-ocho-exconsejeros/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Rusia intensifica ataques antes de tregua",
+      "resumen": "Autoridades ucranianas denunciaron el lanzamiento de cientos de drones contra Moscú, mientras continúan los cruces de acusaciones por bombardeos en medio de tensiones bélicas.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/23/zelenski-acusa-a-rusia-de-hacer-gala-de-maldad-con-ataques-contra-ucrania-antes-de-tregua/",
+        "https://www.abc.com.py/internacionales/2026/12/23/ucrania-lanza-contra-moscu-casi-600-drones-en-las-ultimas-16-horas-segun-alcalde/"
+      ],
+      "delicada": true
+    }
+  ]
+}
