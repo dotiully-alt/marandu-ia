@@ -1,0 +1,111 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Nochebuena calurosa con elevadas temperaturas",
+      "resumen": "La Dirección de Meteorología prevé un ambiente muy caluroso para esta Nochebuena, con escasas probabilidades de lluvia en gran parte del país y sensaciones térmicas elevadas en la capital.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/clima/2026/12/24/asi-estara-el-tiempo-este-jueves-vispera-de-navidad/",
+        "http://www.lanacion.com.py/pais/2026/12/24/meteorologia-preve-una-nochebuena-muy-calurosa-y-sin-lluvias/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "El PIB paraguayo se expandió 5,7 % en el trimestre",
+      "resumen": "De acuerdo al Banco Central del Paraguay, la economía creció un 5,7 % en el tercer trimestre del año, impulsada por el desempeño en electricidad, manufacturas y el sector servicios.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/24/el-tercer-trimestre-se-expandio-57-segun-el-banco-central/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Sector maderero alcanzó los USD 100 millones",
+      "resumen": "Las exportaciones de la industria forestal sumaron 100 millones de dólares en 2026. Desde el gremio destacaron el avance de nuevas inversiones y la incorporación de 50.000 hectáreas de plantaciones.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/24/envios-del-sector-maderero-en-2026-llego-a-uds-100-millones/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "El Rally WRC generó USD 209 millones en el país",
+      "resumen": "La edición 2026 del Campeonato Mundial de Rally dejó un movimiento económico estimado de 209 millones de dólares en Paraguay, mientras la organización gestiona nuevos patrocinios.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/otros_deportes_edicion_impresa/2026/12/24/perez-destaca-impacto-del-rally/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Nochebuena calurosa con elevadas temperaturas",
+  "prompt_imagen": "An editorial digital illustration depicting a rising river overflowing into a city landscape under a dramatic Paraguayan sky, minimalist vector style, intense heat haze glow, no people, no text, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Nochebuena calurosa con elevadas temperaturas\n💰 El PIB paraguayo se expandió 5,7 % en el trimestre\n🌾 Sector maderero alcanzó los USD 100 millones\n⚽ El Rally WRC generó USD 209 millones en el país\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #RioParaguay #EconomiaPY #Itaipu #WRCParaguay #NoticiasDelDia #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Declaran catástrofe climática y el río roza récord",
+      "resumen": "El Poder Ejecutivo declaró catástrofe por cuatro meses para desplegar Fuerzas Armadas ante inundaciones. El río Paraguay alcanzó 8,93 metros en Asunción y se acerca al máximo registrado en 1983.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/24/rio-paraguay-llego-a-los-893-m-en-asuncion-y-alcanzaria-record-historico-esta-tarde/",
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/24/alliana-declara-catastrofe-climatica-en-todo-el-pais-por-cuatro-meses/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Senado confirmó autoridades paraguayas en Itaipú",
+      "resumen": "La Cámara de Senadores otorgó el acuerdo constitucional para ratificar a Hugo Zárate como director general paraguayo de la entidad binacional, junto a otras tres autoridades.",
+      "medios": [
+        "La Nación",
+        "ABC Color"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/24/itaipu-confirman-a-hugo-zarate-como-director-general-paraguayo/",
+        "https://www.abc.com.py/economia/2026/12/24/zarate-habla-de-cuentas-pero-firmo-lo-que-lara-avalo-abrir-inversiones-en-ueno/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Rusia y Ucrania realizan intercambio de caídos",
+      "resumen": "En medio de la sexta tregua acordada en el conflicto, ambos países concretaron un canje de cuerpos de militares fallecidos en combate, mientras potencias europeas solicitan extender la medida.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/24/rusia-y-ucrania-efectuan-un-canje-de-cuerpos-de-militares-caidos-en-combate/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Atentado suicida dejó 17 muertos en Pakistán",
+      "resumen": "Una explosión durante un rezo fúnebre causó al menos 17 fallecidos y 23 heridos. El grupo talibán paquistaní se desvinculó de la responsabilidad del ataque.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/24/al-menos-17-muertos-y-23-heridos-en-explosion-suicida-durante-oracion-funebre-en-pakistan/"
+      ],
+      "delicada": true
+    }
+  ]
+}
