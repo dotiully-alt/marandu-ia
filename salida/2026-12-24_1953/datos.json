@@ -1,0 +1,99 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Río Paraguay iguala su récord de 1983 con 9,01 metros",
+      "resumen": "El cauce hídrico alcanzó los 9,01 metros en el puerto de Asunción, igualando la marca histórica registrada en 1983. Las autoridades monitorean la situación ante el avance de las inundaciones.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/24/rio-paraguay-iguala-su-record-historico-de-1983-en-asuncion/",
+        "http://www.lanacion.com.py/pais/2026/12/24/el-rio-paraguay-iguala-en-asuncion-el-record-historico-de-1983-al-alcanzar-los-901-metros/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Inundaciones afectan a 4,3 millones de vacunos",
+      "resumen": "Las crecidas impactan en el ganado y provocaron la suspensión de actividades en dos frigoríficos. El Poder Ejecutivo analiza mecanismos de contingencia laboral ante el paro productivo.",
+      "medios": [
+        "La Nación",
+        "ABC Color"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/24/inundaciones-afectan-a-43-millones-de-cabezas-de-ganado-y-suspenden-operaciones-en-2-industrias/",
+        "https://www.abc.com.py/economia/2026/12/24/inundaciones-golpean-a-industrias-gobierno-evalua-medidas-ante-suspensiones-laborales/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Reino Unido enviará ayuda financiera y equipos",
+      "resumen": "El Gobierno británico oficializó la asignación de fondos de asistencia humanitaria e insumos de salvamento para colaborar con los damnificados por las inundaciones en el país.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/politica/2026/12/24/inundaciones-reino-unido-anuncia-donacion-de-fondos-y-equipos-a-paraguay/",
+        "http://www.lanacion.com.py/politica/2026/12/24/reino-unido-anuncia-apoyo-financiero-y-prepara-donacion-de-equipos-de-rescate-para-paraguay/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Paraguay roza 100.000 toneladas de chía exportadas",
+      "resumen": "El país provee alrededor del 70 % de la chía consumida globalmente. La producción nacional se aproxima al hito de 100.000 toneladas comercializadas en el mercado exterior.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/24/paraguay-consolida-su-liderazgo-mundial-en-chia-y-se-acerca-a-las-100000-toneladas-exportadas/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Santiago Arzamendia se sumará a Libertad",
+      "resumen": "El futbolista concretará su incorporación al club gumarelo tras el acuerdo para la firma de su contrato, prevista para el próximo lunes.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/futbol/libertad/2026/12/24/santiago-arzamendia-firmara-contrato-este-lunes-con-libertad/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Chapas diplomáticas de color negro ya no son válidas",
+      "resumen": "Las placas de la antigua serie quedaron fuera de vigencia y debieron ser reemplazadas por la nueva matrícula con estándar regional y detalles dorados, según la Policía Nacional.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/24/policia-recuerda-que-las-chapas-diplomaticas-de-color-negro-ya-no-tienen-validez/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Río Paraguay iguala su récord de 1983 con 9,01 metros",
+  "prompt_imagen": "A minimalistic editorial digital illustration showing a rising river submerging street signs and wooden poles near a city shoreline under overcast skies, using cool blue, gray, and earthy tones, no text, no real people, no logos.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Río Paraguay iguala su récord de 1983 con 9,01 metros\n🌾 Inundaciones afectan a 4,3 millones de vacunos\n🇵🇾 Reino Unido enviará ayuda financiera y equipos\n💰 Paraguay roza 100.000 toneladas de chía exportadas\n⚽ Santiago Arzamendia se sumará a Libertad\n🇵🇾 Chapas diplomáticas de color negro ya no son válidas\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #Noticias #RioParaguay #Inundaciones #EconomiaPY #DeportesPY #Actualidad #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "MUNDO",
+      "titulo": "Alud en Perú deja 64 muertos y 60 desaparecidos",
+      "resumen": "Las autoridades peruanas confirmaron el incremento de víctimas fatales en el sur del país tras el deslizamiento de tierra, mientras prosiguen las tareas de localización de desaparecidos.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/24/sube-a-64-la-cifra-de-muertos-por-el-gran-alud-en-el-sur-de-peru-y-siguen-60-desaparecidos/"
+      ],
+      "delicada": true
+    }
+  ]
+}
