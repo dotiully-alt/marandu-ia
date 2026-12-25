@@ -1,0 +1,114 @@
+{
+  "noticias": [
+    {
+      "categoria": "CAMPO",
+      "titulo": "Buscan potenciar la exportación de carne paraguaya",
+      "resumen": "Productores ganaderos plantean articular una estrategia comercial conjunta para impulsar la promoción en el exterior y aprovechar la apertura de nuevos mercados de exportación.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/25/carne-paraguaya-busca-ampliar-su-presencia-con-una-estrategia-comercial-conjunta/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Turismo de reuniones proyecta un repunte en 2026",
+      "resumen": "La Secretaría Nacional de Turismo proyecta un incremento superior al 40 % en este rubro impulsado por grandes eventos deportivos internacionales con impacto en hotelería y gastronomía.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/25/turismo-de-reuniones-cerraria-el-2026-con-un-crecimiento-superior-al-40-por-grandes-eventos/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Intensa tormenta paraliza vuelos y servicios en EE. UU.",
+      "resumen": "Un fuerte temporal invernal durante los festejos navideños provocó la cancelación de numerosos vuelos y cortes de energía eléctrica en diversas regiones de Estados Unidos.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/25/vuelos-cancelados-y-cortes-de-luz-en-estados-unidos-por-una-potente-tormenta-en-navidad/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Wembanyama brilla en el triunfo navideño de los Spurs",
+      "resumen": "El jugador francés encestó 41 puntos para liderar la victoria del equipo de San Antonio por 93 a 91 ante los Knicks de Nueva York en la jornada festiva de la NBA.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/basquetbol/2026/12/25/93-91-wembanyama-mete-41-en-el-triunfo-navideno-de-los-spurs-en-nueva-york/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Buscan potenciar la exportación de carne paraguaya",
+  "prompt_imagen": "Editorial vector illustration of a rising river flooding a city street near landmark buildings under stormy rain clouds, minimalist modern flat art style with blue and orange tones, dramatic atmospheric lighting, no text, no real people, no logos.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🌾 Buscan potenciar la exportación de carne paraguaya\n💰 Turismo de reuniones proyecta un repunte en 2026\n🌎 Intensa tormenta paraliza vuelos y servicios en EE. UU.\n⚽ Wembanyama brilla en el triunfo navideño de los Spurs\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #RioParaguay #EconomiaPY #SanBernardino #DeportesPY #Actualidad #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Río Paraguay marca nivel récord y suma 28 fallecidos",
+      "resumen": "La crecida alcanza los 9,03 metros en Asunción a causa del fenómeno El Niño. El temporal deja 28 fallecidos en todo el país y dificulta el acceso de camiones recolectores al vertedero de Cateura.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/25/el-rio-paraguay-marca-nuevo-record-y-sube-en-asuncion-a-903-metros-en-medio-de-el-nino/",
+        "https://www.abc.com.py/internacionales/2026/12/25/se-elevan-a-28-los-fallecidos-por-causa-del-fenomeno-el-nino-en-paraguay/",
+        "http://www.lanacion.com.py/pais/2026/12/25/inundaciones-ips-ubico-a-43-familias-en-predio-de-exuniversidad-privada/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Senabico alquila mansión incautada en San Bernardino",
+      "resumen": "La entidad estatal habilitó la oferta para arrendar la propiedad del expresidente Santiago Peña ubicada en Ciervo Cuá. El monto fijado se sitúa en unos 5.700 dólares mensuales.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/25/habilitan-ofertas-para-alquilar-mansion-de-pena-cuanto-cuesta-y-hasta-cuando-se-puede-pujar/",
+        "http://www.lanacion.com.py/politica/2026/12/25/senabico-pone-en-alquiler-la-lujosa-mansion-de-pena-por-usd-5700-al-mes/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Yacaré ataca a guardia en el Botánico de Asunción",
+      "resumen": "Un trabajador encargado de la custodia del Jardín Botánico y Zoológico municipal resultó lesionado tras sufrir el ataque de un reptil en el predio. El hecho reabrió reclamos por falta de infraestructura.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/25/jardin-botanico-ataque-de-yacare-reabre-debate-por-falta-de-infraestructura/",
+        "http://www.lanacion.com.py/pais/2026/12/25/guardia-del-zoologico-municipal-de-asuncion-fue-atacado-por-un-yacare/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Accidente fatal sobre la ruta PY02 en Capiatá",
+      "resumen": "Un joven de 18 años perdió la vida y otro terminó gravemente herido luego de un fuerte impacto vehicular registrado en la mañana de Navidad sobre la arteria nacional.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/policiales/2026/12/25/capiata-un-joven-murio-y-otro-resulto-con-graves-heridas-en-un-accidente-sobre-la-ruta-py02/",
+        "http://www.lanacion.com.py/pais/2026/12/25/capiata-joven-de-18-anos-murio-en-violento-accidente-y-otro-sufrio-graves-lesiones/"
+      ],
+      "delicada": true
+    }
+  ]
+}
