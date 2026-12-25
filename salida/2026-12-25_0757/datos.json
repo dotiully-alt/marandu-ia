@@ -1,0 +1,106 @@
+{
+  "noticias": [
+    {
+      "categoria": "CAMPO",
+      "titulo": "El Niño impacta en la producción cárnica y logística",
+      "resumen": "Las intensas lluvias complican el traslado de ganado en un periodo clave para la industria cárnica. Especialistas prevén que El Niño alcanzará su pico máximo de intensidad durante enero.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/25/industria-carnica-enfrenta-un-cierre-de-ano-desafiante-por-el-fenomeno-el-nino/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Recaudación tributaria de 2026 supera la de 2025",
+      "resumen": "Paraguay sobrepasó los niveles de recaudación de impuestos registrados en 2025. El repunte financiero resulta relevante frente a los gastos provocados por la catástrofe climática.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/25/antes-de-cerrar-2026-se-supero-recaudacion-tributaria-de-2025/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Olimpia confirma que su estadio estará listo en 2030",
+      "resumen": "El presidente de Olimpia, Rodrigo Nogués, aseguró que los trabajos en la cancha finalizarán a tiempo para los compromisos del Mundial 2030 y que las obras continuarán en el recinto.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/futboledicion-impresa/2026/12/25/nogues-garantiza-que-estadio-estara-en-2030/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "El papa Francisco dio su mensaje en misa de Navidad",
+      "resumen": "En la celebración navideña, el pontífice señaló que la causa de los conflictos bélicos es el desprecio hacia la dignidad humana y la falta de respeto entre las naciones.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/25/el-papa-dice-en-misa-de-navidad-que-la-raiz-de-las-guerras-es-el-desprecio-de-la-persona/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "El Niño impacta en la producción cárnica y logística",
+  "prompt_imagen": "A stylized conceptual editorial illustration depicting a map of Paraguay partially covered by rising river waters and storm clouds, rendered in dramatic lighting with clean modern artistic lines.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🌾 El Niño impacta en la producción cárnica y logística\n💰 Recaudación tributaria de 2026 supera la de 2025\n⚽ Olimpia confirma que su estadio estará listo en 2030\n🌎 El papa Francisco dio su mensaje en misa de Navidad\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #InundacionesPy #EconomiaPy #DeportesPy #Olimpia #ElNino #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Declaran catástrofe climática por inundaciones",
+      "resumen": "El Poder Ejecutivo decretó la catástrofe climática ante severas crecidas. Las Fuerzas Militares auxilian a zonas como Concepción y Alberdi, mientras Cancillería coordina asistencia internacional.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/editorial/2026/12/25/la-declaracion-de-catastrofe-climatica-es-para-trabajar-mejor-contra-la-adversidad/",
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/25/cancilleria-coordina-mas-ayuda-internacional-ante-las-crecidas/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Reportan víctimas tras violaciones de tregua en Ucrania",
+      "resumen": "Durante la primera jornada de cese al fuego se confirmaron dos muertos en Ucrania. Por su parte, el Ministerio de Defensa ruso acusó a Kiev de cometer más de 3.500 violaciones a la tregua.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/25/al-menos-dos-muertos-y-10-heridos-en-ucrania-durante-la-primera-jornada-de-tregua/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "La ANR ajusta detalles para sus internas de 2027",
+      "resumen": "El Partido Colorado se prepara para definir su cronograma electoral de cara a las elecciones internas de 2027, una vez que reciba la notificación oficial del Tribunal Electoral.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/25/la-anr-se-alista-para-realizar-las-internas-en-2027/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Washington y Pekín cruzan advertencias sobre Cuba",
+      "resumen": "Donald Trump señaló que vigilará la situación de Cuba para evitar su armamento. A su vez, China exigió a la Casa Blanca cesar con lo que considera amenazas militares hacia la isla.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/24/trump-veremos-que-pasa-con-cuba-no-queremos-que-tengan-armas/"
+      ],
+      "delicada": true
+    }
+  ]
+}
