@@ -1,0 +1,107 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Crecidas obligan a evacuar zonas y habilitar albergues",
+      "resumen": "El avance del agua genera emergencias en Alberdi, Puerto Antequera e Itá Enramada. Ante la falta de espacio, las Fuerzas Armadas habilitaron sus unidades militares para asistir a las familias afectadas.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/clima/2026/12/25/alberdi-en-maxima-alerta-temen-que-el-rio-paraguay-desborde-el-muro-construido-tras-la-tragedia-de-1983/",
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/26/crecidas-militares-abren-todos-sus-predios-como-albergues-temporales/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Inversiones con incentivos fiscales logran récord histórico",
+      "resumen": "Paraguay autorizó 207 proyectos bajo régimen de incentivos fiscales durante el año. Las inversiones aprobadas prevén la creación de 5.881 puestos de trabajo directos en diversos sectores del país.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/26/inversiones-bajo-incentivos-fiscales-con-record-historico/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Inundaciones afectan a 4,3 millones de cabezas de ganado",
+      "resumen": "Las severas condiciones climáticas complican al sector pecuario nacional y obligaron al cierre temporal de dos plantas frigoríficas debido a problemas logísticos y de acceso en zonas de pastoreo.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/26/inundaciones-afectan-a-43-millones-de-cabezas-de-ganado-en-el-pais/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Licitan obras para construir un nuevo estadio en Luque",
+      "resumen": "Se puso en marcha el proceso de licitación para la edificación de un recinto deportivo con capacidad para 60.000 espectadores, a ubicarse en el predio del antiguo estadio del club General Díaz.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/futboledicion-impresa/2026/12/26/licitan-construccion-de-estadio-en-luque/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Encarnación alcanza 90% de reservas para el fin de año",
+      "resumen": "El sector hotelero de la capital de Itapúa reporta una ocupación casi plena para los festejos de Año Nuevo. Confirman que la zona costera no presenta afectaciones por la crecida de las aguas.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/26/encarnacion-hoteles-con-90-de-reservas-para-ano-nuevo/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Crecidas obligan a evacuar zonas y habilitar albergues",
+  "prompt_imagen": "Minimalist editorial vector illustration showing a river overflowing near small houses and emergency military shelter tents, soft warm color palette, flat design, no text, no real people, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Crecidas obligan a evacuar zonas y habilitar albergues\n💰 Inversiones con incentivos fiscales logran récord histórico\n🌾 Inundaciones afectan a 4,3 millones de cabezas de ganado\n⚽ Licitan obras para construir un nuevo estadio en Luque\n💰 Encarnación alcanza 90% de reservas para el fin de año\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Alberdi #Encarnacion #Luque #Itaipu #EconomiaPy #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Relevo en cancillería de Brasil impacta agenda de Itaipú",
+      "resumen": "La llegada de Fernando Faleiro como nuevo canciller de Brasil el 5 de enero abre proyecciones sobre el rumbo de las negociaciones por el Anexo C del tratado de Itaipú entre ambos países.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/26/relevo-en-cabeza-de-itamaraty-abre-expectativas-sobre-itaipu/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Rusia reanuda ataques en Kiev tras finalizar la tregua",
+      "resumen": "Tras concluir la tregua navideña, ataques con misiles y drones afectaron la capital ucraniana, dejando al menos un fallecido y 13 heridos, según denunciaron las autoridades locales.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/26/un-muerto-y-trece-heridos-en-kiev-en-ataque-ruso-tras-terminar-la-tregua-de-navidad/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Detienen a cinco personas por un homicidio en Luque",
+      "resumen": "La Policía Nacional aprehendió a cinco personas presuntamente vinculadas a un asesinato ocurrido en la ciudad de Luque. Los investigadores apuntan como principal hipótesis a un trasfondo pasional.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/policiales/2026/12/26/homicidio-en-luque-detienen-a-cinco-sospechosos-y-apuntan-a-un-conflicto-pasional/"
+      ],
+      "delicada": true
+    }
+  ]
+}
