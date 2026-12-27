@@ -1,0 +1,107 @@
+{
+  "noticias": [
+    {
+      "categoria": "CAMPO",
+      "titulo": "Exportación de carne roza los USD 2.000 millones",
+      "resumen": "Pese a registrar una menor cantidad de cabezas de ganado, el sector cárnico cierra el año con ingresos cercanos a los 2.000 millones de dólares, impulsado por mejores precios internacionales.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/negocios/abc-campo/2026/12/26/menos-vacas-y-mejor-precio-la-carne-cierra-2026-rozando-los-us-2000-millones/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Industria de maquila logra récords de exportación en 2026",
+      "resumen": "Las exportaciones registradas bajo el régimen de maquila alcanzaron los 1.430 millones de dólares a noviembre, representando un incremento interanual del 23% en proyectos e inversiones.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/27/industria-cerro-un-ano-record-en-proyectos-de-inversion-y-maquila/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Paraguay sumará 1.400 MVA a su red eléctrica nacional",
+      "resumen": "El plan de infraestructura busca incorporar 1.400 MVA de capacidad de transformación al sistema eléctrico del país y reducir cerca de 35 MW en pérdidas de transmisión.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/27/paraguay-ampliara-su-capacidad-de-transmision/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Diego Gómez destaca en goleada del Brighton en Premier",
+      "resumen": "El futbolista paraguayo Diego Gómez fue titular y completó una destacada actuación en la victoria de visitante del Brighton, que se afirma en la tercera posición de la liga inglesa.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/futboledicion-impresa/2026/12/27/brighton-golea-de-visitante/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Exportación de carne roza los USD 2.000 millones",
+  "prompt_imagen": "Editorial vector illustration showing a rising river flooding houses and roads under heavy rain, minimalist flat design style with bold blue and dark grey tones, clean graphic aesthetics, no text, no real people, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🌾 Exportación de carne roza los USD 2.000 millones\n💰 Industria de maquila logra récords de exportación en 2026\n🇵🇾 Paraguay sumará 1.400 MVA a su red eléctrica nacional\n⚽ Diego Gómez destaca en goleada del Brighton en Premier\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Ueno #ClimaPY #InundacionesPY #DiegoGomez #Maquila #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Crecida del río Paraguay provoca evacuaciones masivas",
+      "resumen": "El río Paraguay llegó a los 9,11 metros en Asunción. Ante la emergencia, Alberdi inició la evacuación de dos mil familias hacia Villeta, mientras pronostican que los cauces se mantendrán elevados hasta mediados de año.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/27/alberdi-inicio-evacuacion-de-2-mil-familias-ante-avance-de-las-aguas/",
+        "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/27/rio-paraguay-mantiene-ascenso-y-llega-a-911-metros-en-asuncion/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Caso Ueno: déficit podría superar los USD 2.500 millones",
+      "resumen": "Un análisis señala que el deterioro en la cartera del banco Ueno sería mayor a las estimaciones iniciales del BCP. El déficit proyectado supera los 2.500 millones de dólares.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/27/caso-ueno-deterioro-de-cartera-podria-ser-mayor-a-lo-estimado-por-el-bcp-y-el-deficit-podria-superar-los-us-2500-millones/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Registran un robo de auto por día en el Área Central",
+      "resumen": "Datos oficiales obtenidos por acceso a la información revelan que en Asunción y el departamento Central se reporta en promedio un hurto de vehículo por día, alertando a las autoridades locales.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/27/en-el-ama-se-roba-un-vehiculo-por-dia-segun-los-datos-oficiales/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Nuevos ataques rusos en Ucrania provocan muertes y apagones",
+      "resumen": "Ataques con misiles y drones lanzados por Rusia causaron al menos cuatro fallecidos, una docena de heridos y cortes de energía en la ciudad ucraniana de Krivi Rig.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/27/al-menos-cuatro-muertos-y-doce-heridos-en-ataque-nocturno-de-rusia-contra-ucrania/",
+        "https://www.abc.com.py/internacionales/2026/12/27/parte-de-la-ciudad-ucraniana-de-krivi-rig-sin-electricidad-tras-varios-ataques-rusos/"
+      ],
+      "delicada": true
+    }
+  ]
+}
