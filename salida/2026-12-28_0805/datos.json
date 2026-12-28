@@ -1,0 +1,111 @@
+{
+  "noticias": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Inundaciones encarecen fletes y frenan comercio",
+      "resumen": "Las crecidas fluviales provocaron un incremento de hasta el 20% en el costo del transporte de cargas. Exportadores e importadores reportan graves complicaciones logísticas y dificultades de acceso a depósitos de acopio.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/28/inundaciones-encarecen-hasta-20-los-fletes-y-complican-el-ingreso-de-importaciones/",
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/28/capex-inundaciones-encarecen-y-complican-las-exportaciones/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "ANDE invertirá USD 319 millones en el norte",
+      "resumen": "La empresa estatal de energía eléctrica ejecutará obras de infraestructura en la región norte del país tras la aprobación de un crédito internacional de USD 263 millones otorgado por el banco CAF.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/28/la-ande-invertira-usd-319-millones-en-el-norte/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Paraguay gestiona venta de lengua bovina a Japón",
+      "resumen": "El Senacsa confirmó que se encuentra en la tercera etapa del proceso para habilitar los envíos de lengua de carne vacuna al mercado japonés, buscando expandir las exportaciones ganaderas del país.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/28/avanzan-las-gestiones-para-enviar-lengua-bovina-a-japon/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Mipymes reportan caída de hasta 50% en ventas",
+      "resumen": "El sector de pequeñas y medianas empresas registró pérdidas significativas al cierre de año. Factores como la crisis del sector financiero, los temporales y las inundaciones mermaron la actividad comercial.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/28/las-mipymes-reportan-caidas-de-hasta-50-en-las-ventas/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "70 mil familias reciben agua de mala calidad",
+      "resumen": "Un informe de la Erssan reveló que miles de usuarios se ven perjudicados por el mal servicio prestado por empresas aguateras privadas debido a una falta de balance entre las inversiones y la tarifa cobrada.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/28/segun-erssan-70-mil-familias-sufren-deficiencias-de-aguateras-privadas/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Hito de Beau Greaves en el Mundial de Dardos",
+      "resumen": "La deportista británica se convirtió en la primera mujer en lograr la clasificación a los octavos de final en el Campeonato Mundial de dardos, marcando un hito sin precedentes en la disciplina a nivel internacional.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/polideportivo/2026/12/28/hito-de-beau-greaves-primera-mujer-en-llegar-a-octavos-en-el-mundial-de-dardos/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Inundaciones encarecen fletes y frenan comercio",
+  "prompt_imagen": "Editorial vector illustration showing a surging, overflowing river near flooded shores on one side, and a dramatic global map silhouette with subtle smoke on the other, paper cutout style, vibrant blue and warm amber tones, clean composition, no text, no real people, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n💰 Inundaciones encarecen fletes y frenan comercio\n💰 ANDE invertirá USD 319 millones en el norte\n🌾 Paraguay gestiona venta de lengua bovina a Japón\n💰 Mipymes reportan caída de hasta 50% en ventas\n🇵🇾 70 mil familias reciben agua de mala calidad\n⚽ Hito de Beau Greaves en el Mundial de Dardos\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#MaranduIA #NoticiasParaguay #Paraguay #Actualidad #EconomiaPy #RioParaguay #Internacionales #Deportes",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Río Paraguay marca récord y Argentina ayuda",
+      "resumen": "El nivel del río Paraguay continúa en ascenso en varios puntos del país, amenazando muros de contención. Ante la catástrofe, Argentina autorizó el ingreso de buques para colaborar en la evacuación de familias.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/clima/2026/12/28/rio-paraguay-sigue-creciendo-y-rompiendo-records-historicos-este-lunes/",
+        "http://www.lanacion.com.py/politica/2026/12/28/ingreso-de-buques-paraguayos-argentina-reafirma-su-vocacion-humanitaria-afirma-quirno/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "EE.UU. ataca instalaciones militares en Cuba",
+      "resumen": "Fuerzas estadounidenses realizaron un ataque militar en La Habana aduciendo la destrucción de misiles. El gobierno cubano calificó la acción de agresión a su soberanía y la comunidad internacional sigue el hecho.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/28/cuba-tacha-de-atentado-inaceptable-ataque-de-eeuu-a-supuestas-instalaciones-militares/",
+        "http://www.lanacion.com.py/mundo/2026/12/28/ataque-de-ee-uu-contra-cuba-habria-buscado-destruir-el-programa-de-drones-y-misiles-de-la-isla/"
+      ],
+      "delicada": true
+    }
+  ]
+}
