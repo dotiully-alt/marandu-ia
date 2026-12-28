@@ -1,0 +1,110 @@
+{
+  "noticias": [
+    {
+      "categoria": "CAMPO",
+      "titulo": "Sector cárnico cierra el año con balance positivo",
+      "resumen": "La industria de la carne concluye el año con incremento en sus exportaciones, revalorización del ganado vacuno y la apertura de nuevos mercados de consumo para la producción local.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/28/complejo-carnico-cierra-el-2026-con-balance-positivo-y-mayor-oferta-exportadora/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Empresas viales exigen pago de US$ 300 millones",
+      "resumen": "La Cámara Paraguaya de la Construcción expresó su malestar ante el atraso en las deudas estatales y pidió al Gobierno saldar el compromiso pendiente antes de que finalice el año.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/28/capaco-reconoce-avances-del-mopc-pero-exige-al-gobierno-cumplir-con-el-pago-de-us-300-millones-antes-de-fin-de-ano/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Dani Vallejo al cuadro principal del ATP 250 Brisbane",
+      "resumen": "El tenista paraguayo logró su acceso directo al cuadro principal del torneo ATP 250 de Brisbane, sumando un logro importante para su carrera deportiva a nivel internacional.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/tenis/2026/12/28/vallejo-ingresa-directamente-al-cuadro-principal-del-atp-250-de-brisbane/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Sector cárnico cierra el año con balance positivo",
+  "prompt_imagen": "An editorial vector illustration depicting a rising river submerging port containers with a subtle map outline of Paraguay in the background, flat graphic style, minimalist blue and orange palette, no text, no real people, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🌾 Sector cárnico cierra el año con balance positivo\n💰 Empresas viales exigen pago de US$ 300 millones\n⚽ Dani Vallejo al cuadro principal del ATP 250 Brisbane\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #MaranduIA #Actualidad #EconomiaPy #Alberdi #DeportesPy #Internacionales",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Crecida del río Paraguay obliga a evacuar zonas golpeadas",
+      "resumen": "La crecida del río Paraguay obligó a evacuar a familias de Alberdi hacia Villeta y Formosa. Además, varios puertos suspendieron operaciones y los fletes registraron subas de hasta un 20 % debido a problemas logísticos.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/clima/2026/12/28/crecida-del-rio-paraguay-continuaria-hasta-julio-del-2027/",
+        "http://www.lanacion.com.py/politica/2026/12/28/destacan-labor-militar-en-evacuacion-de-familias-de-alberdi/",
+        "http://www.lanacion.com.py/negocios/2026/12/28/annp-crecida-obliga-a-suspender-operaciones-en-importantes-puertos-del-pais/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Firme condena de 6 años a Ramón González Daher",
+      "resumen": "Quedó ratificada la pena de seis años de prisión para Ramón González Daher por el hurto de 471 cheques de un juzgado, tras agotarse las instancias judiciales de apelación.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/28/queda-firme-condena-de-ramon-gonzalez-daher-a-6-anos-de-carcel-por-robo-de-471-cheques/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Imputan a expresidente de Petropar por lavado de activos",
+      "resumen": "El juzgado admitió una nueva imputación contra Eddie Jara, ex titular de Petropar, por supuesto uso de documentos no auténticos y lavado de dinero. El exfuncionario tiene orden de detención pendiente.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/judiciales/2026/12/28/admiten-nueva-imputacion-por-lavado-de-activos-y-otros-contra-expresidente-de-petropar/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Tensión internacional tras ataques de EE.UU. a Cuba",
+      "resumen": "Las acciones militares de Estados Unidos sobre Cuba desencadenaron pronunciamientos de la ONU y gobiernos regionales. Cancillería paraguaya señaló que sigue el caso esperando una transición ordenada.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/28/consejo-de-seguridad-de-onu-celebrara-este-martes-una-sesion-sobre-ataques-de-eeuu-a-cuba/",
+        "http://www.lanacion.com.py/politica/2026/12/28/paraguay-sigue-con-atencion-la-situacion-en-cuba-y-espera-una-transicion-ordenada/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Ordenan a colegio matricular a alumno con TDAH",
+      "resumen": "Una jueza de Asunción ordenó a una institución educativa privada admitir nuevamente a un adolescente diagnosticado con déficit de atención e hiperactividad, garantizando su derecho a estudiar.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/judiciales/2026/12/28/ordenan-a-colegio-privado-renovar-la-matricula-de-un-estudiante-con-tdah/"
+      ],
+      "delicada": true
+    }
+  ]
+}
