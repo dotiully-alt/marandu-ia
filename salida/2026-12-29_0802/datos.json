@@ -1,0 +1,116 @@
+{
+  "noticias": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Récord en inversiones industriales y envíos de maquila",
+      "resumen": "Las exportaciones bajo el régimen de maquila totalizaron USD 1.430 millones, marcando una cifra histórica para el sector industrial del país.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "https://www.lanacion.com.py/negocios_edicion_impresa/2026/12/29/paraguay-batio-record-de-inversiones-industriales-y-envios-de-maquila/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Protegen subestación Puerto Botánico para evitar cortes",
+      "resumen": "La ANDE, con respaldo de las Fuerzas Armadas, ejecuta medidas preventivas en la subestación del Puerto Botánico para asegurar el suministro de energía y agua potable.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "https://www.lanacion.com.py/politica/2026/12/29/gobierno-despliega-operativo-para-proteger-la-subestacion-puerto-botanico-y-evitar-cortes-de-agua/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Calor extremo y lluvias persistentes en gran parte del país",
+      "resumen": "Meteorología pronostica un ambiente muy caluroso con temperaturas máximas que oscilarán entre 31 y 38 °C, acompañado de lluvias y tormentas inestables.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/este/2026/12/29/pronostican-jornadas-calurosas-e-inestables-en-ciudad-del-este-con-lluvias-y-tormentas-hasta-ano-nuevo/",
+        "http://www.lanacion.com.py/pais/2026/12/29/meteorologia-preve-calor-y-lluvias-para-hoy/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Choque y hundimiento de barcaza cerca del puente Remanso",
+      "resumen": "Una embarcación colisionó contra las defensas del puente Remanso y terminó hundiéndose. Afortunadamente, el hecho no dejó personas heridas.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "https://www.lanacion.com.py/pais_edicion_impresa/2026/12/29/choque-y-hundimiento-de-barcaza-no-dejo-heridos/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Movimientos en el mercado de pases del fútbol paraguayo",
+      "resumen": "Los clubes locales ajustan sus planteles de cara a la próxima temporada, entre incorporaciones y despedidas de referentes en medio de reestructuraciones económicas.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "https://www.lanacion.com.py/futboledicion-impresa/2026/12/29/millones-para-levantar-inhibiciones/",
+        "https://www.lanacion.com.py/futboledicion-impresa/2026/12/29/guarani-despidio-a-si-historico-goleador/",
+        "https://www.lanacion.com.py/futboledicion-impresa/2026/12/29/brahian-ferreira-ya-se-acoplo/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Récord en inversiones industriales y envíos de maquila",
+  "prompt_imagen": "Editorial illustration representing severe floods and economic resilience in Paraguay, rivers rising near urban areas, industrial growth, minimalist and modern style, no text, no real people, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n💰 Récord en inversiones industriales y envíos de maquila\n🇵🇾 Protegen subestación Puerto Botánico para evitar cortes\n🇵🇾 Calor extremo y lluvias persistentes en gran parte del país\n🇵🇾 Choque y hundimiento de barcaza cerca del puente Remanso\n⚽ Movimientos en el mercado de pases del fútbol paraguayo\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#MaranduIA #Paraguay #Noticias #Actualidad #Inundaciones #Economia #Mundo #Deportes",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Inundaciones dejan más de 50.000 familias afectadas",
+      "resumen": "La emergencia por crecidas golpea a más de 50.000 familias y deja 31 fallecidos. Hay operativos de evacuación en Alberdi, Concepción y Asunción, con despliegue de militares.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/29/inundaciones-alberdi-sigue-en-peligro-de-quedar-aislada-y-evacuacion-continua/",
+        "https://www.lanacion.com.py/politica/2026/12/29/emergencia-por-inundaciones-golpea-a-50534-familias-y-suma-31-muertes/",
+        "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/28/alliana-advierte-escenario-dificil-con-casi-50-mil-familias-afectadas/",
+        "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/29/mas-de-2000-militares-despliegan-operativo-ante-las-inundaciones/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Ataque de Estados Unidos a Cuba genera rechazo global",
+      "resumen": "Diversos países y organismos internacionales condenaron la ofensiva militar sorpresa de EE. UU. en territorio cubano, mientras Washington advierte que seguirá adelante.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/29/paises-africanos-rechazan-ataque-de-eeuu-en-cuba-y-piden-respeto-al-derecho-internacional/",
+        "https://www.abc.com.py/internacionales/2026/12/29/el-canciller-chino-condena-el-uso-de-la-fuerza-contra-cuba-por-parte-de-eeuu/",
+        "https://www.lanacion.com.py/mundo_edicion_impresa/2026/12/29/tras-ataque-a-cuba-trump-advierte-que-esta-listo-para-ir-hasta-el-final/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Trágico accidente de tráfico en Nigeria deja decenas de muertos",
+      "resumen": "Un siniestro vial en territorio nigeriano dejó al menos 41 personas fallecidas y más de 70 heridos de gravedad.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/29/al-menos-41-muertos-y-mas-de-70-heridos-en-un-accidente-de-trafico-en-nigeria/"
+      ],
+      "delicada": true
+    }
+  ]
+}
