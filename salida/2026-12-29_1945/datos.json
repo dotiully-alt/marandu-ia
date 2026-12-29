@@ -1,0 +1,111 @@
+{
+  "noticias": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Río Paraguay alcanza los 9,30 metros y acelera evacuaciones",
+      "resumen": "El cauce hídrico marcó un nuevo récord histórico en Asunción. Las aguas sobrepasaron contenciones en varias ciudades, obligando a reubicar familias y desplegar planes de emergencia en servicios básicos.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/clima/2026/12/29/rio-paraguay-marca-nuevo-record-historico-y-ahora-mide-930-metros-en-asuncion/",
+        "http://www.lanacion.com.py/pais/2026/12/29/el-rio-paraguay-suma-otro-centimetro-y-llega-a-los-930-metros/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Facturación no elimina aguinaldo si hay dependencia laboral",
+      "resumen": "El Ministerio de Trabajo aclaró que expedir facturas no convierte automáticamente al trabajador en independiente si cumple horarios y órdenes directas. En esos casos, rigen los beneficios por subordinación.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/29/el-mtess-recuerda-que-la-subordinacion-laboral-garantiza-el-aguinaldo/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Feria agrícola ofrece productos frescos para fin de año",
+      "resumen": "Productores locales comercializan hortalizas y alimentos a precios accesibles en la Plaza de la Democracia. La iniciativa busca facilitar el acceso a la canasta familiar directo de las fincas de cultivo.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/ojo/2026/12/29/productores-ofrecen-sus-cosechas/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Dani Vallejo inicia el circuito 2027 en Brisbane",
+      "resumen": "El tenista nacional arranca su participación en la nueva temporada profesional ingresando al cuadro principal en Australia, marcando el inicio de la agenda deportiva internacional del año.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/tenis/2026/12/29/el-tenis-mundial-levanta-el-telon-de-2027-con-vallejo-en-brisbane/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Agilizan el cruce de cargas entre Encarnación y Posadas",
+      "resumen": "Autoridades de Paraguay y Argentina pactaron medidas para agilizar el transporte de cargas en la frontera. La decisión responde al aumento de tránsito derivado de las complicaciones por la emergencia climática.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/politica/2026/12/29/inundaciones-acuerdan-agilizar-transito-de-cargas-en-encarnacionposadas/",
+        "http://www.lanacion.com.py/politica/2026/12/29/acuerdan-medidas-para-agilizar-el-transito-de-cargas-en-el-cruce-encarnacion-posadas/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Río Paraguay alcanza los 9,30 metros y acelera evacuaciones",
+  "prompt_imagen": "An editorial illustration depicting a swollen river overflowing city banks under dark dramatic clouds, with water measuring poles and silhouettes of flooded houses, stylized digital art style, vector graphics, no real people, no text, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🇵🇾 Río Paraguay alcanza los 9,30 metros y acelera evacuaciones\n💰 Facturación no elimina aguinaldo si hay dependencia laboral\n🌾 Feria agrícola ofrece productos frescos para fin de año\n⚽ Dani Vallejo inicia el circuito 2027 en Brisbane\n💰 Agilizan el cruce de cargas entre Encarnación y Posadas\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #RioParaguay #Inundaciones #EconomiaPY #TenisParaguayo #MaranduIA #Asuncion",
+  "apartadas": [
+    {
+      "categoria": "OTROS",
+      "titulo": "Falleció el cineasta y activista urbano Jerónimo Buman",
+      "resumen": "Se confirmó la muerte del realizador audiovisual paraguayo, destacado por sus trabajos de producción y por su constante impulso a la movilidad en bicicleta y el desarrollo de bicisendas en el país.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/espectaculos/cine-y-tv/2026/12/29/muere-jero-buman-conocido-realizador-audiovisual-e-impulsor-de-las-bicisendas/",
+        "http://www.lanacion.com.py/espectaculo/2026/12/29/hallan-sin-vida-a-realizador-audiovisual-jeronimo-buman-munoz/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Reclaman al BCP por denuncias sobre deudas en banco",
+      "resumen": "Usuarios reportan supuestos montos alterados en sus cuentas crediticias del Banco Ueno. Hasta el momento, la entidad reguladora del sistema financiero no emitió postura sobre las exigencias de intervención.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/29/caso-ueno-silencio-en-el-bcp-ante-reclamos-de-deudas-infladas/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Tensión internacional por acciones militares en Cuba",
+      "resumen": "El gobierno cubano destacó el rechazo en el Consejo de Seguridad de la ONU luego del ataque estadounidense a La Habana, mientras sectores políticos norteamericanos piden frenar escaladas de violencia.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/29/cuba-celebra-el-amplio-repudio-en-consejo-de-seguridad-a-ataque-de-eeuu-contra-la-habana/"
+      ],
+      "delicada": true
+    }
+  ]
+}
