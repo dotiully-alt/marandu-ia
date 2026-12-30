@@ -1,0 +1,110 @@
+{
+  "noticias": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "La inflación del 2026 cerró en 2,9% en el país",
+      "resumen": "El año culmina con un índice de precios del 2,9%. Los rubros de hortalizas y combustibles registraron los incrementos más severos dentro de la canasta familiar.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/negocios/2026/12/30/inflacion-del-2026-cierra-en-29-pero-con-hortalizas-y-combustibles-entre-los-mas-encarecidos-de-la-canasta/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Inicia la cosecha de soja con resultados dispares",
+      "resumen": "La recolección temprana de soja arrancó en diversas regiones productivas del país con niveles de rendimiento variables según la zona, informó la Unión de Gremios de la Producción.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/30/comenzo-la-cosecha-temprana-de-soja-con-rendimientos-dispares/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Exigirán mezcla del 8% de biodiésel en el gasoil",
+      "resumen": "El Ministerio de Industria y Comercio dispuso que desde enero de 2027 el Gasoil Tipo III deberá contener un mínimo del 8% de biodiésel para potenciar la industria nacional.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/30/biodiesel-tendra-una-mezcla-obligatoria-del-8-en-el-gasoil-desde-enero/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Musetti se corona campeón del Six Kings Slam",
+      "resumen": "El tenista italiano Lorenzo Musetti contuvo el intento de remontada de Novak Djokovic y conquistó el título del torneo Six Kings Slam.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/tenis/2026/12/30/musetti-aplaca-la-reaccion-de-djokovic-y-conquista-el-six-kings-slam/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "La inflación del 2026 cerró en 2,9% en el país",
+  "prompt_imagen": "A conceptual modern vector illustration representing Paraguayan economy and agriculture, featuring a stylized financial chart combined with soybean leaves and architectural elements, vibrant editorial style, no real people, no text, no logos.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n💰 La inflación del 2026 cerró en 2,9% en el país\n🌾 Inicia la cosecha de soja con resultados dispares\n💰 Exigirán mezcla del 8% de biodiésel en el gasoil\n⚽ Musetti se corona campeón del Six Kings Slam\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #MaranduIA #EconomiaPy #CampoPy #MUVH #ActualidadPy #NoticiasDelDia",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Natalicio Chase asumirá la titularidad del MUVH",
+      "resumen": "El senador oficialista asumirá como ministro de Urbanismo, Vivienda y Hábitat en reemplazo de Víctor Hugo Villasboa, según confirmaron las autoridades del Poder Ejecutivo.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/politica/2026/12/30/alliana-nombra-al-senador-expenista-natalicio-chase-como-ministro-de-urbanismo-vivienda-y-habitat/",
+        "http://www.lanacion.com.py/politica/2026/12/30/natalicio-chase-asumira-al-frente-del-muvh-en-reemplazo-de-villasboa/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Refuerzan asistencia por inundaciones en el sur",
+      "resumen": "El Gobierno y las Fuerzas Armadas enviaron asistencia a zonas anegadas como Villa Oliva y Alberdi. Además, iniciativas solidarias recolectaron 140 toneladas de víveres.",
+      "medios": [
+        "La Nación",
+        "ABC Color"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica/2026/12/30/gobierno-refuerza-asistencia-a-familias-damnificadas-por-inundaciones-en-villa-oliva/",
+        "https://www.abc.com.py/nacionales/2026/12/30/ministerio-de-la-ninez-pedira-orden-judicial-para-evacuar-a-familias-con-ninos-en-alberdi/",
+        "http://www.lanacion.com.py/pais/2026/12/30/diocesis-cde-colecta-solidaria-logro-140-toneladas-de-alimentos-para-tres-regiones-del-pais/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Detienen a político por supuesta estafa millonaria",
+      "resumen": "Un dirigente político colorado conocido como Confiable fue aprehendido tras ser denunciado por un presunto fraude que supera los 4.800 millones de guaraníes.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/este/2026/12/30/cae-politico-colorado-confiable-por-presunta-estafa-de-g-4802-millones/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Brasil mantiene la condena firme contra Bolsonaro",
+      "resumen": "Un magistrado del Tribunal Supremo de Brasil rechazó la solicitud para disminuir la pena de 27 años de prisión dictada contra el expresidente Jair Bolsonaro.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/mundo/2026/12/30/corte-suprema-brasilena-niega-reduccion-de-pena-a-bolsonaro-por-golpismo/"
+      ],
+      "delicada": true
+    }
+  ]
+}
