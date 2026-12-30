@@ -1,0 +1,114 @@
+{
+  "noticias": [
+    {
+      "categoria": "CAMPO",
+      "titulo": "Soja paraguaya ante las exigencias ambientales de la UE",
+      "resumen": "Con la entrada en vigor del Reglamento 1115 de la Unión Europea, el sector agrícola evalúa si el país cuenta con la preparación necesaria para cumplir las nuevas normativas de exportación.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/30/reglamento-1115-entra-en-vigor-esta-preparada-la-soja-paraguaya-para-las-exigencias-de-la-ue/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Suba considerable en el costo de la arena lavada",
+      "resumen": "El precio del metro cúbico de arena lavada ascendió de G. 150.000 a G. 350.000. El incremento coincide con la operatividad reducida a solo dos areneras en las zonas de Mariano Roque Alonso y San Antonio.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/30/precio-de-arena-lavada-pasa-de-g-150000-a-g-350000/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Alerta por tormentas severas y calor en todo el país",
+      "resumen": "La Dirección de Meteorología prevé el avance de un frente de tormentas que comenzará en el sur del territorio nacional. Se esperan acumulados significativos de agua junto a elevadas temperaturas.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/30/mitad-de-semana-con-probables-lluvias-intensas-segun-meteorologia/",
+        "https://www.abc.com.py/clima/2026/12/30/clima-en-paraguay-calor-intenso-y-tormentas-en-el-penultimo-dia-del-ano/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Sitio web permitirá consultar detalles de deudas bancarias",
+      "resumen": "A raíz de reiterados reclamos de clientes en redes sociales sobre los saldos pendientes registrados en entidades financieras, habilitan una plataforma digital para verificar los datos exactos del pasivo.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/30/clientes-podran-saber-detalles-de-deudas-via-sitio-de-consultas/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Diego Gómez tuvo acción en la igualdad del Brighton",
+      "resumen": "El mediocampista paraguayo participó activamente en el empate del Brighton ante el Tottenham por la liga inglesa, donde dispuso de una ocasión clara que terminó siendo despejada por el arquero rival.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/futboledicion-impresa/2026/12/30/brighton-con-gomezempata-con-tottenham/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Soja paraguaya ante las exigencias ambientales de la UE",
+  "prompt_imagen": "An editorial illustration showing a rising river overflowing a city embankment under heavy dark rainfall, vector art style, clean lines, deep blue and red tones, flat design.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n🌾 Soja paraguaya ante las exigencias ambientales de la UE\n💰 Suba considerable en el costo de la arena lavada\n🇵🇾 Alerta por tormentas severas y calor en todo el país\n💰 Sitio web permitirá consultar detalles de deudas bancarias\n⚽ Diego Gómez tuvo acción en la igualdad del Brighton\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #VillaOliva #Alberdi #SojaParaguay #EconomiaParaguay #DiegoGomez #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Río Paraguay sobrepasa muros en Villa Oliva y Alberdi",
+      "resumen": "El agua superó el muro de contención en Villa Oliva y en Alberdi ordenaron evacuación. Mientras tanto, la altura del río alcanzó los 9,30 metros en el puerto de Asunción, poniendo en alerta a la capital.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/30/villa-oliva-bajo-agua-denuncian-total-abandono-del-gobierno/",
+        "https://www.abc.com.py/nacionales/2026/12/29/activan-alerta-roja-en-alberdi-y-ordenan-evacuacion-inmediata/",
+        "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/30/el-rio-rompe-la-barrera-y-el-agua-avanza-sobre-villa-oliva/",
+        "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/30/el-paraguay-llego-a-930-metros-en-asuncion-y-bajo-en-concepcion/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Tensiones por Cuba generan reacciones internacionales",
+      "resumen": "Tras la justificación defensiva de EE. UU. ante la ONU, el Gobierno paraguayo respaldó el plan norteamericano para la isla, mientras que la Iglesia y otras naciones instaron a evitar la violencia.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica/2026/12/30/paraguay-respalda-los-esfuerzos-de-ee-uu-para-que-cuba-recupere-su-libertad-y-democracia/",
+        "http://www.lanacion.com.py/mundo_edicion_impresa/2026/12/30/ee-uu-se-defiende-en-la-onu-el-ataque-a-cuba-fue-preventivo/",
+        "https://www.abc.com.py/internacionales/2026/12/30/el-papa-urge-a-ee-uu-y-a-cuba-a-establecer-un-dialogo-constructivo-y-evitar-la-violencia/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Incendio en buque atacado frente a Emiratos Árabes",
+      "resumen": "Una embarcación sufrió un incendio luego de recibir el impacto de un proyectil en aguas del Golfo Pérsico, en medio de la creciente inestabilidad y los conflictos bélicos de la región.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/30/un-buque-sufre-un-incendio-tras-ser-alcanzado-por-un-proyectil-frente-a-emiratos/"
+      ],
+      "delicada": true
+    }
+  ]
+}
