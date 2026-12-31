@@ -1,0 +1,109 @@
+{
+  "noticias": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Vence acuerdo de Itaipú sin postura de Brasil",
+      "resumen": "Este 31 de diciembre culmina el plazo fijado en el acuerdo tarifario del 2024 sobre la tarifa de Itaipú, sin que el gobierno brasileño haya brindado aún una respuesta oficial a la propuesta paraguaya.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/economia/2026/12/31/tarifa-de-itaipu-hoy-vence-el-plazo-del-acuerdo-de-2024-y-brasil-aun-no-responde-a-paraguay/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "El dólar cierra el año por encima de G. 6.000",
+      "resumen": "La divisa norteamericana concluye el ejercicio económico superando la barrera de los 6.000 guaraníes en el mercado local, tras registrar un repunte constante durante los últimos meses.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/31/el-dolar-cierra-el-ano-por-encima-de-los-g-6000-tras-repunte-en-los-ultimos-meses/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Inundaciones fuerzan traslado masivo de ganado",
+      "resumen": "El servicio veterinario oficial reporta un intenso movimiento de transporte de animales desde zonas anegadas hacia campos seguros, en medio de complicaciones logísticas provocadas por las lluvias.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/negocios/abc-campo/2026/12/31/inundaciones-senacsa-reporta-mas-traslados-de-ganado-pese-a-las-dificultades/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Petróleo se dispara por tensión internacional",
+      "resumen": "El precio del barril de crudo registró incrementos superiores al 5% en los mercados globales ante la posibilidad de un conflicto militar y ataques entre Estados Unidos e Irán.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/31/el-petroleo-de-texas-se-dispara-un-59-ante-posibles-ataques-de-ee-uu-a-iran/",
+        "https://www.abc.com.py/internacionales/2026/12/31/el-brent-sube-un-713-a-9033-dolares-ante-el-aumento-de-la-tension-entre-eeuu-e-iran/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Claudio Núñez firma con Sportivo Luqueño",
+      "resumen": "El delantero Claudio Núñez concretó su retorno al fútbol paraguayo al ser anunciado oficialmente como nuevo refuerzo del Sportivo Luqueño para disputar la temporada venidera.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/futbol/sportivo-luqueno/2026/12/31/claudio-nunez-vuelve-al-futbol-paraguayo-y-se-suma-a-sportivo-luqueno/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Ruta Luque-San Bernardino continúa habilitada",
+      "resumen": "Pese al notorio incremento en el nivel del agua en tramos aledaños, las autoridades confirman que el tránsito vehicular en el trayecto Luque-San Bernardino se mantiene operativo.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/31/ruta-luque-san-bernardino-sigue-habilitada-pese-al-aumento-del-agua/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Vence acuerdo de Itaipú sin postura de Brasil",
+  "prompt_imagen": "An editorial conceptual illustration showing rising river waters surrounding a town defense wall alongside a large hydroelectric dam in the background, split style, vector art, muted tones, no text, no real people, no logos.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n💰 Vence acuerdo de Itaipú sin postura de Brasil\n💰 El dólar cierra el año por encima de G. 6.000\n🌾 Inundaciones fuerzan traslado masivo de ganado\n🌎 Petróleo se dispara por tensión internacional\n⚽ Claudio Núñez firma con Sportivo Luqueño\n🇵🇾 Ruta Luque-San Bernardino continúa habilitada\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Alberdi #Itaipu #EconomiaPy #DeportesPy #Luqueño #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Alerta máxima en Alberdi por crecida de ríos",
+      "resumen": "Cierran media calzada de la ruta PY19 por riesgo de colapso y trasladan la atención hospitalaria a buques de la Armada. Las autoridades analizan acciones ante la falta de evacuación de familias.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2026/12/31/video-cierran-media-calzada-del-acceso-a-alberdi-por-riesgo-de-rotura/",
+        "http://www.lanacion.com.py/pais/2026/12/31/alberdi-en-alerta-roja-cierran-media-calzada-de-la-py19-por-riesgo-de-colapso-en-el-unico-acceso-terrestre/",
+        "http://www.lanacion.com.py/politica/2026/12/31/salud-traslada-servicios-del-hospital-de-alberdi-a-buques-de-la-armada-ante-la-crecida/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Buscan eliminar obligatoriedad del polígrafo",
+      "resumen": "Un proyecto presentado en el Senado plantea que las pruebas de polígrafo dejen de ser un factor determinante y obligatorio para decidir los ascensos dentro de la Policía Nacional.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/politica/2026/12/31/poligrafos-prohibidos-senadores-plantean-que-ya-no-sea-vinculante-en-ascensos-policiales/"
+      ],
+      "delicada": true
+    }
+  ]
+}
