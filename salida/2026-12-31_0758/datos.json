@@ -1,0 +1,110 @@
+{
+  "noticias": [
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Leandro Paredes es el nuevo Rey de América",
+      "resumen": "El mediocampista argentino superó en la votación al paraguayo Gustavo Gómez, quien quedó en segundo lugar en la tradicional distinción deportiva anual.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/futbol/internacional/2026/12/31/paredes-es-rey-de-america-y-gustavo-gomez-queda-segundo/",
+        "http://www.lanacion.com.py/futboledicion-impresa/2026/12/31/habra-corona-inedita-este-ano/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "La inflación en Paraguay cerró el 2026 en 2,9%",
+      "resumen": "El Banco Central del Paraguay informó que el Índice de Precios al Consumidor registró una variación mensual del 0,4% en diciembre, consolidando el resultado anual.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/31/la-inflacion-del-ano-cerro-en-29-segun-informe-del-bcp/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Río Paraguay alcanzó su récord histórico de altura",
+      "resumen": "El cauce fluvial llegó a los 9,33 metros en 2026, superando los registros de 1983. Las inundaciones generaron alerta en Alberdi y afectaron a 113 escuelas.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais_edicion_impresa/2026/12/31/2026-el-ano-en-que-el-rio-supero-su-record-historico/",
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/31/alerta-en-alberdi-si-el-muro-se-rompe-sera-una-catastrofe/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Refuerzan tareas de dragado en el río Paraná",
+      "resumen": "Ante las dificultades de navegación causadas por los efectos del fenómeno El Niño, intensifican los trabajos para mantener la operatividad de la hidrovía.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/31/refuerzan-dragado-en-el-rio-parana/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Copaco conectó más de mil escuelas con Starlink",
+      "resumen": "La compañía estatal completó la instalación de sistemas satelitales en zonas alejadas donde la infraestructura de conectividad tradicional presenta limitaciones.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2026/12/31/copaco-supero-mil-antenas-starlink-instaladas-en-escuelas/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "FIUNA prueba uso de hidrógeno verde en generador",
+      "resumen": "Investigadores paraguayos adaptaron un motor a gasolina para funcionar con hidrógeno gaseoso, constatando ventajas económicas en la mayoría de escenarios.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/foco/2026/12/31/la-ingenieria-paraguaya-abre-camino-al-uso-del-hidrogeno-verde/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Leandro Paredes es el nuevo Rey de América",
+  "prompt_imagen": "An editorial illustration showing a high river gauge sticking out of rising waters in a South American river landscape, digital art style, vibrant colors, vector elements, clean composition.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n⚽ Leandro Paredes es el nuevo Rey de América\n💰 La inflación en Paraguay cerró el 2026 en 2,9%\n🇵🇾 Río Paraguay alcanzó su récord histórico de altura\n🌾 Refuerzan tareas de dragado en el río Paraná\n🇵🇾 Copaco conectó más de mil escuelas con Starlink\n💰 FIUNA prueba uso de hidrógeno verde en generador\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #EconomiaPY #DeportesPY #RioParaguay #NoticiasDelDia #MaranduIA #ActualidadPY",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Fiscalía reporta 37 imputados por el caso Ueno",
+      "resumen": "La fiscal general presentó su informe de gestión señalando la causa de la entidad financiera como uno de los mayores desafíos del sistema de justicia.",
+      "medios": [
+        "La Nación",
+        "ABC Color"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/politica_edicion_impresa/2026/12/31/fge-el-caso-ueno-representa-hoy-uno-de-los-mayores-desafios/",
+        "https://www.abc.com.py/politica/2026/12/31/el-ano-en-que-todo-estallo-asi-fueron-la-caida-de-pena-ueno-bank-y-las-crisis-de-2026/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Rusia y Ucrania intercambian 350 prisioneros",
+      "resumen": "Ambos países concretaron una nueva entrega de cautivos de guerra de forma simultánea, alcanzando la liberación de 350 combatientes por cada bando.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2026/12/31/rusia-y-ucrania-efectuan-segundo-canje-de-350-prisioneros-de-guerra-de-cada-bando/"
+      ],
+      "delicada": true
+    }
+  ]
+}
