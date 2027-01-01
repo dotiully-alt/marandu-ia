@@ -1,0 +1,112 @@
+{
+  "noticias": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Mantienen rebaja del impuesto para frenar suba del gasoil",
+      "resumen": "El Ejecutivo extendió hasta el 15 de enero la reducción del Impuesto Selectivo al Consumo a la importación y venta de gasoil, buscando congelar el precio del combustible durante la primera quincena del año.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2027/01/01/alliana-extiende-el-plazo-de-recorte-en-el-isc-para-mantener-el-precio-del-gasoil/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "El guaraní se fortalece y prevén 4 % de crecimiento",
+      "resumen": "La moneda paraguaya se apreció 5,89 % frente al dólar en 2026 debido al ingreso de divisas y exportaciones. Asimismo, el país proyecta una expansión del 4 % en 2027, superando el promedio regional.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2027/01/01/el-guarani-se-posiciona-entre-las-monedas-mas-fuertes-de-america-latina-frente-al-dolar/",
+        "http://www.lanacion.com.py/negocios/2027/01/01/paraguay-se-ubica-entre-las-economias-con-mayor-crecimiento-proyectado-para-2027/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Alerta por trabas logísticas para soja y carne",
+      "resumen": "Desde la Cappro advierten que inconvenientes en puertos y la escasez de contenedores dificultan los envíos del sector. El rubro sojero prevé generar unos USD 5.000 millones en divisas durante la temporada.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/foco/2027/01/01/cappro-advierte-que-las-trabas-logisticas-comprometen-las-exportaciones-de-soja-y-carne/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Alliana asistirá a la asunción de Lula este 5 de enero",
+      "resumen": "El presidente paraguayo prevé viajar a Brasil para participar del acto oficial de toma de mando de Lula da Silva. En tanto, desde el Gobierno ratifican la vigencia de alianzas estratégicas internacionales.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/politica/2027/01/01/alliana-tiene-previsto-asistir-a-la-asuncion-presidencial-de-lula-este-5-de-enero/",
+        "http://www.lanacion.com.py/politica/2027/01/01/desde-miami-barrios-ratifico-que-paraguay-mantiene-su-linea-geopolitica/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "El Campeonato Mundial de Rally arranca una nueva era",
+      "resumen": "El certamen del WRC inicia su temporada 2027 marcando el comienzo de una etapa renovada en la competencia automovilística internacional, que se suma a los cambios tecnológicos anunciados también en la F1.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/deportes/motor/2027/01/01/el-wrc-inicia-una-nueva-era-en-la-presente-temporada-2027/",
+        "https://www.abc.com.py/deportes/motor/2027/01/01/f1-2027-mas-sprints-motores-mas-potentes-y-un-gran-duelo-generacional/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Entra en vigor el tratado Mercosur-Singapur",
+      "resumen": "El acuerdo comercial entre el bloque sudamericano y Singapur comenzó a regir de forma efectiva en Argentina, marcando un hito para el intercambio económico entre las partes involucradas.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2027/01/01/el-acuerdo-de-libre-comercio-mercosur-singapur-entra-en-vigencia-para-argentina/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Mantienen rebaja del impuesto para frenar suba del gasoil",
+  "prompt_imagen": "A conceptual paper cut editorial illustration showing rising river waters surrounding a small South American town, with emergency rescue boats navigating floating wooden signs, under an overcast stormy sky, minimal color palette, modern digital art style.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n💰 Mantienen rebaja del impuesto para frenar suba del gasoil\n💰 El guaraní se fortalece y prevén 4 % de crecimiento\n🌾 Alerta por trabas logísticas para soja y carne\n🇵🇾 Alliana asistirá a la asunción de Lula este 5 de enero\n⚽ El Campeonato Mundial de Rally arranca una nueva era\n🌎 Entra en vigor el tratado Mercosur-Singapur\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Alberdi #EconomiaPY #Gasoil #Mercado4 #Mercosur #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Ordenan evacuación de 4.800 personas en Alberdi",
+      "resumen": "La Justicia dispuso el traslado inmediato de la población para proteger a menores ante la crecida, pero vecinos expresan su rechazo. Funcionarios estatales se desplegaron en Ñeembucú para brindar asistencia.",
+      "medios": [
+        "ABC Color",
+        "La Nación"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2027/01/01/video-pobladores-de-alberdi-en-pie-de-guerra-contra-orden-de-evacuar-con-ninos/",
+        "http://www.lanacion.com.py/pais/2027/01/01/alberdi-justicia-ordena-evacuacion-inmediata-de-unas-4800-personas-para-proteger-a-menores/",
+        "http://www.lanacion.com.py/politica/2027/01/01/funcionarios-del-indert-se-despliegan-hacia-el-neembucu-para-colaborar-con-la-evacuacion/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Siniestro en el Mercado 4 exige verificar la red eléctrica",
+      "resumen": "Un reciente incendio registrado en el concurrido zoco asunceno volvió a dejar en evidencia los riesgos por fallas en las instalaciones e instó a retomar las inspecciones conjuntas con la ANDE.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/nacionales/2027/01/01/incendio-en-mercado-4-de-asuncion-expone-fallas-electricas-y-urge-controles-de-la-ande/"
+      ],
+      "delicada": true
+    }
+  ]
+}
