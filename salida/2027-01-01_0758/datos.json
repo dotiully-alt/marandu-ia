@@ -1,0 +1,107 @@
+{
+  "noticias": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Almacenes reportan caída del 25% en ventas",
+      "resumen": "Los pequeños comercios de barrio sufrieron una baja en sus ingresos durante diciembre. El menor gasto de los clientes y los efectos de las inundaciones mermaron la actividad minorista.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/31/golpe-al-comercio-barrial-almacenes-reportan-caida-del-25-en-las-ventas-en-diciembre/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "BCP estima crecimiento económico de 3,5%",
+      "resumen": "El Banco Central proyecta que el PIB aumentará un 3,5 % en 2027. Según el informe oficial, el consumo interno será el motor principal de la economía ante una menor producción en el sector agrícola.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios/2026/12/31/el-bcp-preve-al-consumo-como-motor-del-crecimiento-en-2027-ante-retraccion-del-agro/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "CAMPO",
+      "titulo": "Crecida del río anega zonas de Emboscada",
+      "resumen": "Extensas superficies de terreno productivo quedaron bajo agua en la zona de Emboscada, departamento de Cordillera. Las inundaciones generan complicaciones a los pobladores cerca de la ruta PY03.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/31/emboscada-tambien-sufre-la-arremetida-de-la-crecida-con-amplios-campos-anegados/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Grecia restringe redes a menores de 15 años",
+      "resumen": "Desde el 1 de enero entró en vigor la norma que prohíbe el uso y creación de cuentas en plataformas digitales a menores de 15 años en territorio griego.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2027/01/01/grecia-prohibe-desde-hoy-las-cuentas-en-redes-sociales-a-menores-de-15-anos/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Almacenes reportan caída del 25% en ventas",
+  "prompt_imagen": "Editorial vector illustration of a modern newspaper layout showing a glowing map of Paraguay surrounded by elements like a shopping cart, floodwaters near rural fields, and global diplomatic flags. Vibrant colors, clean minimalist style, high resolution.",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n💰 Almacenes reportan caída del 25% en ventas\n💰 BCP estima crecimiento económico de 3,5%\n🌾 Crecida del río anega zonas de Emboscada\n🌎 Grecia restringe redes a menores de 15 años\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #EconomiaParaguay #Mercado4 #BCP #Alberdi #NoticiasInternacionales #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Controlan incendio en el Mercado 4",
+      "resumen": "Un siniestro afectó a un local comercial ubicado sobre la avenida Gaspar Rodríguez de Francia. La Municipalidad de Asunción confirmó que los bomberos lograron sofocar el fuego.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/31/controlan-incendio-en-el-mercado-confirma-la-municipalidad-de-asuncion/",
+        "http://www.lanacion.com.py/pais/2026/12/31/reportan-incendio-en-el-mercado-4-de-la-capital/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "Asistencia médica en el Cañonero Paraguay",
+      "resumen": "Una madre y su bebé fueron atendidos a bordo del buque militar en Alberdi. La intervención se dio en el marco de las acciones preventivas ante la amenaza de desastre en el departamento de Ñeembucú.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/31/alberdi-madre-y-su-bebe-son-atendidos-en-el-canonero-paraguay/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "Fallece joven seleccionada de handball",
+      "resumen": "La Confederación Paraguaya de Handball confirmó el deceso de Verónica Fanego, de 15 años. La atleta luqueña representó al país en balonmano y vóley tras luchar varios meses contra una enfermedad.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais/2026/12/31/luto-en-el-deporte-fallece-joven-seleccionada-nacional-en-handball/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Tensión en la ONU tras ataque de EE. UU. a Cuba",
+      "resumen": "Portugal asumió la presidencia del Consejo de Seguridad en plena crisis geopolítica por la acción militar estadounidense contra Cuba. Asimismo, Bielorrusia manifestó su respaldo incondicional al gobierno cubano.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2027/01/01/portugal-preside-el-consejo-de-seguridad-en-plena-crisis-por-el-ataque-de-eeuu-a-cuba/",
+        "https://www.abc.com.py/internacionales/2027/01/01/bielorrusia-expresa-apoyo-incondicional-a-cuba-tras-ataque-de-estados-unidos/"
+      ],
+      "delicada": true
+    }
+  ]
+}
