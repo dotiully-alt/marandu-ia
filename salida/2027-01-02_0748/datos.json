@@ -1,0 +1,107 @@
+{
+  "noticias": [
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Proyectan alto crecimiento económico para Paraguay",
+      "resumen": "Las estimaciones ubican a Paraguay como el segundo país con mayor expansión económica en Sudamérica para este 2027, ubicándose únicamente por detrás del desempeño previsto para Venezuela.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2027/01/02/paraguay-entre-las-economias-con-el-mayor-crecimiento-para-2027/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "DEPORTES",
+      "titulo": "San Bernardino alista competencia extrema de 80 km",
+      "resumen": "La 45.ª edición de Paraguay Xtreme Adventure abrirá el calendario deportivo veraniego el 9 de enero. El evento combinará trekking, orientación y mountain bike por senderos de la ciudad veraniega.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/foco/2027/01/02/san-bernardino-abre-el-calendario-deportivo-2027-con-una-competencia-de-aventura-de-80-kilometros/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "OTROS",
+      "titulo": "Declaran patrimonio cultural a tradiciones carapegüeñas",
+      "resumen": "La Secretaría Nacional de Cultura oficializó tres declaraciones de reconocimiento al valor cultural de la ciudad de Carapeguá, destacando el aporte de la comunidad a las tradiciones e identidad paraguaya.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/la-nacion-del-finde/2027/01/02/reconocen-patrimonio-cultural-de-carapegua/"
+      ],
+      "delicada": false
+    },
+    {
+      "categoria": "ECONOMÍA",
+      "titulo": "Brasil se mantiene entre las preferencias de viaje",
+      "resumen": "Las playas brasileñas se afianzan como la opción principal para veraneantes paraguayos debido a su cercanía, variedad de destinos costeros y opciones adaptadas a distintos niveles de presupuesto.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/negocios_edicion_impresa/2027/01/02/brasil-se-consolida-como-uno-de-los-destinos-favoritos-de-los-paraguayos/"
+      ],
+      "delicada": false
+    }
+  ],
+  "titular_portada": "Proyectan alto crecimiento económico para Paraguay",
+  "prompt_imagen": "An editorial vector-style illustration of a rising river flooding a riverbank under a cloudy sky, with subtle rescue boat silhouettes, clean modern flat artistic style, warm and blue color palette, no real people, no text, no logos",
+  "caption": "Lo más importante de hoy en Paraguay 🇵🇾\n\n💰 Proyectan alto crecimiento económico para Paraguay\n⚽ San Bernardino alista competencia extrema de 80 km\n📌 Declaran patrimonio cultural a tradiciones carapegüeñas\n💰 Brasil se mantiene entre las preferencias de viaje\n\nSeguí a @marandu.ia para recibir el resumen cada mañana y tarde.\nResúmenes hechos con IA a partir de medios paraguayos.\n\n#Paraguay #NoticiasParaguay #Asuncion #Alberdi #EconomiaPY #OrienteMedio #SanBernardino #MaranduIA",
+  "apartadas": [
+    {
+      "categoria": "PAÍS",
+      "titulo": "Crece el nivel del río Paraguay y evacúan en Alberdi",
+      "resumen": "El caudal del río Paraguay alcanzó 9,41 metros en el puerto de Asunción. En Alberdi, la Justicia dispuso la evacuación urgente de cerca de 4.800 pobladores para resguardar la seguridad de niños y adolescentes.",
+      "medios": [
+        "La Nación"
+      ],
+      "links": [
+        "http://www.lanacion.com.py/pais_edicion_impresa/2027/01/02/el-rio-sigue-subiendo-en-asuncion-y-llega-a-941-metros/",
+        "http://www.lanacion.com.py/pais_edicion_impresa/2027/01/02/alberdi-justicia-ordena-evacuacion-inmediata-para-proteger-a-menores/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "PAÍS",
+      "titulo": "El Senado acumula proyectos clave para su retorno",
+      "resumen": "La Cámara Alta mantiene en agenda diversos temas de relevancia institucional y política, entre ellos discusiones sobre el caso Ueno Bank, regulaciones universitarias y posibles conflictos de intereses.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/politica/2027/01/02/senado-deja-una-pesada-agenda-ueno-bank-universidades-tirzepatida-y-conflictos-de-intereses/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Ofensiva militar genera alerta en Oriente Medio",
+      "resumen": "La región enfrenta un aumento de hostilidades luego de bombardeos de EE. UU. e Israel contra infraestructura en Irán. Países vecinos reportaron la intercepción de misiles y cierres de sus espacios aéreos.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2027/01/02/iran-condena-el-ataque-de-eeuu-e-israel-y-reafirma-su-derecho-a-defenderse/",
+        "https://www.abc.com.py/internacionales/2027/01/02/mas-de-200-cazas-israelies-atacaron-lanzaderas-de-misiles-y-defensas-antiaereas-en-iran/"
+      ],
+      "delicada": true
+    },
+    {
+      "categoria": "MUNDO",
+      "titulo": "Rusia y Ucrania reactivan combates tras cese de fuego",
+      "resumen": "Al concluir la tregua de 48 horas acordada por las festividades de Año Nuevo, ambos países reanudaron los enfrentamientos bélicos en el frente de batalla con cruce de acusaciones sobre violaciones al pacto.",
+      "medios": [
+        "ABC Color"
+      ],
+      "links": [
+        "https://www.abc.com.py/internacionales/2027/01/02/rusia-y-ucrania-reanudan-los-combates-tras-la-tregua-de-48-horas-por-ano-nuevo/"
+      ],
+      "delicada": true
+    }
+  ]
+}
